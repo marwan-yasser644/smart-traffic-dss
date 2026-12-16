@@ -1,0 +1,1865 @@
+[
+ {
+  "sensor_id": "773869",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.6667,
+  "free_flow_min_mph": 50.75,
+  "moderate_min_mph": 33.8333,
+  "train_mean_speed_mph": 61.9137
+ },
+ {
+  "sensor_id": "767541",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.0,
+  "free_flow_min_mph": 50.25,
+  "moderate_min_mph": 33.5,
+  "train_mean_speed_mph": 64.4297
+ },
+ {
+  "sensor_id": "767542",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.7778,
+  "free_flow_min_mph": 51.5833,
+  "moderate_min_mph": 34.3889,
+  "train_mean_speed_mph": 64.6872
+ },
+ {
+  "sensor_id": "717447",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 60.625,
+  "free_flow_min_mph": 45.4688,
+  "moderate_min_mph": 30.3125,
+  "train_mean_speed_mph": 52.9626
+ },
+ {
+  "sensor_id": "717446",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.25,
+  "free_flow_min_mph": 49.6875,
+  "moderate_min_mph": 33.125,
+  "train_mean_speed_mph": 49.8335
+ },
+ {
+  "sensor_id": "717445",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.25,
+  "free_flow_min_mph": 48.1875,
+  "moderate_min_mph": 32.125,
+  "train_mean_speed_mph": 55.0203
+ },
+ {
+  "sensor_id": "773062",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.125,
+  "free_flow_min_mph": 49.5938,
+  "moderate_min_mph": 33.0625,
+  "train_mean_speed_mph": 58.4781
+ },
+ {
+  "sensor_id": "767620",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.875,
+  "free_flow_min_mph": 49.4062,
+  "moderate_min_mph": 32.9375,
+  "train_mean_speed_mph": 63.2073
+ },
+ {
+  "sensor_id": "737529",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.0,
+  "free_flow_min_mph": 49.5,
+  "moderate_min_mph": 33.0,
+  "train_mean_speed_mph": 60.7082
+ },
+ {
+  "sensor_id": "717816",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.25,
+  "free_flow_min_mph": 51.1875,
+  "moderate_min_mph": 34.125,
+  "train_mean_speed_mph": 56.8861
+ },
+ {
+  "sensor_id": "765604",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.375,
+  "free_flow_min_mph": 48.2812,
+  "moderate_min_mph": 32.1875,
+  "train_mean_speed_mph": 60.4299
+ },
+ {
+  "sensor_id": "767471",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.5,
+  "free_flow_min_mph": 49.125,
+  "moderate_min_mph": 32.75,
+  "train_mean_speed_mph": 63.088
+ },
+ {
+  "sensor_id": "716339",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.5714,
+  "free_flow_min_mph": 49.1786,
+  "moderate_min_mph": 32.7857,
+  "train_mean_speed_mph": 40.9556
+ },
+ {
+  "sensor_id": "773906",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.5,
+  "free_flow_min_mph": 51.375,
+  "moderate_min_mph": 34.25,
+  "train_mean_speed_mph": 64.2852
+ },
+ {
+  "sensor_id": "765273",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.25,
+  "free_flow_min_mph": 48.1875,
+  "moderate_min_mph": 32.125,
+  "train_mean_speed_mph": 55.7274
+ },
+ {
+  "sensor_id": "716331",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.5,
+  "free_flow_min_mph": 49.875,
+  "moderate_min_mph": 33.25,
+  "train_mean_speed_mph": 49.9177
+ },
+ {
+  "sensor_id": "771667",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 36.2222,
+  "free_flow_min_mph": 27.1667,
+  "moderate_min_mph": 18.1111,
+  "train_mean_speed_mph": 30.8741
+ },
+ {
+  "sensor_id": "716337",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 63.4444,
+  "free_flow_min_mph": 47.5833,
+  "moderate_min_mph": 31.7222,
+  "train_mean_speed_mph": 56.8674
+ },
+ {
+  "sensor_id": "769953",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 61.3333,
+  "free_flow_min_mph": 46.0,
+  "moderate_min_mph": 30.6667,
+  "train_mean_speed_mph": 55.9093
+ },
+ {
+  "sensor_id": "769402",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.7778,
+  "free_flow_min_mph": 48.5833,
+  "moderate_min_mph": 32.3889,
+  "train_mean_speed_mph": 58.6164
+ },
+ {
+  "sensor_id": "769403",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.0,
+  "free_flow_min_mph": 51.75,
+  "moderate_min_mph": 34.5,
+  "train_mean_speed_mph": 64.6907
+ },
+ {
+  "sensor_id": "769819",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.375,
+  "free_flow_min_mph": 49.0312,
+  "moderate_min_mph": 32.6875,
+  "train_mean_speed_mph": 60.2688
+ },
+ {
+  "sensor_id": "769405",
+  "cluster": 2,
+  "excluded_low_quality": true,
+  "free_flow_speed_mph": 53.75,
+  "free_flow_min_mph": 40.3125,
+  "moderate_min_mph": 26.875,
+  "train_mean_speed_mph": 48.1005
+ },
+ {
+  "sensor_id": "716941",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 63.7778,
+  "free_flow_min_mph": 47.8333,
+  "moderate_min_mph": 31.8889,
+  "train_mean_speed_mph": 54.5708
+ },
+ {
+  "sensor_id": "717578",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.875,
+  "free_flow_min_mph": 50.9062,
+  "moderate_min_mph": 33.9375,
+  "train_mean_speed_mph": 64.0283
+ },
+ {
+  "sensor_id": "716960",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.25,
+  "free_flow_min_mph": 50.4375,
+  "moderate_min_mph": 33.625,
+  "train_mean_speed_mph": 57.8305
+ },
+ {
+  "sensor_id": "717804",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 63.125,
+  "free_flow_min_mph": 47.3438,
+  "moderate_min_mph": 31.5625,
+  "train_mean_speed_mph": 53.2369
+ },
+ {
+  "sensor_id": "767572",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.0,
+  "free_flow_min_mph": 48.0,
+  "moderate_min_mph": 32.0,
+  "train_mean_speed_mph": 61.5289
+ },
+ {
+  "sensor_id": "767573",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.5,
+  "free_flow_min_mph": 52.125,
+  "moderate_min_mph": 34.75,
+  "train_mean_speed_mph": 66.0757
+ },
+ {
+  "sensor_id": "773012",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 48.5,
+  "free_flow_min_mph": 36.375,
+  "moderate_min_mph": 24.25,
+  "train_mean_speed_mph": 43.6051
+ },
+ {
+  "sensor_id": "773013",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 63.625,
+  "free_flow_min_mph": 47.7188,
+  "moderate_min_mph": 31.8125,
+  "train_mean_speed_mph": 58.865
+ },
+ {
+  "sensor_id": "764424",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.1111,
+  "free_flow_min_mph": 51.0833,
+  "moderate_min_mph": 34.0556,
+  "train_mean_speed_mph": 65.8852
+ },
+ {
+  "sensor_id": "769388",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.5,
+  "free_flow_min_mph": 51.375,
+  "moderate_min_mph": 34.25,
+  "train_mean_speed_mph": 64.0868
+ },
+ {
+  "sensor_id": "716328",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.8571,
+  "free_flow_min_mph": 50.1429,
+  "moderate_min_mph": 33.4286,
+  "train_mean_speed_mph": 59.2158
+ },
+ {
+  "sensor_id": "717819",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.4444,
+  "free_flow_min_mph": 51.3333,
+  "moderate_min_mph": 34.2222,
+  "train_mean_speed_mph": 62.9556
+ },
+ {
+  "sensor_id": "769941",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.0,
+  "free_flow_min_mph": 49.5,
+  "moderate_min_mph": 33.0,
+  "train_mean_speed_mph": 60.9999
+ },
+ {
+  "sensor_id": "760987",
+  "cluster": 0,
+  "excluded_low_quality": true,
+  "free_flow_speed_mph": 68.7778,
+  "free_flow_min_mph": 51.5833,
+  "moderate_min_mph": 34.3889,
+  "train_mean_speed_mph": 65.3997
+ },
+ {
+  "sensor_id": "718204",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.375,
+  "free_flow_min_mph": 51.2812,
+  "moderate_min_mph": 34.1875,
+  "train_mean_speed_mph": 62.9406
+ },
+ {
+  "sensor_id": "718045",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.4444,
+  "free_flow_min_mph": 48.3333,
+  "moderate_min_mph": 32.2222,
+  "train_mean_speed_mph": 48.8197
+ },
+ {
+  "sensor_id": "769418",
+  "cluster": 3,
+  "excluded_low_quality": true,
+  "free_flow_speed_mph": 62.5,
+  "free_flow_min_mph": 46.875,
+  "moderate_min_mph": 31.25,
+  "train_mean_speed_mph": 57.5665
+ },
+ {
+  "sensor_id": "768066",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.75,
+  "free_flow_min_mph": 50.8125,
+  "moderate_min_mph": 33.875,
+  "train_mean_speed_mph": 61.5789
+ },
+ {
+  "sensor_id": "772140",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.875,
+  "free_flow_min_mph": 48.6562,
+  "moderate_min_mph": 32.4375,
+  "train_mean_speed_mph": 57.2956
+ },
+ {
+  "sensor_id": "773927",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.0,
+  "free_flow_min_mph": 51.0,
+  "moderate_min_mph": 34.0,
+  "train_mean_speed_mph": 60.1134
+ },
+ {
+  "sensor_id": "760024",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.0,
+  "free_flow_min_mph": 48.75,
+  "moderate_min_mph": 32.5,
+  "train_mean_speed_mph": 54.7408
+ },
+ {
+  "sensor_id": "774012",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.0,
+  "free_flow_min_mph": 51.75,
+  "moderate_min_mph": 34.5,
+  "train_mean_speed_mph": 66.314
+ },
+ {
+  "sensor_id": "774011",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.8571,
+  "free_flow_min_mph": 51.6429,
+  "moderate_min_mph": 34.4286,
+  "train_mean_speed_mph": 66.2677
+ },
+ {
+  "sensor_id": "767609",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 63.875,
+  "free_flow_min_mph": 47.9062,
+  "moderate_min_mph": 31.9375,
+  "train_mean_speed_mph": 61.4526
+ },
+ {
+  "sensor_id": "769359",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.4444,
+  "free_flow_min_mph": 48.3333,
+  "moderate_min_mph": 32.2222,
+  "train_mean_speed_mph": 53.6216
+ },
+ {
+  "sensor_id": "760650",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 59.375,
+  "free_flow_min_mph": 44.5312,
+  "moderate_min_mph": 29.6875,
+  "train_mean_speed_mph": 49.7532
+ },
+ {
+  "sensor_id": "716956",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.875,
+  "free_flow_min_mph": 49.4062,
+  "moderate_min_mph": 32.9375,
+  "train_mean_speed_mph": 60.0502
+ },
+ {
+  "sensor_id": "769831",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.125,
+  "free_flow_min_mph": 48.0938,
+  "moderate_min_mph": 32.0625,
+  "train_mean_speed_mph": 58.995
+ },
+ {
+  "sensor_id": "761604",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 60.8833,
+  "free_flow_min_mph": 45.6625,
+  "moderate_min_mph": 30.4417,
+  "train_mean_speed_mph": 50.6636
+ },
+ {
+  "sensor_id": "717495",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.6667,
+  "free_flow_min_mph": 51.5,
+  "moderate_min_mph": 34.3333,
+  "train_mean_speed_mph": 57.262
+ },
+ {
+  "sensor_id": "716554",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 60.875,
+  "free_flow_min_mph": 45.6562,
+  "moderate_min_mph": 30.4375,
+  "train_mean_speed_mph": 54.7705
+ },
+ {
+  "sensor_id": "773953",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.6667,
+  "free_flow_min_mph": 48.5,
+  "moderate_min_mph": 32.3333,
+  "train_mean_speed_mph": 58.4804
+ },
+ {
+  "sensor_id": "767470",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 63.1111,
+  "free_flow_min_mph": 47.3333,
+  "moderate_min_mph": 31.5556,
+  "train_mean_speed_mph": 60.8061
+ },
+ {
+  "sensor_id": "716955",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 48.125,
+  "free_flow_min_mph": 36.0938,
+  "moderate_min_mph": 24.0625,
+  "train_mean_speed_mph": 38.9749
+ },
+ {
+  "sensor_id": "764949",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 61.25,
+  "free_flow_min_mph": 45.9375,
+  "moderate_min_mph": 30.625,
+  "train_mean_speed_mph": 55.4503
+ },
+ {
+  "sensor_id": "773954",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.4444,
+  "free_flow_min_mph": 49.0833,
+  "moderate_min_mph": 32.7222,
+  "train_mean_speed_mph": 60.3689
+ },
+ {
+  "sensor_id": "767366",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.3333,
+  "free_flow_min_mph": 48.25,
+  "moderate_min_mph": 32.1667,
+  "train_mean_speed_mph": 60.4034
+ },
+ {
+  "sensor_id": "769444",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.375,
+  "free_flow_min_mph": 48.2812,
+  "moderate_min_mph": 32.1875,
+  "train_mean_speed_mph": 54.4596
+ },
+ {
+  "sensor_id": "773939",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.75,
+  "free_flow_min_mph": 50.8125,
+  "moderate_min_mph": 33.875,
+  "train_mean_speed_mph": 54.2507
+ },
+ {
+  "sensor_id": "774067",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.5,
+  "free_flow_min_mph": 50.625,
+  "moderate_min_mph": 33.75,
+  "train_mean_speed_mph": 60.6021
+ },
+ {
+  "sensor_id": "769443",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.1111,
+  "free_flow_min_mph": 50.3333,
+  "moderate_min_mph": 33.5556,
+  "train_mean_speed_mph": 57.9701
+ },
+ {
+  "sensor_id": "767750",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.2222,
+  "free_flow_min_mph": 50.4167,
+  "moderate_min_mph": 33.6111,
+  "train_mean_speed_mph": 63.3423
+ },
+ {
+  "sensor_id": "767751",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.75,
+  "free_flow_min_mph": 50.0625,
+  "moderate_min_mph": 33.375,
+  "train_mean_speed_mph": 62.7491
+ },
+ {
+  "sensor_id": "767610",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.5556,
+  "free_flow_min_mph": 50.6667,
+  "moderate_min_mph": 33.7778,
+  "train_mean_speed_mph": 65.7027
+ },
+ {
+  "sensor_id": "773880",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.3333,
+  "free_flow_min_mph": 52.0,
+  "moderate_min_mph": 34.6667,
+  "train_mean_speed_mph": 66.9039
+ },
+ {
+  "sensor_id": "764766",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.6667,
+  "free_flow_min_mph": 51.5,
+  "moderate_min_mph": 34.3333,
+  "train_mean_speed_mph": 62.8258
+ },
+ {
+  "sensor_id": "717497",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.75,
+  "free_flow_min_mph": 50.8125,
+  "moderate_min_mph": 33.875,
+  "train_mean_speed_mph": 59.2216
+ },
+ {
+  "sensor_id": "717490",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.2222,
+  "free_flow_min_mph": 48.9167,
+  "moderate_min_mph": 32.6111,
+  "train_mean_speed_mph": 59.2426
+ },
+ {
+  "sensor_id": "717491",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.125,
+  "free_flow_min_mph": 48.8438,
+  "moderate_min_mph": 32.5625,
+  "train_mean_speed_mph": 60.2577
+ },
+ {
+  "sensor_id": "717492",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.125,
+  "free_flow_min_mph": 49.5938,
+  "moderate_min_mph": 33.0625,
+  "train_mean_speed_mph": 57.1317
+ },
+ {
+  "sensor_id": "717493",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.375,
+  "free_flow_min_mph": 48.2812,
+  "moderate_min_mph": 32.1875,
+  "train_mean_speed_mph": 51.8329
+ },
+ {
+  "sensor_id": "765176",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.875,
+  "free_flow_min_mph": 51.6562,
+  "moderate_min_mph": 34.4375,
+  "train_mean_speed_mph": 63.0369
+ },
+ {
+  "sensor_id": "717498",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 55.2222,
+  "free_flow_min_mph": 41.4167,
+  "moderate_min_mph": 27.6111,
+  "train_mean_speed_mph": 47.5339
+ },
+ {
+  "sensor_id": "717499",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 60.3333,
+  "free_flow_min_mph": 45.25,
+  "moderate_min_mph": 30.1667,
+  "train_mean_speed_mph": 50.176
+ },
+ {
+  "sensor_id": "765171",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.375,
+  "free_flow_min_mph": 50.5312,
+  "moderate_min_mph": 33.6875,
+  "train_mean_speed_mph": 56.2184
+ },
+ {
+  "sensor_id": "718064",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.125,
+  "free_flow_min_mph": 51.8438,
+  "moderate_min_mph": 34.5625,
+  "train_mean_speed_mph": 64.1387
+ },
+ {
+  "sensor_id": "718066",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.6667,
+  "free_flow_min_mph": 51.5,
+  "moderate_min_mph": 34.3333,
+  "train_mean_speed_mph": 64.7372
+ },
+ {
+  "sensor_id": "765164",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.2857,
+  "free_flow_min_mph": 51.2143,
+  "moderate_min_mph": 34.1429,
+  "train_mean_speed_mph": 62.4582
+ },
+ {
+  "sensor_id": "769431",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 63.375,
+  "free_flow_min_mph": 47.5312,
+  "moderate_min_mph": 31.6875,
+  "train_mean_speed_mph": 51.7176
+ },
+ {
+  "sensor_id": "769430",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.0,
+  "free_flow_min_mph": 50.25,
+  "moderate_min_mph": 33.5,
+  "train_mean_speed_mph": 55.0731
+ },
+ {
+  "sensor_id": "717610",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.625,
+  "free_flow_min_mph": 49.9688,
+  "moderate_min_mph": 33.3125,
+  "train_mean_speed_mph": 62.4935
+ },
+ {
+  "sensor_id": "767053",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 60.2222,
+  "free_flow_min_mph": 45.1667,
+  "moderate_min_mph": 30.1111,
+  "train_mean_speed_mph": 51.0706
+ },
+ {
+  "sensor_id": "767621",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.4444,
+  "free_flow_min_mph": 51.3333,
+  "moderate_min_mph": 34.2222,
+  "train_mean_speed_mph": 65.368
+ },
+ {
+  "sensor_id": "772596",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.875,
+  "free_flow_min_mph": 50.1562,
+  "moderate_min_mph": 33.4375,
+  "train_mean_speed_mph": 60.0851
+ },
+ {
+  "sensor_id": "772597",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.25,
+  "free_flow_min_mph": 51.1875,
+  "moderate_min_mph": 34.125,
+  "train_mean_speed_mph": 59.6712
+ },
+ {
+  "sensor_id": "767350",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.2222,
+  "free_flow_min_mph": 50.4167,
+  "moderate_min_mph": 33.6111,
+  "train_mean_speed_mph": 59.4261
+ },
+ {
+  "sensor_id": "767351",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.2222,
+  "free_flow_min_mph": 51.1667,
+  "moderate_min_mph": 34.1111,
+  "train_mean_speed_mph": 63.2039
+ },
+ {
+  "sensor_id": "716571",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.0,
+  "free_flow_min_mph": 51.75,
+  "moderate_min_mph": 34.5,
+  "train_mean_speed_mph": 66.9195
+ },
+ {
+  "sensor_id": "773023",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 53.75,
+  "free_flow_min_mph": 40.3125,
+  "moderate_min_mph": 26.875,
+  "train_mean_speed_mph": 38.8133
+ },
+ {
+  "sensor_id": "767585",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.0,
+  "free_flow_min_mph": 51.75,
+  "moderate_min_mph": 34.5,
+  "train_mean_speed_mph": 67.2756
+ },
+ {
+  "sensor_id": "773024",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.625,
+  "free_flow_min_mph": 49.9688,
+  "moderate_min_mph": 33.3125,
+  "train_mean_speed_mph": 60.3136
+ },
+ {
+  "sensor_id": "717483",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.375,
+  "free_flow_min_mph": 49.0312,
+  "moderate_min_mph": 32.6875,
+  "train_mean_speed_mph": 59.1475
+ },
+ {
+  "sensor_id": "718379",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.3333,
+  "free_flow_min_mph": 49.0,
+  "moderate_min_mph": 32.6667,
+  "train_mean_speed_mph": 55.5738
+ },
+ {
+  "sensor_id": "717481",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.75,
+  "free_flow_min_mph": 52.3125,
+  "moderate_min_mph": 34.875,
+  "train_mean_speed_mph": 66.0945
+ },
+ {
+  "sensor_id": "717480",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.75,
+  "free_flow_min_mph": 51.5625,
+  "moderate_min_mph": 34.375,
+  "train_mean_speed_mph": 61.7661
+ },
+ {
+  "sensor_id": "717486",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 61.625,
+  "free_flow_min_mph": 46.2188,
+  "moderate_min_mph": 30.8125,
+  "train_mean_speed_mph": 55.4749
+ },
+ {
+  "sensor_id": "764120",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.7778,
+  "free_flow_min_mph": 51.5833,
+  "moderate_min_mph": 34.3889,
+  "train_mean_speed_mph": 66.6945
+ },
+ {
+  "sensor_id": "772151",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.25,
+  "free_flow_min_mph": 48.9375,
+  "moderate_min_mph": 32.625,
+  "train_mean_speed_mph": 54.5444
+ },
+ {
+  "sensor_id": "718371",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.8889,
+  "free_flow_min_mph": 49.4167,
+  "moderate_min_mph": 32.9444,
+  "train_mean_speed_mph": 56.8339
+ },
+ {
+  "sensor_id": "717489",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 62.75,
+  "free_flow_min_mph": 47.0625,
+  "moderate_min_mph": 31.375,
+  "train_mean_speed_mph": 56.143
+ },
+ {
+  "sensor_id": "717488",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.0,
+  "free_flow_min_mph": 50.25,
+  "moderate_min_mph": 33.5,
+  "train_mean_speed_mph": 60.791
+ },
+ {
+  "sensor_id": "717818",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.0,
+  "free_flow_min_mph": 50.25,
+  "moderate_min_mph": 33.5,
+  "train_mean_speed_mph": 61.6748
+ },
+ {
+  "sensor_id": "718076",
+  "cluster": 0,
+  "excluded_low_quality": true,
+  "free_flow_speed_mph": 69.25,
+  "free_flow_min_mph": 51.9375,
+  "moderate_min_mph": 34.625,
+  "train_mean_speed_mph": 67.2619
+ },
+ {
+  "sensor_id": "718072",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.7778,
+  "free_flow_min_mph": 50.8333,
+  "moderate_min_mph": 33.8889,
+  "train_mean_speed_mph": 65.4783
+ },
+ {
+  "sensor_id": "767455",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.375,
+  "free_flow_min_mph": 52.0312,
+  "moderate_min_mph": 34.6875,
+  "train_mean_speed_mph": 67.7624
+ },
+ {
+  "sensor_id": "767454",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.5,
+  "free_flow_min_mph": 52.125,
+  "moderate_min_mph": 34.75,
+  "train_mean_speed_mph": 67.5541
+ },
+ {
+  "sensor_id": "761599",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 62.4444,
+  "free_flow_min_mph": 46.8333,
+  "moderate_min_mph": 31.2222,
+  "train_mean_speed_mph": 57.6468
+ },
+ {
+  "sensor_id": "717099",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.3333,
+  "free_flow_min_mph": 51.25,
+  "moderate_min_mph": 34.1667,
+  "train_mean_speed_mph": 64.5605
+ },
+ {
+  "sensor_id": "773916",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.625,
+  "free_flow_min_mph": 51.4688,
+  "moderate_min_mph": 34.3125,
+  "train_mean_speed_mph": 62.2976
+ },
+ {
+  "sensor_id": "716968",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.625,
+  "free_flow_min_mph": 49.2188,
+  "moderate_min_mph": 32.8125,
+  "train_mean_speed_mph": 56.2336
+ },
+ {
+  "sensor_id": "769467",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.4286,
+  "free_flow_min_mph": 49.0714,
+  "moderate_min_mph": 32.7143,
+  "train_mean_speed_mph": 57.7703
+ },
+ {
+  "sensor_id": "717576",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.5,
+  "free_flow_min_mph": 51.375,
+  "moderate_min_mph": 34.25,
+  "train_mean_speed_mph": 64.3114
+ },
+ {
+  "sensor_id": "717573",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.5,
+  "free_flow_min_mph": 50.625,
+  "moderate_min_mph": 33.75,
+  "train_mean_speed_mph": 62.3901
+ },
+ {
+  "sensor_id": "717572",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.375,
+  "free_flow_min_mph": 50.5312,
+  "moderate_min_mph": 33.6875,
+  "train_mean_speed_mph": 61.8271
+ },
+ {
+  "sensor_id": "717571",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.0,
+  "free_flow_min_mph": 51.0,
+  "moderate_min_mph": 34.0,
+  "train_mean_speed_mph": 62.2063
+ },
+ {
+  "sensor_id": "717570",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.625,
+  "free_flow_min_mph": 51.4688,
+  "moderate_min_mph": 34.3125,
+  "train_mean_speed_mph": 65.863
+ },
+ {
+  "sensor_id": "764760",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.2222,
+  "free_flow_min_mph": 51.1667,
+  "moderate_min_mph": 34.1111,
+  "train_mean_speed_mph": 61.344
+ },
+ {
+  "sensor_id": "718089",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.125,
+  "free_flow_min_mph": 50.3438,
+  "moderate_min_mph": 33.5625,
+  "train_mean_speed_mph": 58.5543
+ },
+ {
+  "sensor_id": "769847",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.0,
+  "free_flow_min_mph": 48.75,
+  "moderate_min_mph": 32.5,
+  "train_mean_speed_mph": 59.6157
+ },
+ {
+  "sensor_id": "717608",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.5556,
+  "free_flow_min_mph": 51.4167,
+  "moderate_min_mph": 34.2778,
+  "train_mean_speed_mph": 62.7822
+ },
+ {
+  "sensor_id": "767523",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.25,
+  "free_flow_min_mph": 51.9375,
+  "moderate_min_mph": 34.625,
+  "train_mean_speed_mph": 67.2711
+ },
+ {
+  "sensor_id": "716942",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.25,
+  "free_flow_min_mph": 48.9375,
+  "moderate_min_mph": 32.625,
+  "train_mean_speed_mph": 54.881
+ },
+ {
+  "sensor_id": "718090",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 61.0,
+  "free_flow_min_mph": 45.75,
+  "moderate_min_mph": 30.5,
+  "train_mean_speed_mph": 51.3814
+ },
+ {
+  "sensor_id": "769867",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.7143,
+  "free_flow_min_mph": 48.5357,
+  "moderate_min_mph": 32.3571,
+  "train_mean_speed_mph": 57.5419
+ },
+ {
+  "sensor_id": "717472",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.1111,
+  "free_flow_min_mph": 51.8333,
+  "moderate_min_mph": 34.5556,
+  "train_mean_speed_mph": 56.8743
+ },
+ {
+  "sensor_id": "717473",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.625,
+  "free_flow_min_mph": 50.7188,
+  "moderate_min_mph": 33.8125,
+  "train_mean_speed_mph": 61.4604
+ },
+ {
+  "sensor_id": "759591",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.625,
+  "free_flow_min_mph": 49.2188,
+  "moderate_min_mph": 32.8125,
+  "train_mean_speed_mph": 60.0891
+ },
+ {
+  "sensor_id": "764781",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.625,
+  "free_flow_min_mph": 49.2188,
+  "moderate_min_mph": 32.8125,
+  "train_mean_speed_mph": 57.3908
+ },
+ {
+  "sensor_id": "765099",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.125,
+  "free_flow_min_mph": 48.0938,
+  "moderate_min_mph": 32.0625,
+  "train_mean_speed_mph": 54.787
+ },
+ {
+  "sensor_id": "762329",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.875,
+  "free_flow_min_mph": 51.6562,
+  "moderate_min_mph": 34.4375,
+  "train_mean_speed_mph": 66.5091
+ },
+ {
+  "sensor_id": "716953",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.0,
+  "free_flow_min_mph": 48.75,
+  "moderate_min_mph": 32.5,
+  "train_mean_speed_mph": 56.4175
+ },
+ {
+  "sensor_id": "716951",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.7778,
+  "free_flow_min_mph": 50.8333,
+  "moderate_min_mph": 33.8889,
+  "train_mean_speed_mph": 57.7825
+ },
+ {
+  "sensor_id": "767509",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.0,
+  "free_flow_min_mph": 49.5,
+  "moderate_min_mph": 33.0,
+  "train_mean_speed_mph": 62.5595
+ },
+ {
+  "sensor_id": "765182",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.75,
+  "free_flow_min_mph": 50.8125,
+  "moderate_min_mph": 33.875,
+  "train_mean_speed_mph": 62.4689
+ },
+ {
+  "sensor_id": "769358",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 63.875,
+  "free_flow_min_mph": 47.9062,
+  "moderate_min_mph": 31.9375,
+  "train_mean_speed_mph": 54.2663
+ },
+ {
+  "sensor_id": "772513",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.1111,
+  "free_flow_min_mph": 51.0833,
+  "moderate_min_mph": 34.0556,
+  "train_mean_speed_mph": 60.6615
+ },
+ {
+  "sensor_id": "716958",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.0,
+  "free_flow_min_mph": 49.5,
+  "moderate_min_mph": 33.0,
+  "train_mean_speed_mph": 55.5817
+ },
+ {
+  "sensor_id": "718496",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.7778,
+  "free_flow_min_mph": 50.0833,
+  "moderate_min_mph": 33.3889,
+  "train_mean_speed_mph": 57.0493
+ },
+ {
+  "sensor_id": "769346",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.25,
+  "free_flow_min_mph": 51.1875,
+  "moderate_min_mph": 34.125,
+  "train_mean_speed_mph": 57.2233
+ },
+ {
+  "sensor_id": "773904",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.4444,
+  "free_flow_min_mph": 49.0833,
+  "moderate_min_mph": 32.7222,
+  "train_mean_speed_mph": 58.991
+ },
+ {
+  "sensor_id": "718499",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.1111,
+  "free_flow_min_mph": 48.0833,
+  "moderate_min_mph": 32.0556,
+  "train_mean_speed_mph": 59.2014
+ },
+ {
+  "sensor_id": "764853",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 59.0,
+  "free_flow_min_mph": 44.25,
+  "moderate_min_mph": 29.5,
+  "train_mean_speed_mph": 41.1547
+ },
+ {
+  "sensor_id": "761003",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.375,
+  "free_flow_min_mph": 52.0312,
+  "moderate_min_mph": 34.6875,
+  "train_mean_speed_mph": 63.7906
+ },
+ {
+  "sensor_id": "717502",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.7778,
+  "free_flow_min_mph": 49.3333,
+  "moderate_min_mph": 32.8889,
+  "train_mean_speed_mph": 55.8939
+ },
+ {
+  "sensor_id": "759602",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.7778,
+  "free_flow_min_mph": 49.3333,
+  "moderate_min_mph": 32.8889,
+  "train_mean_speed_mph": 60.631
+ },
+ {
+  "sensor_id": "717504",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.75,
+  "free_flow_min_mph": 50.8125,
+  "moderate_min_mph": 33.875,
+  "train_mean_speed_mph": 56.487
+ },
+ {
+  "sensor_id": "763995",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.4444,
+  "free_flow_min_mph": 52.0833,
+  "moderate_min_mph": 34.7222,
+  "train_mean_speed_mph": 59.7174
+ },
+ {
+  "sensor_id": "717508",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.875,
+  "free_flow_min_mph": 49.4062,
+  "moderate_min_mph": 32.9375,
+  "train_mean_speed_mph": 54.8297
+ },
+ {
+  "sensor_id": "765265",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 62.0,
+  "free_flow_min_mph": 46.5,
+  "moderate_min_mph": 31.0,
+  "train_mean_speed_mph": 54.9508
+ },
+ {
+  "sensor_id": "773996",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.5,
+  "free_flow_min_mph": 48.375,
+  "moderate_min_mph": 32.25,
+  "train_mean_speed_mph": 61.3228
+ },
+ {
+  "sensor_id": "773995",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.875,
+  "free_flow_min_mph": 49.4062,
+  "moderate_min_mph": 32.9375,
+  "train_mean_speed_mph": 62.8294
+ },
+ {
+  "sensor_id": "717469",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 62.4444,
+  "free_flow_min_mph": 46.8333,
+  "moderate_min_mph": 31.2222,
+  "train_mean_speed_mph": 55.8949
+ },
+ {
+  "sensor_id": "717468",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.6667,
+  "free_flow_min_mph": 49.25,
+  "moderate_min_mph": 32.8333,
+  "train_mean_speed_mph": 51.7146
+ },
+ {
+  "sensor_id": "764106",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 59.4444,
+  "free_flow_min_mph": 44.5833,
+  "moderate_min_mph": 29.7222,
+  "train_mean_speed_mph": 55.5382
+ },
+ {
+  "sensor_id": "717465",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.375,
+  "free_flow_min_mph": 49.7812,
+  "moderate_min_mph": 33.1875,
+  "train_mean_speed_mph": 59.7705
+ },
+ {
+  "sensor_id": "764794",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.2857,
+  "free_flow_min_mph": 48.9643,
+  "moderate_min_mph": 32.6429,
+  "train_mean_speed_mph": 54.5037
+ },
+ {
+  "sensor_id": "717466",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.5,
+  "free_flow_min_mph": 50.625,
+  "moderate_min_mph": 33.75,
+  "train_mean_speed_mph": 53.1707
+ },
+ {
+  "sensor_id": "717461",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.75,
+  "free_flow_min_mph": 50.8125,
+  "moderate_min_mph": 33.875,
+  "train_mean_speed_mph": 47.7219
+ },
+ {
+  "sensor_id": "717460",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.375,
+  "free_flow_min_mph": 51.2812,
+  "moderate_min_mph": 34.1875,
+  "train_mean_speed_mph": 62.9813
+ },
+ {
+  "sensor_id": "717463",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.6667,
+  "free_flow_min_mph": 51.5,
+  "moderate_min_mph": 34.3333,
+  "train_mean_speed_mph": 63.0068
+ },
+ {
+  "sensor_id": "717462",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.5556,
+  "free_flow_min_mph": 52.1667,
+  "moderate_min_mph": 34.7778,
+  "train_mean_speed_mph": 51.6037
+ },
+ {
+  "sensor_id": "769345",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.375,
+  "free_flow_min_mph": 49.0312,
+  "moderate_min_mph": 32.6875,
+  "train_mean_speed_mph": 56.0023
+ },
+ {
+  "sensor_id": "716943",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 62.25,
+  "free_flow_min_mph": 46.6875,
+  "moderate_min_mph": 31.125,
+  "train_mean_speed_mph": 52.0759
+ },
+ {
+  "sensor_id": "772669",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 70.0,
+  "free_flow_min_mph": 52.5,
+  "moderate_min_mph": 35.0,
+  "train_mean_speed_mph": 63.666
+ },
+ {
+  "sensor_id": "717582",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.6667,
+  "free_flow_min_mph": 51.5,
+  "moderate_min_mph": 34.3333,
+  "train_mean_speed_mph": 66.2244
+ },
+ {
+  "sensor_id": "717583",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.4444,
+  "free_flow_min_mph": 51.3333,
+  "moderate_min_mph": 34.2222,
+  "train_mean_speed_mph": 64.655
+ },
+ {
+  "sensor_id": "717580",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.4444,
+  "free_flow_min_mph": 51.3333,
+  "moderate_min_mph": 34.2222,
+  "train_mean_speed_mph": 65.0019
+ },
+ {
+  "sensor_id": "716949",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.5,
+  "free_flow_min_mph": 48.375,
+  "moderate_min_mph": 32.25,
+  "train_mean_speed_mph": 56.4705
+ },
+ {
+  "sensor_id": "717587",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.4444,
+  "free_flow_min_mph": 51.3333,
+  "moderate_min_mph": 34.2222,
+  "train_mean_speed_mph": 65.8161
+ },
+ {
+  "sensor_id": "772178",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.625,
+  "free_flow_min_mph": 48.4688,
+  "moderate_min_mph": 32.3125,
+  "train_mean_speed_mph": 55.2158
+ },
+ {
+  "sensor_id": "717585",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.125,
+  "free_flow_min_mph": 51.0938,
+  "moderate_min_mph": 34.0625,
+  "train_mean_speed_mph": 65.4282
+ },
+ {
+  "sensor_id": "716939",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.6667,
+  "free_flow_min_mph": 49.25,
+  "moderate_min_mph": 32.8333,
+  "train_mean_speed_mph": 53.2828
+ },
+ {
+  "sensor_id": "768469",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.5556,
+  "free_flow_min_mph": 51.4167,
+  "moderate_min_mph": 34.2778,
+  "train_mean_speed_mph": 61.1345
+ },
+ {
+  "sensor_id": "764101",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.375,
+  "free_flow_min_mph": 52.0312,
+  "moderate_min_mph": 34.6875,
+  "train_mean_speed_mph": 62.9934
+ },
+ {
+  "sensor_id": "767554",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.5556,
+  "free_flow_min_mph": 48.4167,
+  "moderate_min_mph": 32.2778,
+  "train_mean_speed_mph": 61.9164
+ },
+ {
+  "sensor_id": "773975",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.5556,
+  "free_flow_min_mph": 50.6667,
+  "moderate_min_mph": 33.7778,
+  "train_mean_speed_mph": 64.1013
+ },
+ {
+  "sensor_id": "773974",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 59.7143,
+  "free_flow_min_mph": 44.7857,
+  "moderate_min_mph": 29.8571,
+  "train_mean_speed_mph": 56.0351
+ },
+ {
+  "sensor_id": "717510",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.0,
+  "free_flow_min_mph": 48.75,
+  "moderate_min_mph": 32.5,
+  "train_mean_speed_mph": 57.9748
+ },
+ {
+  "sensor_id": "717513",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.4444,
+  "free_flow_min_mph": 49.0833,
+  "moderate_min_mph": 32.7222,
+  "train_mean_speed_mph": 60.2931
+ },
+ {
+  "sensor_id": "717825",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.3333,
+  "free_flow_min_mph": 51.25,
+  "moderate_min_mph": 34.1667,
+  "train_mean_speed_mph": 63.7461
+ },
+ {
+  "sensor_id": "767495",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.125,
+  "free_flow_min_mph": 51.8438,
+  "moderate_min_mph": 34.5625,
+  "train_mean_speed_mph": 67.6648
+ },
+ {
+  "sensor_id": "767494",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.375,
+  "free_flow_min_mph": 49.7812,
+  "moderate_min_mph": 33.1875,
+  "train_mean_speed_mph": 63.8337
+ },
+ {
+  "sensor_id": "717821",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.25,
+  "free_flow_min_mph": 50.4375,
+  "moderate_min_mph": 33.625,
+  "train_mean_speed_mph": 62.2994
+ },
+ {
+  "sensor_id": "717823",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.375,
+  "free_flow_min_mph": 50.5312,
+  "moderate_min_mph": 33.6875,
+  "train_mean_speed_mph": 60.862
+ },
+ {
+  "sensor_id": "717458",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.875,
+  "free_flow_min_mph": 49.4062,
+  "moderate_min_mph": 32.9375,
+  "train_mean_speed_mph": 44.2269
+ },
+ {
+  "sensor_id": "717459",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.0,
+  "free_flow_min_mph": 51.0,
+  "moderate_min_mph": 34.0,
+  "train_mean_speed_mph": 61.6795
+ },
+ {
+  "sensor_id": "769926",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.375,
+  "free_flow_min_mph": 49.7812,
+  "moderate_min_mph": 33.1875,
+  "train_mean_speed_mph": 62.0847
+ },
+ {
+  "sensor_id": "764858",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.875,
+  "free_flow_min_mph": 50.1562,
+  "moderate_min_mph": 33.4375,
+  "train_mean_speed_mph": 60.4449
+ },
+ {
+  "sensor_id": "717450",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 66.7778,
+  "free_flow_min_mph": 50.0833,
+  "moderate_min_mph": 33.3889,
+  "train_mean_speed_mph": 49.0284
+ },
+ {
+  "sensor_id": "717452",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.75,
+  "free_flow_min_mph": 49.3125,
+  "moderate_min_mph": 32.875,
+  "train_mean_speed_mph": 58.3945
+ },
+ {
+  "sensor_id": "717453",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.25,
+  "free_flow_min_mph": 48.9375,
+  "moderate_min_mph": 32.625,
+  "train_mean_speed_mph": 45.4849
+ },
+ {
+  "sensor_id": "759772",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 63.375,
+  "free_flow_min_mph": 47.5312,
+  "moderate_min_mph": 31.6875,
+  "train_mean_speed_mph": 55.9922
+ },
+ {
+  "sensor_id": "717456",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.8889,
+  "free_flow_min_mph": 51.6667,
+  "moderate_min_mph": 34.4444,
+  "train_mean_speed_mph": 62.6919
+ },
+ {
+  "sensor_id": "771673",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 37.25,
+  "free_flow_min_mph": 27.9375,
+  "moderate_min_mph": 18.625,
+  "train_mean_speed_mph": 32.7463
+ },
+ {
+  "sensor_id": "772167",
+  "cluster": 1,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 48.75,
+  "free_flow_min_mph": 36.5625,
+  "moderate_min_mph": 24.375,
+  "train_mean_speed_mph": 40.6751
+ },
+ {
+  "sensor_id": "769372",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.0,
+  "free_flow_min_mph": 51.75,
+  "moderate_min_mph": 34.5,
+  "train_mean_speed_mph": 62.3693
+ },
+ {
+  "sensor_id": "774204",
+  "cluster": 3,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.4444,
+  "free_flow_min_mph": 49.0833,
+  "moderate_min_mph": 32.7222,
+  "train_mean_speed_mph": 57.8487
+ },
+ {
+  "sensor_id": "769806",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 67.2222,
+  "free_flow_min_mph": 50.4167,
+  "moderate_min_mph": 33.6111,
+  "train_mean_speed_mph": 63.7537
+ },
+ {
+  "sensor_id": "717590",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.875,
+  "free_flow_min_mph": 51.6562,
+  "moderate_min_mph": 34.4375,
+  "train_mean_speed_mph": 65.2229
+ },
+ {
+  "sensor_id": "717592",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.5556,
+  "free_flow_min_mph": 49.1667,
+  "moderate_min_mph": 32.7778,
+  "train_mean_speed_mph": 62.6036
+ },
+ {
+  "sensor_id": "717595",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 69.0,
+  "free_flow_min_mph": 51.75,
+  "moderate_min_mph": 34.5,
+  "train_mean_speed_mph": 66.8101
+ },
+ {
+  "sensor_id": "772168",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 65.5556,
+  "free_flow_min_mph": 49.1667,
+  "moderate_min_mph": 32.7778,
+  "train_mean_speed_mph": 58.4887
+ },
+ {
+  "sensor_id": "718141",
+  "cluster": 0,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 68.4444,
+  "free_flow_min_mph": 51.3333,
+  "moderate_min_mph": 34.2222,
+  "train_mean_speed_mph": 63.8869
+ },
+ {
+  "sensor_id": "769373",
+  "cluster": 2,
+  "excluded_low_quality": false,
+  "free_flow_speed_mph": 64.0,
+  "free_flow_min_mph": 48.0,
+  "moderate_min_mph": 32.0,
+  "train_mean_speed_mph": 55.1672
+ }
+]

@@ -51,3 +51,7 @@ select = ["E", "F", "W", "I", "B", "UP", "SIM", "N"]
 
 [tool.ruff.format]
 quote-style = "double"
+
+[tool.ruff.lint.pep8-naming]
+# Allow the scikit-learn convention of capital X for feature matrices.
+ignore-names = ["X*"]

@@ -73,13 +73,54 @@ class ForecastingConfig(_Strict):
 
 
 class ClassificationConfig(_Strict):
+    # Fixed mph values: used only as the exploratory EDA threshold (Phase 2.4).
     free_flow_min_speed: float = Field(gt=0)
     moderate_min_speed: float = Field(gt=0)
+    # Model labels: per-sensor free-flow speed (percentile of TRAIN speeds) times ratios.
+    free_flow_percentile: float = Field(default=85.0, gt=0, lt=100)
+    free_flow_min_ratio: float = Field(default=0.75, gt=0, lt=1)
+    moderate_min_ratio: float = Field(default=0.5, gt=0, lt=1)
+    class_horizon_minutes: int = Field(default=15, gt=0)
 
     @model_validator(mode="after")
     def _ordered_thresholds(self) -> ClassificationConfig:
         if self.moderate_min_speed >= self.free_flow_min_speed:
             raise ValueError("moderate_min_speed must be below free_flow_min_speed")
+        if self.moderate_min_ratio >= self.free_flow_min_ratio:
+            raise ValueError("moderate_min_ratio must be below free_flow_min_ratio")
+        return self
+
+
+class PreprocessingConfig(_Strict):
+    flat_run_min_steps: int = Field(default=12, ge=2)
+    fill_limit_candidates: list[int] = Field(default=[1, 2, 3, 6, 12], min_length=1)
+    fill_tolerance_mph: float = Field(default=3.0, gt=0)
+    fill_simulation_samples: int = Field(default=20000, gt=0)
+    max_missing_rate_pct: float = Field(default=10.0, gt=0, le=100)
+
+    @model_validator(mode="after")
+    def _positive_candidates(self) -> PreprocessingConfig:
+        if any(c <= 0 for c in self.fill_limit_candidates):
+            raise ValueError("fill_limit_candidates must be positive")
+        return self
+
+
+class ModelsConfig(_Strict):
+    forecast_train_rows: int = Field(default=1_000_000, gt=0)
+    classifier_train_rows: int = Field(default=300_000, gt=0)
+    rf_n_estimators: int = Field(default=60, gt=0)
+    rf_max_depth: int = Field(default=14, gt=0)
+    rf_min_samples_leaf: int = Field(default=20, gt=0)
+    hgb_max_iter: int = Field(default=300, gt=0)
+    hgb_learning_rate: float = Field(default=0.1, gt=0)
+    n_jobs: int = Field(default=4)
+    cluster_k_min: int = Field(default=3, ge=2)
+    cluster_k_max: int = Field(default=6, ge=2)
+
+    @model_validator(mode="after")
+    def _k_range(self) -> ModelsConfig:
+        if self.cluster_k_min > self.cluster_k_max:
+            raise ValueError("cluster_k_min must not exceed cluster_k_max")
         return self
 
 
@@ -102,6 +143,8 @@ class Settings(_Strict):
     split: SplitConfig
     forecasting: ForecastingConfig
     classification: ClassificationConfig
+    preprocessing: PreprocessingConfig = PreprocessingConfig()
+    models: ModelsConfig = ModelsConfig()
     logging: LoggingConfig
 
 

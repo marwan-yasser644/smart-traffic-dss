@@ -15,7 +15,6 @@ Exit codes:
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import sys
 from pathlib import Path
@@ -24,17 +23,10 @@ from stcp.config import get_settings
 from stcp.data.loader import DatasetFormatError, load_metr_la
 from stcp.data.validation import format_report, validate_speed_frame
 from stcp.logging_utils import configure_logging, get_logger
+from stcp.provenance import sha256_file
 
 MANIFEST_NAME = "manifest.json"
 logger = get_logger(__name__)
-
-
-def sha256_of(path: Path, chunk_size: int = 1 << 20) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as fh:
-        while chunk := fh.read(chunk_size):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def main() -> int:
@@ -62,7 +54,7 @@ def main() -> int:
     expected_sha = manifest["file"]["sha256"]
     expected_size = manifest["file"]["size_bytes"]
     actual_size = args.path.stat().st_size
-    actual_sha = sha256_of(args.path)
+    actual_sha = sha256_file(args.path)
     checksum_ok = actual_sha == expected_sha and actual_size == expected_size
 
     print(f"File:     {args.path}")

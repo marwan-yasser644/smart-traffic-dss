@@ -9,12 +9,9 @@ Usage (from anywhere, with the project venv active):
 
 from __future__ import annotations
 
-import hashlib
 import json
-import subprocess
 import sys
 from datetime import UTC, datetime
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -24,6 +21,7 @@ from stcp.data.loader import load_metr_la
 from stcp.data.validation import validate_speed_frame
 from stcp.eda import correlation, distribution, missingness, plots, sensors, temporal, views
 from stcp.logging_utils import configure_logging, get_logger
+from stcp.provenance import git_state, sha256_file, to_jsonable
 
 # Analysis parameters (recorded in summary.json).
 HIST_BIN_EDGES = np.arange(0.0, 72.0, 1.0)  # 1 mph bins; [0, 1) holds the raw zeros
@@ -34,40 +32,6 @@ FLAT_RUN_MIN_STEPS = 12  # one hour of identical non-zero readings
 HOLIDAYS = {"2012-05-28": "Memorial Day (US)"}
 
 logger = get_logger(__name__)
-
-
-def _sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as fh:
-        while chunk := fh.read(1 << 20):
-            digest.update(chunk)
-    return digest.hexdigest()
-
-
-def _git_state() -> dict[str, object]:
-    def run(*args: str) -> str:
-        return subprocess.run(
-            ["git", *args], cwd=REPO_ROOT, capture_output=True, text=True, check=True
-        ).stdout.strip()
-
-    try:
-        return {"commit": run("rev-parse", "HEAD"), "dirty": bool(run("status", "--porcelain"))}
-    except (OSError, subprocess.CalledProcessError):
-        return {"commit": None, "dirty": None}
-
-
-def _jsonable(obj: object) -> object:
-    if isinstance(obj, dict):
-        return {str(k): _jsonable(v) for k, v in obj.items()}
-    if isinstance(obj, list | tuple):
-        return [_jsonable(v) for v in obj]
-    if isinstance(obj, np.integer):
-        return int(obj)
-    if isinstance(obj, np.floating | float):
-        return None if np.isnan(obj) else round(float(obj), 4)
-    if isinstance(obj, pd.Timestamp | pd.Period):
-        return str(obj)
-    return obj
 
 
 def _profile_records(profile: pd.DataFrame) -> list[dict]:
@@ -85,7 +49,7 @@ def _sensor_summary(series: pd.Series) -> dict[str, float]:
 
 def main() -> int:
     # Captured before any output is written, so generated files cannot mark the run dirty.
-    source_git = _git_state()
+    source_git = git_state()
     settings = get_settings()
     configure_logging(settings.logging.level)
     raw_path = settings.paths.raw_data / settings.dataset.raw_filename
@@ -95,7 +59,7 @@ def main() -> int:
     sentinel = settings.dataset.missing_value_sentinel
 
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    sha = _sha256(raw_path)
+    sha = sha256_file(raw_path)
     if sha != manifest["file"]["sha256"]:
         logger.error("Dataset checksum does not match manifest; aborting EDA.")
         return 1
@@ -378,7 +342,7 @@ def main() -> int:
     }
 
     summary_path.parent.mkdir(parents=True, exist_ok=True)
-    summary_path.write_text(json.dumps(_jsonable(summary), indent=2), encoding="utf-8")
+    summary_path.write_text(json.dumps(to_jsonable(summary), indent=2), encoding="utf-8")
     logger.info("Wrote %d figures to %s", len(figures), fig_dir)
     logger.info("Wrote %s", summary_path)
 

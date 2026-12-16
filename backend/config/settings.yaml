@@ -29,9 +29,34 @@ forecasting:
   horizons_minutes: [15, 30, 60]
 
 classification:
-  # Speed thresholds in mph (provisional; justified in Phase 5).
+  # Fixed mph thresholds: exploratory EDA threshold only (Phase 2.4), not model labels.
   free_flow_min_speed: 50.0
   moderate_min_speed: 30.0
+  # Model labels: free-flow speed = this percentile of each sensor's TRAIN speeds;
+  # Free Flow >= free_flow_min_ratio * FFS > Moderate >= moderate_min_ratio * FFS > Heavy.
+  free_flow_percentile: 85.0
+  free_flow_min_ratio: 0.75
+  moderate_min_ratio: 0.5
+  class_horizon_minutes: 15
+
+preprocessing:
+  flat_run_min_steps: 12          # >= 1 h of identical non-zero readings below the cap
+  fill_limit_candidates: [1, 2, 3, 6, 12]   # causal forward-fill limits (5-min steps)
+  fill_tolerance_mph: 3.0         # largest limit whose simulated TRAIN fill MAE <= this
+  fill_simulation_samples: 20000
+  max_missing_rate_pct: 10.0      # exclude sensors above this TRAIN missing rate (non-outage rows)
+
+models:
+  forecast_train_rows: 1000000    # random subsample of TRAIN rows (memory/runtime bound)
+  classifier_train_rows: 300000
+  rf_n_estimators: 60
+  rf_max_depth: 14
+  rf_min_samples_leaf: 20
+  hgb_max_iter: 300
+  hgb_learning_rate: 0.1
+  n_jobs: 4
+  cluster_k_min: 3
+  cluster_k_max: 6
 
 logging:
   level: INFO

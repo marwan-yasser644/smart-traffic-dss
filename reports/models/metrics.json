@@ -1,0 +1,495 @@
+{
+  "provenance": {
+    "generated_utc": "2026-12-16T07:48:41+00:00",
+    "source_git": {
+      "commit": "63ba887edc77e79963ec8ff832fb57a162bec971",
+      "dirty": true
+    },
+    "dataset_sha256": "64784b76d6fb8ec9bff4b6decafb354da2bb37840468fdccee5044e511277c05",
+    "runtime_seconds": 317.0115
+  },
+  "partitions": {
+    "train": {
+      "rows": 23990,
+      "start": "2012-03-01 00:00:00",
+      "end": "2012-05-23 07:05:00"
+    },
+    "validation": {
+      "rows": 3427,
+      "start": "2012-05-23 07:10:00",
+      "end": "2012-06-04 04:40:00"
+    },
+    "test": {
+      "rows": 6855,
+      "start": "2012-06-04 04:45:00",
+      "end": "2012-06-27 23:55:00"
+    }
+  },
+  "config": {
+    "preprocessing": {
+      "flat_run_min_steps": 12,
+      "fill_limit_candidates": [
+        1,
+        2,
+        3,
+        6,
+        12
+      ],
+      "fill_tolerance_mph": 3.0,
+      "fill_simulation_samples": 20000,
+      "max_missing_rate_pct": 10.0
+    },
+    "models": {
+      "forecast_train_rows": 1000000,
+      "classifier_train_rows": 300000,
+      "rf_n_estimators": 60,
+      "rf_max_depth": 14,
+      "rf_min_samples_leaf": 20,
+      "hgb_max_iter": 300,
+      "hgb_learning_rate": 0.1,
+      "n_jobs": 4,
+      "cluster_k_min": 3,
+      "cluster_k_max": 6
+    },
+    "classification": {
+      "free_flow_min_speed": 50.0,
+      "moderate_min_speed": 30.0,
+      "free_flow_percentile": 85.0,
+      "free_flow_min_ratio": 0.75,
+      "moderate_min_ratio": 0.5,
+      "class_horizon_minutes": 15
+    }
+  },
+  "preprocessing": {
+    "train_cap_mph": 70.0,
+    "outage_rows_total": 2148,
+    "outage_rows_train": 1301,
+    "flat_readings_masked_total": 284,
+    "flat_readings_masked_train": 284,
+    "sensors_with_flat_runs": 4,
+    "missing_rate_rule": "exclude sensor if TRAIN missing rate on non-outage rows > 10.0% (zeros and flat runs counted as missing)",
+    "train_missing_rate_pct": {
+      "min": 0.0,
+      "median": 0.379,
+      "max": 18.9343
+    },
+    "excluded_sensors": [
+      "769405",
+      "760987",
+      "769418",
+      "718076"
+    ],
+    "fill_method": "causal forward fill (last observation carried forward)",
+    "fill_limit_steps": 2,
+    "fill_limit_simulation_train": {
+      "1": {
+        "mae_mph": 2.705,
+        "n_gaps": 18519
+      },
+      "2": {
+        "mae_mph": 2.8998,
+        "n_gaps": 18446
+      },
+      "3": {
+        "mae_mph": 3.0193,
+        "n_gaps": 18371
+      },
+      "6": {
+        "mae_mph": 3.3761,
+        "n_gaps": 18210
+      },
+      "12": {
+        "mae_mph": 4.002,
+        "n_gaps": 17789
+      }
+    },
+    "fill_tolerance_mph": 3.0,
+    "clean_missing_pct": 8.1134,
+    "filled_missing_pct": 7.4867
+  },
+  "features": [
+    "speed_now",
+    "lag_5min",
+    "lag_15min",
+    "lag_30min",
+    "lag_60min",
+    "roll_mean_1h",
+    "roll_std_1h",
+    "tod_sin",
+    "tod_cos",
+    "day_of_week",
+    "is_weekend",
+    "hist_avg_now",
+    "hist_avg_target",
+    "sensor_train_mean"
+  ],
+  "classification": {
+    "rule": "FFS = P85 of TRAIN speeds per sensor; Free Flow >= 0.75 x FFS; Moderate >= 0.5 x FFS; else Heavy Congestion",
+    "class_names": [
+      "Free Flow",
+      "Moderate Traffic",
+      "Heavy Congestion"
+    ],
+    "free_flow_speed_mph": {
+      "min": 36.2222,
+      "median": 66.375,
+      "max": 70.0
+    },
+    "target": "class at t + 15 min",
+    "train_class_distribution": [
+      261984,
+      16671,
+      21345
+    ],
+    "test_class_distribution": [
+      1041217,
+      73848,
+      107319
+    ],
+    "random_forest": {
+      "n": 1213198,
+      "accuracy": 0.8877,
+      "macro_f1": 0.729,
+      "per_class_f1": [
+        0.9489,
+        0.4542,
+        0.7838
+      ],
+      "confusion_matrix": [
+        [
+          942508,
+          82958,
+          7981
+        ],
+        [
+          7829,
+          52177,
+          13218
+        ],
+        [
+          2820,
+          21388,
+          82319
+        ]
+      ]
+    },
+    "persistence_baseline": {
+      "n": 1213198,
+      "accuracy": 0.9224,
+      "macro_f1": 0.7353,
+      "per_class_f1": [
+        0.9703,
+        0.4577,
+        0.7779
+      ],
+      "confusion_matrix": [
+        [
+          1002705,
+          23730,
+          7012
+        ],
+        [
+          23068,
+          33527,
+          16629
+        ],
+        [
+          7637,
+          16028,
+          82862
+        ]
+      ]
+    },
+    "random_forest_all_test_rows": {
+      "n": 1222384,
+      "accuracy": 0.887,
+      "macro_f1": 0.7276,
+      "per_class_f1": [
+        0.9485,
+        0.4527,
+        0.7817
+      ],
+      "confusion_matrix": [
+        [
+          949029,
+          83881,
+          8307
+        ],
+        [
+          7971,
+          52446,
+          13431
+        ],
+        [
+          2987,
+          21527,
+          82805
+        ]
+      ]
+    },
+    "common_rows_share_pct": 99.2485
+  },
+  "clustering": {
+    "input": "per-sensor mean speed by timestamp hour, TRAIN partition",
+    "sensors_clustered": 207,
+    "silhouette_by_k": {
+      "3": 0.3165,
+      "4": 0.3333,
+      "5": 0.3077,
+      "6": 0.3086
+    },
+    "chosen_k": 4,
+    "clusters": [
+      {
+        "cluster": 0,
+        "n_sensors": 81,
+        "mean_speed_mph": 63.4531,
+        "min_hour": 8,
+        "min_hour_speed_mph": 59.5724,
+        "max_minus_min_mph": 5.82,
+        "hourly_profile_mph": [
+          64.2564,
+          63.3474,
+          62.4979,
+          61.396,
+          61.6664,
+          63.2416,
+          63.3249,
+          61.0854,
+          59.5724,
+          61.9073,
+          63.5691,
+          64.0372,
+          64.0869,
+          64.1744,
+          64.3365,
+          64.2064,
+          63.9245,
+          62.7927,
+          63.5762,
+          65.1674,
+          65.3925,
+          65.3187,
+          65.2479,
+          64.7489
+        ]
+      },
+      {
+        "cluster": 1,
+        "n_sensors": 17,
+        "mean_speed_mph": 43.6154,
+        "min_hour": 16,
+        "min_hour_speed_mph": 29.5963,
+        "max_minus_min_mph": 27.5505,
+        "hourly_profile_mph": [
+          56.5548,
+          57.1468,
+          56.8569,
+          56.1044,
+          55.7549,
+          55.9174,
+          49.8503,
+          38.4719,
+          36.1364,
+          37.3997,
+          37.2392,
+          36.3273,
+          35.5235,
+          35.0417,
+          33.5907,
+          31.5121,
+          29.5963,
+          29.7775,
+          34.6046,
+          41.0496,
+          46.2787,
+          50.4873,
+          51.6446,
+          53.903
+        ]
+      },
+      {
+        "cluster": 2,
+        "n_sensors": 45,
+        "mean_speed_mph": 54.8777,
+        "min_hour": 8,
+        "min_hour_speed_mph": 42.356,
+        "max_minus_min_mph": 18.9951,
+        "hourly_profile_mph": [
+          60.1308,
+          58.9182,
+          57.7601,
+          57.0259,
+          58.3458,
+          60.0108,
+          54.7509,
+          46.5155,
+          42.356,
+          45.6217,
+          51.0512,
+          54.0729,
+          54.2255,
+          54.133,
+          53.0835,
+          51.5687,
+          50.7428,
+          50.5424,
+          53.748,
+          58.3652,
+          60.674,
+          61.2995,
+          61.3511,
+          60.7706
+        ]
+      },
+      {
+        "cluster": 3,
+        "n_sensors": 64,
+        "mean_speed_mph": 59.0649,
+        "min_hour": 17,
+        "min_hour_speed_mph": 40.1583,
+        "max_minus_min_mph": 24.5967,
+        "hourly_profile_mph": [
+          64.755,
+          63.9178,
+          62.7837,
+          60.9387,
+          61.2263,
+          63.2015,
+          64.1907,
+          61.953,
+          60.2535,
+          61.3528,
+          61.5025,
+          60.9716,
+          60.1521,
+          59.2451,
+          56.706,
+          50.7538,
+          44.044,
+          40.1583,
+          44.6955,
+          57.4381,
+          63.6373,
+          64.5176,
+          64.5198,
+          64.6441
+        ]
+      }
+    ]
+  },
+  "forecasting": {
+    "15": {
+      "model": {
+        "n": 1213198,
+        "mae": 3.1203,
+        "rmse": 5.7447,
+        "mape_pct": 8.4518
+      },
+      "last_value": {
+        "n": 1213198,
+        "mae": 3.4797,
+        "rmse": 6.3514,
+        "mape_pct": 8.5349
+      },
+      "historical_average": {
+        "n": 1213198,
+        "mae": 4.2064,
+        "rmse": 7.8741,
+        "mape_pct": 13.0985
+      },
+      "model_all_test_rows": {
+        "n": 1222384,
+        "mae": 3.1374,
+        "rmse": 5.7878,
+        "mape_pct": 8.5324
+      },
+      "test_rows_total": 1222384,
+      "common_rows_share_pct": 99.2485,
+      "interval_p10_p90_residual_mph": [
+        -4.1624,
+        3.8281
+      ],
+      "interval_test_coverage_pct": 78.5375
+    },
+    "30": {
+      "model": {
+        "n": 1204447,
+        "mae": 3.5368,
+        "rmse": 6.6077,
+        "mape_pct": 10.0691
+      },
+      "last_value": {
+        "n": 1204447,
+        "mae": 4.1743,
+        "rmse": 7.9725,
+        "mape_pct": 10.7453
+      },
+      "historical_average": {
+        "n": 1204447,
+        "mae": 4.2054,
+        "rmse": 7.87,
+        "mape_pct": 13.0833
+      },
+      "model_all_test_rows": {
+        "n": 1221778,
+        "mae": 3.5582,
+        "rmse": 6.6558,
+        "mape_pct": 10.1767
+      },
+      "test_rows_total": 1221778,
+      "common_rows_share_pct": 98.5815,
+      "interval_p10_p90_residual_mph": [
+        -4.5886,
+        4.4085
+      ],
+      "interval_test_coverage_pct": 78.815
+    },
+    "60": {
+      "model": {
+        "n": 1192244,
+        "mae": 3.9004,
+        "rmse": 7.3212,
+        "mape_pct": 11.647
+      },
+      "last_value": {
+        "n": 1192244,
+        "mae": 5.3476,
+        "rmse": 10.291,
+        "mape_pct": 14.4497
+      },
+      "historical_average": {
+        "n": 1192244,
+        "mae": 4.2079,
+        "rmse": 7.8701,
+        "mape_pct": 13.1107
+      },
+      "model_all_test_rows": {
+        "n": 1220566,
+        "mae": 3.9179,
+        "rmse": 7.3649,
+        "mape_pct": 11.7314
+      },
+      "test_rows_total": 1220566,
+      "common_rows_share_pct": 97.6796,
+      "interval_p10_p90_residual_mph": [
+        -5.0193,
+        5.0031
+      ],
+      "interval_test_coverage_pct": 79.2545
+    }
+  },
+  "demo": {
+    "reference_timestamp": "2012-06-27 23:55:00",
+    "test_day": "2012-06-11 00:00:00",
+    "test_day_rule": "full weekday in the test partition with the lowest missing rate",
+    "example_sensor": "716943",
+    "example_sensor_rule": "largest actual speed range on the test day among usable sensors with >= 95% observed readings"
+  },
+  "figures": [
+    "reports/figures/models/01_confusion_matrix.png",
+    "reports/figures/models/02_cluster_profiles.png",
+    "reports/figures/models/03_forecast_mae_by_horizon.png",
+    "reports/figures/models/04_forecast_example.png"
+  ]
+}

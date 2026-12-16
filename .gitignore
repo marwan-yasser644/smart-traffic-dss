@@ -101,6 +101,7 @@ database/*
 reports/figures/*
 !reports/figures/.gitkeep
 !reports/figures/eda/
+!reports/figures/models/
 
 # ==============================
 # Frontend (Next.js)
