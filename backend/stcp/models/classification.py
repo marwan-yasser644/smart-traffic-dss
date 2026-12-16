@@ -9,6 +9,8 @@ from stcp.features.build import FEATURE_NAMES
 from stcp.models.thresholds import StateThresholds
 
 CLASSIFIER_FEATURES = (*FEATURE_NAMES, "speed_ratio_now", "free_flow_speed")
+# Candidates compared on the VALIDATION partition (macro-F1); test is never used to choose.
+CLASS_WEIGHT_CANDIDATES: dict[str, str | None] = {"unweighted": None, "balanced": "balanced"}
 
 
 def classifier_matrix(X: np.ndarray, cols: np.ndarray, th: StateThresholds) -> np.ndarray:
@@ -31,12 +33,13 @@ def train_classifier(
     min_samples_leaf: int,
     n_jobs: int,
     seed: int,
+    class_weight: str | None = "balanced",
 ) -> RandomForestClassifier:
     model = RandomForestClassifier(
         n_estimators=n_estimators,
         max_depth=max_depth,
         min_samples_leaf=min_samples_leaf,
-        class_weight="balanced",
+        class_weight=class_weight,
         n_jobs=n_jobs,
         random_state=seed,
     )

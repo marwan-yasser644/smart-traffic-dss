@@ -162,38 +162,63 @@ def main() -> int:
     tr_r, tr_c = _subsample(*partition_pairs("train", ch), mcfg.classifier_train_rows, rng)
     Xc = classification.classifier_matrix(src.matrix(tr_r, tr_c, ch), tr_c, th)
     yc = class_targets[tr_r + ch, tr_c].astype(int)
-    clf = classification.train_classifier(
-        Xc,
-        yc,
-        mcfg.rf_n_estimators,
-        mcfg.rf_max_depth,
-        mcfg.rf_min_samples_leaf,
-        mcfg.n_jobs,
-        seed,
-    )
-    joblib.dump(clf, paths.models / "classifier_15min.joblib")
-    train_class_dist = np.bincount(yc, minlength=3)
-    del Xc, yc
-
+    va_r, va_c = partition_pairs("validation", ch)
+    Xfv = src.matrix(va_r, va_c, ch)
+    Xcv = classification.classifier_matrix(Xfv, va_c, th)
+    ycv = class_targets[va_r + ch, va_c].astype(int)
+    persist_v = classification.persistence_classes(Xfv, va_c, th)
+    common_v = ~np.isnan(persist_v)
     te_r, te_c = partition_pairs("test", ch)
     Xf = src.matrix(te_r, te_c, ch)
     Xct = classification.classifier_matrix(Xf, te_c, th)
     yct = class_targets[te_r + ch, te_c].astype(int)
-    pred_rf = clf.predict(Xct)
     pred_persist = classification.persistence_classes(Xf, te_c, th)
     common = ~np.isnan(pred_persist)
+
+    candidates: dict[str, dict] = {}
+    fitted = {}
+    for name, weight in classification.CLASS_WEIGHT_CANDIDATES.items():
+        model = classification.train_classifier(
+            Xc,
+            yc,
+            mcfg.rf_n_estimators,
+            mcfg.rf_max_depth,
+            mcfg.rf_min_samples_leaf,
+            mcfg.n_jobs,
+            seed,
+            class_weight=weight,
+        )
+        fitted[name] = model
+        pv = model.predict(Xcv)
+        pt = model.predict(Xct)
+        candidates[name] = {
+            "class_weight": weight,
+            "validation": classification_metrics(ycv[common_v], pv[common_v], 3),
+            "test": classification_metrics(yct[common], pt[common], 3),
+            "test_all_rows": classification_metrics(yct, pt, 3),
+        }
+    selected = max(candidates, key=lambda n: candidates[n]["validation"]["macro_f1"])
+    clf = fitted[selected]
+    joblib.dump(clf, paths.models / "classifier_15min.joblib")
+    train_class_dist = np.bincount(yc, minlength=3)
     class_results = {
         "target": f"class at t + {ch * STEP_MINUTES} min",
+        "selection_rule": "highest VALIDATION macro-F1 among class-weight candidates",
+        "selected_candidate": selected,
+        "candidates": candidates,
         "train_class_distribution": train_class_dist,
         "test_class_distribution": np.bincount(yct, minlength=3),
-        "random_forest": classification_metrics(yct[common], pred_rf[common], 3),
+        "random_forest": candidates[selected]["test"],
+        "random_forest_all_test_rows": candidates[selected]["test_all_rows"],
         "persistence_baseline": classification_metrics(
             yct[common], pred_persist[common].astype(int), 3
         ),
-        "random_forest_all_test_rows": classification_metrics(yct, pred_rf, 3),
+        "persistence_baseline_validation": classification_metrics(
+            ycv[common_v], persist_v[common_v].astype(int), 3
+        ),
         "common_rows_share_pct": float(100 * common.mean()),
     }
-    del Xf, Xct, yct, pred_rf, pred_persist
+    del Xc, yc, Xfv, Xcv, ycv, Xf, Xct, yct, pred_persist, fitted
 
     # 6. Clustering ---------------------------------------------------------------------
     logger.info("Clustering")
