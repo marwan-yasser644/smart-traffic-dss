@@ -303,3 +303,12 @@ training-only values, not the full-dataset figures above.
   using the training partition only, whether and how such runs are masked, and must keep the
   rule separate from the zero policy and from legitimate readings at the 70 mph cap.
 - **Sensor-quality rule.** Replace the robust-z zero-% flag (§4) with a training-derived rule.
+
+## 10. Note on sensor locations (added in v1.0.1)
+
+The official sensor locations file was later added for the dashboard map
+(`docs/dataset.md` §10). This analysis was not changed: the correlation results above are
+still computed from speeds only, and **correlation is still not proof of proximity** — a
+strongly correlated pair of sensors may be far apart on the map (for example because of
+shared outages or similar daily schedules), and nearby sensors on opposite carriageways can
+behave differently.

@@ -142,6 +142,9 @@ flagged. Each rule is unit-tested.
 - **SQLite** stores operator acknowledgements and dismissals, which persist across restarts.
 - A **Next.js** dashboard has six sections: Overview, Pattern Explorer, Prediction Center,
   Decision Center, Model Evaluation and Data Management.
+- An Overview map (Leaflet + OpenStreetMap) places sensors using only the official locations
+  file, colored by traffic class or recommendation severity; it still renders markers on a
+  plain background if map tiles cannot be loaded.
 - One command starts the demo.
 
 ### 3.10 Leakage safeguards (summary)
@@ -220,8 +223,10 @@ retrained from scratch, reproduced all committed model outputs exactly.
 9. **Clusters overlap** (silhouette 0.33) and describe the training period only.
 10. **Subsampling.** Models were trained on subsamples (1,000,000 and 300,000 rows) because
     of limited memory on the development machine.
-11. **No location data was used.** Correlated sensors are not necessarily close to each other,
-    and recommendations are per sensor, not per road segment.
+11. **Locations are for display only.** Official sensor coordinates (DCRNN
+    `graph_sensor_locations.csv`, SHA-256 verified) are used only to draw the dashboard map; no
+    model uses them. Correlated sensors are not necessarily close to each other, and
+    recommendations are per sensor, not per road segment.
 12. **Data licence** for METR-LA is not clearly established.
 
 ## 6. Future work

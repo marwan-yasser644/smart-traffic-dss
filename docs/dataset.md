@@ -131,3 +131,32 @@ Observations:
 - Auditability: the SHA-256 in the manifest proves which copy the results came from.
 - Safety: the file is opened read-only, and processed outputs are written only to
   `data/processed/`.
+
+## 10. Sensor locations (official file)
+
+Geography in this project comes **only** from the official METR-LA sensor locations file.
+No coordinate is inferred, geocoded or guessed.
+
+| Item | Value |
+|---|---|
+| File | `graph_sensor_locations.csv` (columns `index, sensor_id, latitude, longitude`) |
+| Source | DCRNN repository, pinned to commit `602afd9d767d3aa1c9b3eac51710d6aeee12c227` |
+| URL | <https://raw.githubusercontent.com/liyaguang/DCRNN/602afd9d767d3aa1c9b3eac51710d6aeee12c227/data/sensor_graph/graph_sensor_locations.csv> |
+| Size / SHA-256 | 6,341 bytes / `eb8ea96e07358b45d0e4ba3b89c2673fa20c54af50150249e627389e749ade6f` |
+| License / terms | Distributed in the DCRNN repository under the MIT License (Copyright (c) 2017 Yaguang Li). No separate terms were found for the coordinates themselves. |
+| Local path | `data/raw/sensor_graph/graph_sensor_locations.csv` (gitignored, like the dataset) |
+
+**Verified (Measured, 2026-12-16):** 207 rows; the sensor ids are exactly the 207 columns of
+`metr-la.h5`, in the same order; no duplicate ids or coordinates; no missing values;
+latitude 34.04301 to 34.22164 and longitude −118.5368 to −118.1829 (Los Angeles County).
+Plotted on OpenStreetMap, the sensors lie along the area's freeways.
+
+**Obtaining it:** `python backend/scripts/fetch_sensor_locations.py` downloads the pinned URL,
+checks the SHA-256 recorded in `data/raw/manifest.json → sensor_locations`, never overwrites an
+existing file, and validates it with `stcp/data/locations.py` (required columns, ids identical
+to the dataset, no duplicates, numeric coordinates within valid ranges and inside a
+Los Angeles plausibility box). The API loads coordinates at startup only if the checksum and
+validation pass; otherwise `/sensors` returns `latitude: null` and `/health` reports why.
+
+**Use:** coordinates are used only to draw sensors on the dashboard map. No model, threshold
+or metric uses them; all reported results are unchanged.

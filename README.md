@@ -24,6 +24,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -e "backend[dev]"
 # 2. Verify the dataset, then create the trained models in models/ (~2 min)
 .\.venv\Scripts\python.exe backend/scripts/verify_raw_data.py
+.\.venv\Scripts\python.exe backend/scripts/fetch_sensor_locations.py   # official map coordinates
 .\.venv\Scripts\python.exe backend/scripts/train_all.py
 # 3. Start the API and the dashboard; opens http://localhost:3000 (~1.5 min on first run)
 powershell -ExecutionPolicy Bypass -File scripts\start_demo.ps1
@@ -35,6 +36,9 @@ powershell -ExecutionPolicy Bypass -File scripts\start_demo.ps1
   step 2's `train_all.py` creates them (measured: 107 s on an 8-core laptop). It is
   deterministic: it reproduces the committed `reports/models/` outputs exactly; only the
   provenance fields (timestamp, commit, runtime) in `metrics.json` change.
+- `fetch_sensor_locations.py` downloads the official sensor coordinates (6 KB, SHA-256
+  verified against `data/raw/manifest.json`) for the Overview map. Without it the map shows a
+  notice instead of markers; coordinates are never guessed.
 - Without trained models the dashboard still runs from the committed precomputed outputs,
   but `/health` reports `models_available: false`.
 - Step 3 runs `npm ci` and builds the dashboard the first time. The start scripts refuse to
@@ -103,9 +107,12 @@ masked. See [docs/dataset.md](docs/dataset.md) and [docs/eda.md](docs/eda.md).
 
 | | |
 |---|---|
-| **Overview** — class counts, active alerts, forecast accuracy, worst sensors ![](docs/screenshots/overview.png) | **Pattern Explorer** — cluster profiles, hourly/weekday patterns, EDA figures ![](docs/screenshots/patterns.png) |
+| **Overview** — class counts, active alerts, sensor map, forecast accuracy, worst sensors ![](docs/screenshots/overview.png) | **Pattern Explorer** — cluster profiles, hourly/weekday patterns, EDA figures ![](docs/screenshots/patterns.png) |
 | **Prediction Center** — actual vs. 15/30/60-min forecasts with 80% intervals and forecast-derived classes ![](docs/screenshots/predictions.png) | **Decision Center** — sorted recommendations with "why", Acknowledge/Dismiss ![](docs/screenshots/decisions_ack.png) |
 | **Model Evaluation** — model vs. baselines, classifier vs. persistence ![](docs/screenshots/models.png) | **Data Management** — provenance, missing data, excluded and stuck sensors ![](docs/screenshots/data.png) |
+
+Without internet the map still renders every sensor on a plain background, with a notice:
+![Offline map](docs/screenshots/map_offline.png)
 
 Operator actions persist in SQLite across API restarts (Decision Center → History):
 ![History](docs/screenshots/decisions_history.png)
@@ -123,7 +130,7 @@ Most endpoints accept `?at=2012-06-11 08:00:00` (00:00–22:55, 5-minute grid).
 |---|---|
 | `GET /health` | Status, demo time range, model availability, artifact commit |
 | `GET /overview` | Class and severity counts, network mean speed, worst sensors |
-| `GET /sensors`, `GET /sensors/{id}` | Current state; per-sensor thresholds, forecasts, recommendation |
+| `GET /sensors`, `GET /sensors/{id}` | Current state and official latitude/longitude (null if the locations file is unavailable); per-sensor thresholds, forecasts, recommendation |
 | `GET /forecast/{id}` | Forecasts with 80% intervals and the day series up to the cursor |
 | `GET /classification/{id}` | Current and forecast-derived classes, classifier test metrics |
 | `GET /clusters` | K-Means clusters, silhouette scores, membership |
