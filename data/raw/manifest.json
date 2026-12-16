@@ -1,0 +1,35 @@
+{
+  "dataset": "METR-LA",
+  "description": "Traffic speed readings from loop detectors on Los Angeles County highways.",
+  "source": {
+    "repository": "https://github.com/liyaguang/DCRNN",
+    "download": "https://drive.google.com/open?id=10FOTa6HXPqX8Pf5WRoRwcFnW9BrNZEIX",
+    "mirror": "https://pan.baidu.com/s/14Yy9isAIZYdU__OYEQGa_g",
+    "citation": "Li, Y., Yu, R., Shahabi, C., & Liu, Y. (2018). Diffusion Convolutional Recurrent Neural Network: Data-Driven Traffic Forecasting. International Conference on Learning Representations (ICLR 2018)."
+  },
+  "file": {
+    "name": "metr-la.h5",
+    "size_bytes": 57038056,
+    "sha256": "64784b76d6fb8ec9bff4b6decafb354da2bb37840468fdccee5044e511277c05",
+    "checksum_note": "Computed by this project on its downloaded copy. No official upstream checksum is published.",
+    "format": "HDF5, pandas 0.15.2 fixed-format HDFStore, key /df",
+    "acquired": "2026-12-16 (manual download)"
+  },
+  "measured": {
+    "rows": 34272,
+    "sensors": 207,
+    "start": "2012-03-01T00:00:00",
+    "end": "2012-06-27T23:55:00",
+    "sampling_interval_minutes": 5,
+    "timezone": "not stored (naive timestamps); interpretation unknown",
+    "value_unit": "mph (per source documentation; not stored in the file)",
+    "raw_zero_pct": 8.1094,
+    "all_zero_timestamps": 2148,
+    "nonzero_max": 70.0
+  },
+  "license": {
+    "status": "Not clearly established.",
+    "note": "The DCRNN repository's MIT license covers its code; no explicit license or terms of use for the data were found. Do not assume the dataset is MIT licensed. Do not redistribute the raw file."
+  },
+  "git": "The raw dataset is intentionally excluded from Git (.gitignore: data/raw/*). Only this manifest is tracked."
+}

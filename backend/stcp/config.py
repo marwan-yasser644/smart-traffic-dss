@@ -44,6 +44,7 @@ class PathsConfig(_Strict):
 
 class DatasetConfig(_Strict):
     name: str
+    raw_filename: str = Field(min_length=1)
     sampling_interval_minutes: int = Field(gt=0)
     missing_value_sentinel: float
 

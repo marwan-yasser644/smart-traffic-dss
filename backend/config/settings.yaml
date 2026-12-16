@@ -15,8 +15,9 @@ paths:
 
 dataset:
   name: METR-LA
+  raw_filename: metr-la.h5      # located under paths.raw_data
   sampling_interval_minutes: 5
-  missing_value_sentinel: 0.0   # METR-LA encodes missing readings as 0 (to verify in Phase 2)
+  missing_value_sentinel: 0.0   # raw zeros; verified 8.1094% of readings (docs/dataset.md)
 
 split:
   # Chronological split, no shuffling.

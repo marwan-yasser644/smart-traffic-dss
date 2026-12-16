@@ -81,6 +81,7 @@ desktop.ini
 data/raw/*
 data/processed/*
 !data/raw/.gitkeep
+!data/raw/manifest.json
 !data/processed/.gitkeep
 
 # ==============================
