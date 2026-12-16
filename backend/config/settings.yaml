@@ -1,0 +1,36 @@
+# STCP-DSS configuration.
+# Paths are relative to the repository root unless absolute.
+# Values marked "provisional" are placeholders to be justified in later phases.
+
+project:
+  name: STCP-DSS
+  random_seed: 42
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  models: models
+  database: database/stcp.sqlite
+  reports: reports
+
+dataset:
+  name: METR-LA
+  sampling_interval_minutes: 5
+  missing_value_sentinel: 0.0   # METR-LA encodes missing readings as 0 (to verify in Phase 2)
+
+split:
+  # Chronological split, no shuffling.
+  train: 0.7
+  validation: 0.1
+  test: 0.2
+
+forecasting:
+  horizons_minutes: [15, 30, 60]
+
+classification:
+  # Speed thresholds in mph (provisional; justified in Phase 5).
+  free_flow_min_speed: 50.0
+  moderate_min_speed: 30.0
+
+logging:
+  level: INFO

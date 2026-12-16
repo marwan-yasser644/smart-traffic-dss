@@ -89,3 +89,23 @@ data/processed/*
 *.tmp
 *.temp
 .cache/
+
+# ==============================
+# Project artifacts
+# ==============================
+models/*
+!models/.gitkeep
+database/*
+!database/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
+
+# ==============================
+# Frontend (Next.js)
+# ==============================
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/coverage/
+*.tsbuildinfo
+next-env.d.ts
