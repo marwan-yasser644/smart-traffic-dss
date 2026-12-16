@@ -200,12 +200,26 @@ def create_app(store: DemoStore | None = None) -> FastAPI:
         severity: schemas.Severity | None = Query(None, description="Filter by severity."),
     ) -> schemas.RecommendationsResponse:
         i = cursor(at)
-        recs = [s.recommendation(j, i) for j in range(len(s.sensors))]
-        if severity:
-            recs = [r for r in recs if r.severity == severity]
-        recs.sort(key=lambda r: (-SEVERITIES.index(r.severity), r.sensor_id))
+        recs = []
+        for j in range(len(s.sensors)):
+            r = s.recommendation(j, i)
+            if severity and r.severity != severity:
+                continue
+            summ = s.summary(j, i)
+            cur, ffs = summ["current_speed_mph"], summ["free_flow_speed_mph"]
+            ratio = round(cur / ffs, 3) if cur is not None and ffs else None
+            recs.append({**asdict(r), "speed_ratio": ratio})
+        # Severity (highest first), then lowest speed ratio; sensors without a reading last.
+        recs.sort(
+            key=lambda r: (
+                -SEVERITIES.index(r["severity"]),
+                r["speed_ratio"] is None,
+                r["speed_ratio"] if r["speed_ratio"] is not None else 0.0,
+                r["sensor_id"],
+            )
+        )
         return schemas.RecommendationsResponse(
-            timestamp=str(s.times[i]), count=len(recs), items=[asdict(r) for r in recs]
+            timestamp=str(s.times[i]), count=len(recs), items=recs
         )
 
     @app.get("/eda/summary", response_model=schemas.JsonDocument)

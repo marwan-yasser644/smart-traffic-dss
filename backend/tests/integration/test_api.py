@@ -218,3 +218,16 @@ def test_responses_are_deterministic(client):
     a = client.get("/recommendations").json()
     b = client.get("/recommendations").json()
     assert a == b
+
+
+def test_recommendations_sorted_by_severity_then_speed_ratio(client):
+    items = client.get("/recommendations", params={"at": "2012-06-11 00:00:00"}).json()["items"]
+    order = ["info", "low", "medium", "high", "critical"]
+    keys = [
+        (-order.index(r["severity"]), r["speed_ratio"] is None, r["speed_ratio"] or 0.0)
+        for r in items
+    ]
+    assert keys == sorted(keys)
+    by_id = {r["sensor_id"]: r for r in items}
+    assert by_id["100"]["speed_ratio"] == round(20.0 / 60.0, 3)
+    assert by_id["200"]["speed_ratio"] is None  # no current reading

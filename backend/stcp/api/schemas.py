@@ -55,6 +55,7 @@ class RecommendationOut(BaseModel):
     reasons: list[str]
     rules: list[str]
     current_class: str | None
+    speed_ratio: float | None = None  # current speed / free-flow speed
 
 
 class Thresholds(BaseModel):

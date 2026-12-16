@@ -33,7 +33,7 @@ dev = [
 ]
 
 [tool.setuptools.packages.find]
-include = ["stcp*", "api*"]
+include = ["stcp*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
