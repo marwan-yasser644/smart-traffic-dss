@@ -7,7 +7,7 @@ Figures: `reports/figures/models/`. Demo outputs: `reports/models/demo/`.
 | Provenance | Value |
 |---|---|
 | Dataset SHA-256 | `64784b76d6fb8ec9bff4b6decafb354da2bb37840468fdccee5044e511277c05` |
-| Source Git commit | see `metrics.json → provenance.source_git` |
+| Source Git commit | `6a1205c27b471606a4cf84a8378df161d11f429e` (clean working tree; `dirty = false`) |
 | Random seed | 42 (config `project.random_seed`) |
 
 ## 1. Leakage rules (apply to every section)
@@ -62,24 +62,36 @@ Congestion. Per-sensor FFS ranges from 36.2 to 70.0 mph (median 66.4). The ratio
 design choice (config), not fitted values; FFS is fitted on TRAIN.
 
 **Task.** Predict the class 15 minutes ahead. Model: RandomForest (60 trees, max depth 14,
-min leaf 20, balanced class weights), trained on a random 300,000-row TRAIN subsample.
+min leaf 20), trained on a random 300,000-row TRAIN subsample.
 Baseline: persistence (the class of the current speed continues).
 
-Test results (1,213,198 rows where both methods have an input; 99.25% of test rows):
+**Model selection (validation only).** Two class-weight settings were trained and compared on
+the VALIDATION partition by macro-F1; the test partition was not used to choose.
 
-| Method | Accuracy | Macro-F1 | F1 Free / Moderate / Heavy |
-|---|---|---|---|
-| RandomForest | 0.8877 | 0.7290 | 0.949 / 0.454 / 0.784 |
-| Persistence baseline | **0.9224** | **0.7353** | 0.970 / 0.458 / 0.778 |
+| Candidate | Validation accuracy | Validation macro-F1 |
+|---|---|---|
+| Unweighted (**selected**) | 0.9433 | **0.7451** |
+| Balanced class weights (previous model) | 0.9027 | 0.7279 |
+| Persistence baseline | 0.9352 | 0.7370 |
 
+Test results (1,213,198 rows where all methods have an input; 99.25% of test rows):
+
+| Method | Accuracy | Macro-F1 | F1 Free / Moderate / Heavy | Moderate recall |
+|---|---|---|---|---|
+| RandomForest, unweighted (**selected**) | **0.9319** | **0.7434** | 0.973 / 0.464 / 0.793 | 39.0% |
+| RandomForest, balanced (previous) | 0.8877 | 0.7290 | 0.949 / 0.454 / 0.784 | **71.3%** |
+| Persistence baseline | 0.9224 | 0.7353 | 0.970 / 0.458 / 0.778 | 45.8% |
+
+Moderate recall is computed from the confusion matrices in `metrics.json`
+(28,535, 52,177 and 33,527 of 73,224 actual Moderate rows).
 Test class distribution: Free 1,041,217 · Moderate 73,848 · Heavy 107,319.
 
-**The RandomForest does not beat persistence on accuracy or macro-F1.** It is slightly
-better on Heavy Congestion F1 (0.784 vs 0.778) and has much higher Moderate Traffic recall
-(52,177 / 73,224 = 71.3% vs 33,527 / 73,224 = 45.8%, from the confusion matrices), while
-Heavy Congestion recall is similar (77.3% vs 77.8%). The balanced class weights make it
-predict "Moderate" too often for Free Flow (8.0% of actual Free Flow rows). Moderate Traffic is hard for both methods (F1 ≈ 0.45): it is a narrow,
-transitional band.
+**The selected model beats persistence on test accuracy (+0.95 points) and macro-F1
+(+0.008).** The gain is small. The trade-off: it detects fewer Moderate Traffic periods
+(39.0% recall) than persistence (45.8%) and much fewer than the balanced model (71.3%), which
+over-predicts Moderate for Free Flow. Moderate Traffic is hard for all methods (F1 ≈ 0.45):
+it is a narrow, transitional band. History: the first MVP run used balanced weights and lost
+to persistence; this single validation-based selection was the only follow-up attempt.
 
 ## 5. Congestion pattern clustering (`stcp/models/clustering.py`)
 
@@ -137,9 +149,9 @@ Precomputed so the API and dashboard only read files and never train during a de
 
 ## 8. Limitations
 
-1. **Classifier below baseline.** The RandomForest does not beat persistence on accuracy or
-   macro-F1; persistence is a strong baseline at a 15-minute horizon. Improving it (e.g.
-   choosing class weights on validation) is open work.
+1. **Small classifier gain.** The selected classifier beats persistence by under one
+   accuracy point and has lower Moderate Traffic recall; persistence is a strong baseline
+   at a 15-minute horizon.
 2. **Class thresholds** use fixed ratios of a TRAIN-fitted free-flow speed; they are a design
    choice and have not been validated against an external congestion definition.
 3. **Subsampling.** Forecast models use 1,000,000 of the TRAIN samples and the classifier

@@ -1,12 +1,12 @@
 {
   "provenance": {
-    "generated_utc": "2026-12-16T07:48:41+00:00",
+    "generated_utc": "2026-12-16T08:07:21+00:00",
     "source_git": {
-      "commit": "63ba887edc77e79963ec8ff832fb57a162bec971",
-      "dirty": true
+      "commit": "6a1205c27b471606a4cf84a8378df161d11f429e",
+      "dirty": false
     },
     "dataset_sha256": "64784b76d6fb8ec9bff4b6decafb354da2bb37840468fdccee5044e511277c05",
-    "runtime_seconds": 317.0115
+    "runtime_seconds": 103.9421
   },
   "partitions": {
     "train": {
@@ -136,6 +136,178 @@
       "max": 70.0
     },
     "target": "class at t + 15 min",
+    "selection_rule": "highest VALIDATION macro-F1 among class-weight candidates",
+    "selected_candidate": "unweighted",
+    "candidates": {
+      "unweighted": {
+        "class_weight": null,
+        "validation": {
+          "n": 644380,
+          "accuracy": 0.9433,
+          "macro_f1": 0.7451,
+          "per_class_f1": [
+            0.9779,
+            0.4567,
+            0.8007
+          ],
+          "confusion_matrix": [
+            [
+              557848,
+              4201,
+              2573
+            ],
+            [
+              13533,
+              12194,
+              6107
+            ],
+            [
+              4955,
+              5177,
+              37792
+            ]
+          ]
+        },
+        "test": {
+          "n": 1213198,
+          "accuracy": 0.9319,
+          "macro_f1": 0.7434,
+          "per_class_f1": [
+            0.9733,
+            0.4641,
+            0.7928
+          ],
+          "confusion_matrix": [
+            [
+              1019287,
+              8944,
+              5216
+            ],
+            [
+              30343,
+              28535,
+              14346
+            ],
+            [
+              11471,
+              12257,
+              82799
+            ]
+          ]
+        },
+        "test_all_rows": {
+          "n": 1222384,
+          "accuracy": 0.9315,
+          "macro_f1": 0.742,
+          "per_class_f1": [
+            0.973,
+            0.4619,
+            0.791
+          ],
+          "confusion_matrix": [
+            [
+              1026965,
+              8945,
+              5307
+            ],
+            [
+              30847,
+              28550,
+              14451
+            ],
+            [
+              11914,
+              12264,
+              83141
+            ]
+          ]
+        }
+      },
+      "balanced": {
+        "class_weight": "balanced",
+        "validation": {
+          "n": 644380,
+          "accuracy": 0.9027,
+          "macro_f1": 0.7279,
+          "per_class_f1": [
+            0.956,
+            0.44,
+            0.7876
+          ],
+          "confusion_matrix": [
+            [
+              521590,
+              38631,
+              4401
+            ],
+            [
+              3726,
+              22411,
+              5697
+            ],
+            [
+              1236,
+              8992,
+              37696
+            ]
+          ]
+        },
+        "test": {
+          "n": 1213198,
+          "accuracy": 0.8877,
+          "macro_f1": 0.729,
+          "per_class_f1": [
+            0.9489,
+            0.4542,
+            0.7838
+          ],
+          "confusion_matrix": [
+            [
+              942508,
+              82958,
+              7981
+            ],
+            [
+              7829,
+              52177,
+              13218
+            ],
+            [
+              2820,
+              21388,
+              82319
+            ]
+          ]
+        },
+        "test_all_rows": {
+          "n": 1222384,
+          "accuracy": 0.887,
+          "macro_f1": 0.7276,
+          "per_class_f1": [
+            0.9485,
+            0.4527,
+            0.7817
+          ],
+          "confusion_matrix": [
+            [
+              949029,
+              83881,
+              8307
+            ],
+            [
+              7971,
+              52446,
+              13431
+            ],
+            [
+              2987,
+              21527,
+              82805
+            ]
+          ]
+        }
+      }
+    },
     "train_class_distribution": [
       261984,
       16671,
@@ -148,28 +320,55 @@
     ],
     "random_forest": {
       "n": 1213198,
-      "accuracy": 0.8877,
-      "macro_f1": 0.729,
+      "accuracy": 0.9319,
+      "macro_f1": 0.7434,
       "per_class_f1": [
-        0.9489,
-        0.4542,
-        0.7838
+        0.9733,
+        0.4641,
+        0.7928
       ],
       "confusion_matrix": [
         [
-          942508,
-          82958,
-          7981
+          1019287,
+          8944,
+          5216
         ],
         [
-          7829,
-          52177,
-          13218
+          30343,
+          28535,
+          14346
         ],
         [
-          2820,
-          21388,
-          82319
+          11471,
+          12257,
+          82799
+        ]
+      ]
+    },
+    "random_forest_all_test_rows": {
+      "n": 1222384,
+      "accuracy": 0.9315,
+      "macro_f1": 0.742,
+      "per_class_f1": [
+        0.973,
+        0.4619,
+        0.791
+      ],
+      "confusion_matrix": [
+        [
+          1026965,
+          8945,
+          5307
+        ],
+        [
+          30847,
+          28550,
+          14451
+        ],
+        [
+          11914,
+          12264,
+          83141
         ]
       ]
     },
@@ -200,30 +399,30 @@
         ]
       ]
     },
-    "random_forest_all_test_rows": {
-      "n": 1222384,
-      "accuracy": 0.887,
-      "macro_f1": 0.7276,
+    "persistence_baseline_validation": {
+      "n": 644380,
+      "accuracy": 0.9352,
+      "macro_f1": 0.737,
       "per_class_f1": [
-        0.9485,
-        0.4527,
-        0.7817
+        0.9753,
+        0.4493,
+        0.7863
       ],
       "confusion_matrix": [
         [
-          949029,
-          83881,
-          8307
+          550567,
+          10781,
+          3274
         ],
         [
-          7971,
-          52446,
-          13431
+          10443,
+          14298,
+          7093
         ],
         [
-          2987,
-          21527,
-          82805
+          3431,
+          6729,
+          37764
         ]
       ]
     },

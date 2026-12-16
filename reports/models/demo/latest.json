@@ -13,9 +13,9 @@
    "current_speed_mph": 65.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9714,
-    "Moderate Traffic": 0.0253,
-    "Heavy Congestion": 0.0033
+    "Free Flow": 0.9981,
+    "Moderate Traffic": 0.0015,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -60,9 +60,9 @@
    "current_speed_mph": 66.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.985,
-    "Moderate Traffic": 0.0137,
-    "Heavy Congestion": 0.0013
+    "Free Flow": 0.9986,
+    "Moderate Traffic": 0.0012,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -107,9 +107,9 @@
    "current_speed_mph": 66.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9361,
-    "Moderate Traffic": 0.0552,
-    "Heavy Congestion": 0.0087
+    "Free Flow": 0.9967,
+    "Moderate Traffic": 0.0026,
+    "Heavy Congestion": 0.0007
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -154,9 +154,9 @@
    "current_speed_mph": 61.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.973,
-    "Moderate Traffic": 0.0244,
-    "Heavy Congestion": 0.0026
+    "Free Flow": 0.9978,
+    "Moderate Traffic": 0.0018,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -201,9 +201,9 @@
    "current_speed_mph": null,
    "current_class": null,
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8641,
-    "Moderate Traffic": 0.1057,
-    "Heavy Congestion": 0.0303
+    "Free Flow": 0.9912,
+    "Moderate Traffic": 0.0067,
+    "Heavy Congestion": 0.0021
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -248,11 +248,11 @@
    "current_speed_mph": 49.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.3271,
-    "Moderate Traffic": 0.6511,
-    "Heavy Congestion": 0.0218
+    "Free Flow": 0.862,
+    "Moderate Traffic": 0.1318,
+    "Heavy Congestion": 0.0062
    },
-   "class_in_15min": "Moderate Traffic",
+   "class_in_15min": "Free Flow",
    "forecasts": [
     {
      "horizon_min": 15,
@@ -295,9 +295,9 @@
    "current_speed_mph": 65.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.99,
-    "Moderate Traffic": 0.0094,
-    "Heavy Congestion": 0.0006
+    "Free Flow": 0.9986,
+    "Moderate Traffic": 0.0011,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -342,9 +342,9 @@
    "current_speed_mph": 65.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.98,
-    "Moderate Traffic": 0.0177,
-    "Heavy Congestion": 0.0023
+    "Free Flow": 0.9982,
+    "Moderate Traffic": 0.0014,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -389,9 +389,9 @@
    "current_speed_mph": 63.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9197,
-    "Moderate Traffic": 0.0633,
-    "Heavy Congestion": 0.017
+    "Free Flow": 0.992,
+    "Moderate Traffic": 0.0063,
+    "Heavy Congestion": 0.0017
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -436,9 +436,9 @@
    "current_speed_mph": 61.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9753,
-    "Moderate Traffic": 0.0171,
-    "Heavy Congestion": 0.0076
+    "Free Flow": 0.9935,
+    "Moderate Traffic": 0.0057,
+    "Heavy Congestion": 0.0008
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -483,9 +483,9 @@
    "current_speed_mph": 61.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9864,
-    "Moderate Traffic": 0.0124,
-    "Heavy Congestion": 0.0012
+    "Free Flow": 0.9977,
+    "Moderate Traffic": 0.0018,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -530,9 +530,9 @@
    "current_speed_mph": 64.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9598,
-    "Moderate Traffic": 0.0398,
-    "Heavy Congestion": 0.0005
+    "Free Flow": 0.995,
+    "Moderate Traffic": 0.0047,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -577,9 +577,9 @@
    "current_speed_mph": 64.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9729,
-    "Moderate Traffic": 0.021,
-    "Heavy Congestion": 0.006
+    "Free Flow": 0.9985,
+    "Moderate Traffic": 0.0012,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -624,9 +624,9 @@
    "current_speed_mph": 67.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9625,
-    "Moderate Traffic": 0.0341,
-    "Heavy Congestion": 0.0034
+    "Free Flow": 0.998,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -671,9 +671,9 @@
    "current_speed_mph": 65.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.6627,
-    "Moderate Traffic": 0.313,
-    "Heavy Congestion": 0.0243
+    "Free Flow": 0.9464,
+    "Moderate Traffic": 0.0503,
+    "Heavy Congestion": 0.0033
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -718,9 +718,9 @@
    "current_speed_mph": 65.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9935,
-    "Moderate Traffic": 0.005,
-    "Heavy Congestion": 0.0015
+    "Free Flow": 0.9988,
+    "Moderate Traffic": 0.0009,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -765,11 +765,11 @@
    "current_speed_mph": null,
    "current_class": null,
    "class_in_15min_probabilities": {
-    "Free Flow": 0.2542,
-    "Moderate Traffic": 0.4994,
-    "Heavy Congestion": 0.2464
+    "Free Flow": 0.6017,
+    "Moderate Traffic": 0.2025,
+    "Heavy Congestion": 0.1958
    },
-   "class_in_15min": "Moderate Traffic",
+   "class_in_15min": "Free Flow",
    "forecasts": [
     {
      "horizon_min": 15,
@@ -812,9 +812,9 @@
    "current_speed_mph": 65.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9864,
-    "Moderate Traffic": 0.0125,
-    "Heavy Congestion": 0.0011
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -859,11 +859,11 @@
    "current_speed_mph": 54.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.1747,
-    "Moderate Traffic": 0.8021,
-    "Heavy Congestion": 0.0232
+    "Free Flow": 0.6773,
+    "Moderate Traffic": 0.2966,
+    "Heavy Congestion": 0.0261
    },
-   "class_in_15min": "Moderate Traffic",
+   "class_in_15min": "Free Flow",
    "forecasts": [
     {
      "horizon_min": 15,
@@ -906,9 +906,9 @@
    "current_speed_mph": 62.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9922,
-    "Moderate Traffic": 0.0071,
-    "Heavy Congestion": 0.0007
+    "Free Flow": 0.9985,
+    "Moderate Traffic": 0.0012,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -953,9 +953,9 @@
    "current_speed_mph": 68.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9924,
-    "Moderate Traffic": 0.0072,
-    "Heavy Congestion": 0.0004
+    "Free Flow": 0.9992,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1000,11 +1000,11 @@
    "current_speed_mph": 60.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.3734,
-    "Moderate Traffic": 0.5873,
-    "Heavy Congestion": 0.0393
+    "Free Flow": 0.9102,
+    "Moderate Traffic": 0.0785,
+    "Heavy Congestion": 0.0113
    },
-   "class_in_15min": "Moderate Traffic",
+   "class_in_15min": "Free Flow",
    "forecasts": [
     {
      "horizon_min": 15,
@@ -1047,9 +1047,9 @@
    "current_speed_mph": 51.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9217,
-    "Moderate Traffic": 0.0658,
-    "Heavy Congestion": 0.0125
+    "Free Flow": 0.9876,
+    "Moderate Traffic": 0.0102,
+    "Heavy Congestion": 0.0021
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1094,9 +1094,9 @@
    "current_speed_mph": 58.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8422,
-    "Moderate Traffic": 0.1353,
-    "Heavy Congestion": 0.0225
+    "Free Flow": 0.9783,
+    "Moderate Traffic": 0.0199,
+    "Heavy Congestion": 0.0018
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1141,9 +1141,9 @@
    "current_speed_mph": 68.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9966,
-    "Moderate Traffic": 0.0029,
-    "Heavy Congestion": 0.0005
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1188,9 +1188,9 @@
    "current_speed_mph": 65.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9397,
-    "Moderate Traffic": 0.0545,
-    "Heavy Congestion": 0.0058
+    "Free Flow": 0.9943,
+    "Moderate Traffic": 0.0052,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1235,9 +1235,9 @@
    "current_speed_mph": 61.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9571,
-    "Moderate Traffic": 0.0338,
-    "Heavy Congestion": 0.0091
+    "Free Flow": 0.9967,
+    "Moderate Traffic": 0.002,
+    "Heavy Congestion": 0.0013
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1282,9 +1282,9 @@
    "current_speed_mph": 65.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9829,
-    "Moderate Traffic": 0.0149,
-    "Heavy Congestion": 0.0022
+    "Free Flow": 0.9968,
+    "Moderate Traffic": 0.0028,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1329,9 +1329,9 @@
    "current_speed_mph": 68.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.911,
-    "Moderate Traffic": 0.0675,
-    "Heavy Congestion": 0.0215
+    "Free Flow": 0.9971,
+    "Moderate Traffic": 0.0027,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1376,9 +1376,9 @@
    "current_speed_mph": 66.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.6552,
-    "Moderate Traffic": 0.2219,
-    "Heavy Congestion": 0.1229
+    "Free Flow": 0.934,
+    "Moderate Traffic": 0.0455,
+    "Heavy Congestion": 0.0205
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1423,9 +1423,9 @@
    "current_speed_mph": 63.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9832,
-    "Moderate Traffic": 0.0154,
-    "Heavy Congestion": 0.0014
+    "Free Flow": 0.9982,
+    "Moderate Traffic": 0.0015,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1470,9 +1470,9 @@
    "current_speed_mph": 68.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9711,
-    "Moderate Traffic": 0.0261,
-    "Heavy Congestion": 0.0028
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1517,9 +1517,9 @@
    "current_speed_mph": 67.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9947,
-    "Moderate Traffic": 0.0043,
-    "Heavy Congestion": 0.001
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1564,9 +1564,9 @@
    "current_speed_mph": 66.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9808,
-    "Moderate Traffic": 0.0188,
-    "Heavy Congestion": 0.0004
+    "Free Flow": 0.9986,
+    "Moderate Traffic": 0.0011,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1611,9 +1611,9 @@
    "current_speed_mph": 67.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9877,
-    "Moderate Traffic": 0.0113,
-    "Heavy Congestion": 0.001
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0008,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1658,11 +1658,11 @@
    "current_speed_mph": 58.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.2242,
-    "Moderate Traffic": 0.7572,
-    "Heavy Congestion": 0.0186
+    "Free Flow": 0.7914,
+    "Moderate Traffic": 0.1933,
+    "Heavy Congestion": 0.0153
    },
-   "class_in_15min": "Moderate Traffic",
+   "class_in_15min": "Free Flow",
    "forecasts": [
     {
      "horizon_min": 15,
@@ -1705,9 +1705,9 @@
    "current_speed_mph": 65.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8449,
-    "Moderate Traffic": 0.1501,
-    "Heavy Congestion": 0.005
+    "Free Flow": 0.98,
+    "Moderate Traffic": 0.0198,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1752,9 +1752,9 @@
    "current_speed_mph": 65.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9681,
-    "Moderate Traffic": 0.028,
-    "Heavy Congestion": 0.0039
+    "Free Flow": 0.998,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1799,9 +1799,9 @@
    "current_speed_mph": 60.25,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9526,
-    "Moderate Traffic": 0.0439,
-    "Heavy Congestion": 0.0035
+    "Free Flow": 0.9913,
+    "Moderate Traffic": 0.0071,
+    "Heavy Congestion": 0.0017
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1846,9 +1846,9 @@
    "current_speed_mph": 60.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9746,
-    "Moderate Traffic": 0.0232,
-    "Heavy Congestion": 0.0023
+    "Free Flow": 0.9969,
+    "Moderate Traffic": 0.0027,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1893,9 +1893,9 @@
    "current_speed_mph": 65.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9757,
-    "Moderate Traffic": 0.0212,
-    "Heavy Congestion": 0.0031
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1940,9 +1940,9 @@
    "current_speed_mph": 64.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9687,
-    "Moderate Traffic": 0.0246,
-    "Heavy Congestion": 0.0066
+    "Free Flow": 0.9977,
+    "Moderate Traffic": 0.002,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -1987,9 +1987,9 @@
    "current_speed_mph": 67.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.973,
-    "Moderate Traffic": 0.0215,
-    "Heavy Congestion": 0.0055
+    "Free Flow": 0.998,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2034,9 +2034,9 @@
    "current_speed_mph": 63.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9872,
-    "Moderate Traffic": 0.0113,
-    "Heavy Congestion": 0.0015
+    "Free Flow": 0.9986,
+    "Moderate Traffic": 0.0011,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2081,9 +2081,9 @@
    "current_speed_mph": 65.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9413,
-    "Moderate Traffic": 0.054,
-    "Heavy Congestion": 0.0047
+    "Free Flow": 0.9981,
+    "Moderate Traffic": 0.0015,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2128,9 +2128,9 @@
    "current_speed_mph": 65.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9806,
-    "Moderate Traffic": 0.0183,
-    "Heavy Congestion": 0.0011
+    "Free Flow": 0.9982,
+    "Moderate Traffic": 0.0014,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2175,9 +2175,9 @@
    "current_speed_mph": 61.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9649,
-    "Moderate Traffic": 0.0285,
-    "Heavy Congestion": 0.0067
+    "Free Flow": 0.9959,
+    "Moderate Traffic": 0.0036,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2222,9 +2222,9 @@
    "current_speed_mph": 62.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9724,
-    "Moderate Traffic": 0.0232,
-    "Heavy Congestion": 0.0045
+    "Free Flow": 0.9967,
+    "Moderate Traffic": 0.0023,
+    "Heavy Congestion": 0.001
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2269,9 +2269,9 @@
    "current_speed_mph": 56.25,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9653,
-    "Moderate Traffic": 0.0262,
-    "Heavy Congestion": 0.0085
+    "Free Flow": 0.9945,
+    "Moderate Traffic": 0.0051,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2316,9 +2316,9 @@
    "current_speed_mph": 59.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8887,
-    "Moderate Traffic": 0.0922,
-    "Heavy Congestion": 0.0191
+    "Free Flow": 0.99,
+    "Moderate Traffic": 0.0083,
+    "Heavy Congestion": 0.0017
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2363,11 +2363,11 @@
    "current_speed_mph": 58.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.3025,
-    "Moderate Traffic": 0.6657,
-    "Heavy Congestion": 0.0318
+    "Free Flow": 0.8476,
+    "Moderate Traffic": 0.1355,
+    "Heavy Congestion": 0.0168
    },
-   "class_in_15min": "Moderate Traffic",
+   "class_in_15min": "Free Flow",
    "forecasts": [
     {
      "horizon_min": 15,
@@ -2410,11 +2410,11 @@
    "current_speed_mph": 48.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.1769,
-    "Moderate Traffic": 0.7974,
-    "Heavy Congestion": 0.0257
+    "Free Flow": 0.7951,
+    "Moderate Traffic": 0.1965,
+    "Heavy Congestion": 0.0084
    },
-   "class_in_15min": "Moderate Traffic",
+   "class_in_15min": "Free Flow",
    "forecasts": [
     {
      "horizon_min": 15,
@@ -2457,9 +2457,9 @@
    "current_speed_mph": 66.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9795,
-    "Moderate Traffic": 0.0177,
-    "Heavy Congestion": 0.0028
+    "Free Flow": 0.9982,
+    "Moderate Traffic": 0.0015,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2504,9 +2504,9 @@
    "current_speed_mph": 57.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8573,
-    "Moderate Traffic": 0.1362,
-    "Heavy Congestion": 0.0065
+    "Free Flow": 0.9757,
+    "Moderate Traffic": 0.0233,
+    "Heavy Congestion": 0.0011
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2551,9 +2551,9 @@
    "current_speed_mph": 63.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9321,
-    "Moderate Traffic": 0.0508,
-    "Heavy Congestion": 0.0171
+    "Free Flow": 0.9894,
+    "Moderate Traffic": 0.0088,
+    "Heavy Congestion": 0.0018
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2598,9 +2598,9 @@
    "current_speed_mph": 60.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9706,
-    "Moderate Traffic": 0.0277,
-    "Heavy Congestion": 0.0018
+    "Free Flow": 0.9975,
+    "Moderate Traffic": 0.0021,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2645,9 +2645,9 @@
    "current_speed_mph": 45.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9795,
-    "Moderate Traffic": 0.0146,
-    "Heavy Congestion": 0.0059
+    "Free Flow": 0.9979,
+    "Moderate Traffic": 0.0018,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2692,9 +2692,9 @@
    "current_speed_mph": 59.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9777,
-    "Moderate Traffic": 0.0209,
-    "Heavy Congestion": 0.0013
+    "Free Flow": 0.9978,
+    "Moderate Traffic": 0.0018,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2739,9 +2739,9 @@
    "current_speed_mph": 62.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8829,
-    "Moderate Traffic": 0.1083,
-    "Heavy Congestion": 0.0088
+    "Free Flow": 0.9882,
+    "Moderate Traffic": 0.0102,
+    "Heavy Congestion": 0.0016
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2786,9 +2786,9 @@
    "current_speed_mph": 61.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9626,
-    "Moderate Traffic": 0.0308,
-    "Heavy Congestion": 0.0066
+    "Free Flow": 0.9968,
+    "Moderate Traffic": 0.0026,
+    "Heavy Congestion": 0.0006
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2833,9 +2833,9 @@
    "current_speed_mph": 65.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9741,
-    "Moderate Traffic": 0.0227,
-    "Heavy Congestion": 0.0031
+    "Free Flow": 0.9949,
+    "Moderate Traffic": 0.0045,
+    "Heavy Congestion": 0.0006
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2880,9 +2880,9 @@
    "current_speed_mph": 62.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9381,
-    "Moderate Traffic": 0.0502,
-    "Heavy Congestion": 0.0117
+    "Free Flow": 0.9961,
+    "Moderate Traffic": 0.0029,
+    "Heavy Congestion": 0.0009
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2927,9 +2927,9 @@
    "current_speed_mph": 56.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.6057,
-    "Moderate Traffic": 0.369,
-    "Heavy Congestion": 0.0253
+    "Free Flow": 0.9522,
+    "Moderate Traffic": 0.0451,
+    "Heavy Congestion": 0.0028
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -2974,9 +2974,9 @@
    "current_speed_mph": 67.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9938,
-    "Moderate Traffic": 0.005,
-    "Heavy Congestion": 0.0012
+    "Free Flow": 0.9989,
+    "Moderate Traffic": 0.0009,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3021,9 +3021,9 @@
    "current_speed_mph": 66.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9841,
-    "Moderate Traffic": 0.014,
-    "Heavy Congestion": 0.002
+    "Free Flow": 0.9987,
+    "Moderate Traffic": 0.001,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3068,9 +3068,9 @@
    "current_speed_mph": 60.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9131,
-    "Moderate Traffic": 0.0805,
-    "Heavy Congestion": 0.0064
+    "Free Flow": 0.9912,
+    "Moderate Traffic": 0.0084,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3115,9 +3115,9 @@
    "current_speed_mph": 60.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9602,
-    "Moderate Traffic": 0.0324,
-    "Heavy Congestion": 0.0074
+    "Free Flow": 0.9965,
+    "Moderate Traffic": 0.0028,
+    "Heavy Congestion": 0.0007
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3162,9 +3162,9 @@
    "current_speed_mph": 65.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9868,
-    "Moderate Traffic": 0.0118,
-    "Heavy Congestion": 0.0013
+    "Free Flow": 0.9986,
+    "Moderate Traffic": 0.0011,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3209,9 +3209,9 @@
    "current_speed_mph": 65.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9762,
-    "Moderate Traffic": 0.0221,
-    "Heavy Congestion": 0.0017
+    "Free Flow": 0.998,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3256,9 +3256,9 @@
    "current_speed_mph": 67.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9955,
-    "Moderate Traffic": 0.004,
-    "Heavy Congestion": 0.0005
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3303,9 +3303,9 @@
    "current_speed_mph": 61.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9502,
-    "Moderate Traffic": 0.0416,
-    "Heavy Congestion": 0.0081
+    "Free Flow": 0.9964,
+    "Moderate Traffic": 0.0027,
+    "Heavy Congestion": 0.0009
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3350,9 +3350,9 @@
    "current_speed_mph": 66.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.7846,
-    "Moderate Traffic": 0.1513,
-    "Heavy Congestion": 0.0641
+    "Free Flow": 0.9874,
+    "Moderate Traffic": 0.009,
+    "Heavy Congestion": 0.0036
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3397,9 +3397,9 @@
    "current_speed_mph": 61.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.774,
-    "Moderate Traffic": 0.1901,
-    "Heavy Congestion": 0.0359
+    "Free Flow": 0.9576,
+    "Moderate Traffic": 0.0336,
+    "Heavy Congestion": 0.0088
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3444,9 +3444,9 @@
    "current_speed_mph": 62.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.94,
-    "Moderate Traffic": 0.0484,
-    "Heavy Congestion": 0.0116
+    "Free Flow": 0.9971,
+    "Moderate Traffic": 0.0022,
+    "Heavy Congestion": 0.0008
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3491,9 +3491,9 @@
    "current_speed_mph": 68.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9954,
-    "Moderate Traffic": 0.0033,
-    "Heavy Congestion": 0.0013
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3538,9 +3538,9 @@
    "current_speed_mph": 53.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8574,
-    "Moderate Traffic": 0.133,
-    "Heavy Congestion": 0.0096
+    "Free Flow": 0.965,
+    "Moderate Traffic": 0.0327,
+    "Heavy Congestion": 0.0024
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3585,9 +3585,9 @@
    "current_speed_mph": 58.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9576,
-    "Moderate Traffic": 0.0365,
-    "Heavy Congestion": 0.0058
+    "Free Flow": 0.9903,
+    "Moderate Traffic": 0.0091,
+    "Heavy Congestion": 0.0007
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3632,9 +3632,9 @@
    "current_speed_mph": 52.875,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8183,
-    "Moderate Traffic": 0.1392,
-    "Heavy Congestion": 0.0425
+    "Free Flow": 0.9836,
+    "Moderate Traffic": 0.0146,
+    "Heavy Congestion": 0.0017
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3679,9 +3679,9 @@
    "current_speed_mph": 65.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9048,
-    "Moderate Traffic": 0.0769,
-    "Heavy Congestion": 0.0183
+    "Free Flow": 0.9956,
+    "Moderate Traffic": 0.0038,
+    "Heavy Congestion": 0.0006
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3726,9 +3726,9 @@
    "current_speed_mph": 67.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9734,
-    "Moderate Traffic": 0.023,
-    "Heavy Congestion": 0.0035
+    "Free Flow": 0.9981,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3773,9 +3773,9 @@
    "current_speed_mph": 70.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8893,
-    "Moderate Traffic": 0.0933,
-    "Heavy Congestion": 0.0174
+    "Free Flow": 0.9928,
+    "Moderate Traffic": 0.0065,
+    "Heavy Congestion": 0.0008
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3820,9 +3820,9 @@
    "current_speed_mph": 64.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9763,
-    "Moderate Traffic": 0.0225,
-    "Heavy Congestion": 0.0012
+    "Free Flow": 0.9985,
+    "Moderate Traffic": 0.0012,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3867,9 +3867,9 @@
    "current_speed_mph": 66.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9748,
-    "Moderate Traffic": 0.0232,
-    "Heavy Congestion": 0.002
+    "Free Flow": 0.9979,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3914,9 +3914,9 @@
    "current_speed_mph": 65.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9893,
-    "Moderate Traffic": 0.0098,
-    "Heavy Congestion": 0.0009
+    "Free Flow": 0.9986,
+    "Moderate Traffic": 0.0011,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -3961,9 +3961,9 @@
    "current_speed_mph": 54.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9648,
-    "Moderate Traffic": 0.029,
-    "Heavy Congestion": 0.0062
+    "Free Flow": 0.9939,
+    "Moderate Traffic": 0.0056,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4008,9 +4008,9 @@
    "current_speed_mph": 65.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9705,
-    "Moderate Traffic": 0.0272,
-    "Heavy Congestion": 0.0023
+    "Free Flow": 0.9983,
+    "Moderate Traffic": 0.0014,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4055,9 +4055,9 @@
    "current_speed_mph": 66.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9908,
-    "Moderate Traffic": 0.0085,
-    "Heavy Congestion": 0.0006
+    "Free Flow": 0.9986,
+    "Moderate Traffic": 0.0011,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4102,9 +4102,9 @@
    "current_speed_mph": 64.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9541,
-    "Moderate Traffic": 0.0404,
-    "Heavy Congestion": 0.0055
+    "Free Flow": 0.9975,
+    "Moderate Traffic": 0.002,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4149,9 +4149,9 @@
    "current_speed_mph": 62.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9794,
-    "Moderate Traffic": 0.017,
-    "Heavy Congestion": 0.0036
+    "Free Flow": 0.997,
+    "Moderate Traffic": 0.0023,
+    "Heavy Congestion": 0.0007
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4196,9 +4196,9 @@
    "current_speed_mph": 66.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9933,
-    "Moderate Traffic": 0.0055,
-    "Heavy Congestion": 0.0012
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0008,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4243,9 +4243,9 @@
    "current_speed_mph": 65.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9775,
-    "Moderate Traffic": 0.0207,
-    "Heavy Congestion": 0.0018
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4290,9 +4290,9 @@
    "current_speed_mph": 55.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9854,
-    "Moderate Traffic": 0.009,
-    "Heavy Congestion": 0.0056
+    "Free Flow": 0.9928,
+    "Moderate Traffic": 0.0068,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4337,9 +4337,9 @@
    "current_speed_mph": 66.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9908,
-    "Moderate Traffic": 0.0084,
-    "Heavy Congestion": 0.0007
+    "Free Flow": 0.9988,
+    "Moderate Traffic": 0.001,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4384,9 +4384,9 @@
    "current_speed_mph": 65.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9826,
-    "Moderate Traffic": 0.0107,
-    "Heavy Congestion": 0.0067
+    "Free Flow": 0.9988,
+    "Moderate Traffic": 0.001,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4431,9 +4431,9 @@
    "current_speed_mph": 61.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9875,
-    "Moderate Traffic": 0.0108,
-    "Heavy Congestion": 0.0017
+    "Free Flow": 0.9978,
+    "Moderate Traffic": 0.0018,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4478,9 +4478,9 @@
    "current_speed_mph": 57.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.7403,
-    "Moderate Traffic": 0.2392,
-    "Heavy Congestion": 0.0205
+    "Free Flow": 0.9569,
+    "Moderate Traffic": 0.0388,
+    "Heavy Congestion": 0.0043
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4525,9 +4525,9 @@
    "current_speed_mph": 69.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.997,
-    "Moderate Traffic": 0.0025,
-    "Heavy Congestion": 0.0005
+    "Free Flow": 0.9992,
+    "Moderate Traffic": 0.0006,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4572,9 +4572,9 @@
    "current_speed_mph": 66.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.996,
-    "Moderate Traffic": 0.0034,
-    "Heavy Congestion": 0.0007
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4619,9 +4619,9 @@
    "current_speed_mph": 57.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.966,
-    "Moderate Traffic": 0.0302,
-    "Heavy Congestion": 0.0038
+    "Free Flow": 0.9948,
+    "Moderate Traffic": 0.0047,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4666,9 +4666,9 @@
    "current_speed_mph": 66.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9952,
-    "Moderate Traffic": 0.0039,
-    "Heavy Congestion": 0.0009
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4713,9 +4713,9 @@
    "current_speed_mph": 62.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.963,
-    "Moderate Traffic": 0.0341,
-    "Heavy Congestion": 0.0029
+    "Free Flow": 0.9971,
+    "Moderate Traffic": 0.002,
+    "Heavy Congestion": 0.0009
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4760,9 +4760,9 @@
    "current_speed_mph": 62.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9556,
-    "Moderate Traffic": 0.0378,
-    "Heavy Congestion": 0.0066
+    "Free Flow": 0.9965,
+    "Moderate Traffic": 0.0025,
+    "Heavy Congestion": 0.0011
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4807,9 +4807,9 @@
    "current_speed_mph": 60.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9662,
-    "Moderate Traffic": 0.0262,
-    "Heavy Congestion": 0.0076
+    "Free Flow": 0.9976,
+    "Moderate Traffic": 0.002,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4854,9 +4854,9 @@
    "current_speed_mph": 63.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9806,
-    "Moderate Traffic": 0.0184,
-    "Heavy Congestion": 0.0009
+    "Free Flow": 0.9985,
+    "Moderate Traffic": 0.0012,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4901,9 +4901,9 @@
    "current_speed_mph": 65.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9823,
-    "Moderate Traffic": 0.0164,
-    "Heavy Congestion": 0.0014
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4948,9 +4948,9 @@
    "current_speed_mph": 69.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9806,
-    "Moderate Traffic": 0.0193,
-    "Heavy Congestion": 0.0001
+    "Free Flow": 0.998,
+    "Moderate Traffic": 0.0018,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -4995,9 +4995,9 @@
    "current_speed_mph": 66.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9092,
-    "Moderate Traffic": 0.0826,
-    "Heavy Congestion": 0.0082
+    "Free Flow": 0.9963,
+    "Moderate Traffic": 0.0033,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5042,9 +5042,9 @@
    "current_speed_mph": 66.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9943,
-    "Moderate Traffic": 0.0048,
-    "Heavy Congestion": 0.0009
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5089,9 +5089,9 @@
    "current_speed_mph": 65.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9482,
-    "Moderate Traffic": 0.0441,
-    "Heavy Congestion": 0.0076
+    "Free Flow": 0.9978,
+    "Moderate Traffic": 0.0017,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5136,9 +5136,9 @@
    "current_speed_mph": 57.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.7568,
-    "Moderate Traffic": 0.2085,
-    "Heavy Congestion": 0.0348
+    "Free Flow": 0.9772,
+    "Moderate Traffic": 0.019,
+    "Heavy Congestion": 0.0038
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5183,9 +5183,9 @@
    "current_speed_mph": 66.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9643,
-    "Moderate Traffic": 0.0321,
-    "Heavy Congestion": 0.0035
+    "Free Flow": 0.998,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5230,9 +5230,9 @@
    "current_speed_mph": 69.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9895,
-    "Moderate Traffic": 0.0095,
-    "Heavy Congestion": 0.0009
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5277,9 +5277,9 @@
    "current_speed_mph": 63.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9222,
-    "Moderate Traffic": 0.0625,
-    "Heavy Congestion": 0.0153
+    "Free Flow": 0.9935,
+    "Moderate Traffic": 0.0054,
+    "Heavy Congestion": 0.0011
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5324,9 +5324,9 @@
    "current_speed_mph": 64.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9648,
-    "Moderate Traffic": 0.0311,
-    "Heavy Congestion": 0.0041
+    "Free Flow": 0.9981,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5371,9 +5371,9 @@
    "current_speed_mph": 65.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.966,
-    "Moderate Traffic": 0.0295,
-    "Heavy Congestion": 0.0045
+    "Free Flow": 0.996,
+    "Moderate Traffic": 0.0036,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5418,9 +5418,9 @@
    "current_speed_mph": 65.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9719,
-    "Moderate Traffic": 0.0254,
-    "Heavy Congestion": 0.0027
+    "Free Flow": 0.9976,
+    "Moderate Traffic": 0.002,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5465,9 +5465,9 @@
    "current_speed_mph": 65.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9676,
-    "Moderate Traffic": 0.0299,
-    "Heavy Congestion": 0.0025
+    "Free Flow": 0.9976,
+    "Moderate Traffic": 0.002,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5512,9 +5512,9 @@
    "current_speed_mph": 67.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9943,
-    "Moderate Traffic": 0.0044,
-    "Heavy Congestion": 0.0013
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5559,9 +5559,9 @@
    "current_speed_mph": 64.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9596,
-    "Moderate Traffic": 0.0291,
-    "Heavy Congestion": 0.0114
+    "Free Flow": 0.9975,
+    "Moderate Traffic": 0.002,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5606,9 +5606,9 @@
    "current_speed_mph": 67.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9954,
-    "Moderate Traffic": 0.0035,
-    "Heavy Congestion": 0.0011
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5653,9 +5653,9 @@
    "current_speed_mph": 62.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8898,
-    "Moderate Traffic": 0.0955,
-    "Heavy Congestion": 0.0147
+    "Free Flow": 0.9897,
+    "Moderate Traffic": 0.0093,
+    "Heavy Congestion": 0.001
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5700,11 +5700,11 @@
    "current_speed_mph": 56.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.3503,
-    "Moderate Traffic": 0.6292,
-    "Heavy Congestion": 0.0205
+    "Free Flow": 0.9072,
+    "Moderate Traffic": 0.0881,
+    "Heavy Congestion": 0.0048
    },
-   "class_in_15min": "Moderate Traffic",
+   "class_in_15min": "Free Flow",
    "forecasts": [
     {
      "horizon_min": 15,
@@ -5747,9 +5747,9 @@
    "current_speed_mph": 66.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9709,
-    "Moderate Traffic": 0.0257,
-    "Heavy Congestion": 0.0035
+    "Free Flow": 0.9981,
+    "Moderate Traffic": 0.0015,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5794,9 +5794,9 @@
    "current_speed_mph": 69.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9966,
-    "Moderate Traffic": 0.0028,
-    "Heavy Congestion": 0.0006
+    "Free Flow": 0.9992,
+    "Moderate Traffic": 0.0006,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5841,9 +5841,9 @@
    "current_speed_mph": 58.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8734,
-    "Moderate Traffic": 0.1136,
-    "Heavy Congestion": 0.013
+    "Free Flow": 0.9874,
+    "Moderate Traffic": 0.0116,
+    "Heavy Congestion": 0.001
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5888,9 +5888,9 @@
    "current_speed_mph": 59.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.6767,
-    "Moderate Traffic": 0.2821,
-    "Heavy Congestion": 0.0412
+    "Free Flow": 0.9676,
+    "Moderate Traffic": 0.0286,
+    "Heavy Congestion": 0.0038
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -5935,11 +5935,11 @@
    "current_speed_mph": 37.2222,
    "current_class": "Moderate Traffic",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.0669,
-    "Moderate Traffic": 0.8552,
-    "Heavy Congestion": 0.0779
+    "Free Flow": 0.5882,
+    "Moderate Traffic": 0.3514,
+    "Heavy Congestion": 0.0604
    },
-   "class_in_15min": "Moderate Traffic",
+   "class_in_15min": "Free Flow",
    "forecasts": [
     {
      "horizon_min": 15,
@@ -5982,9 +5982,9 @@
    "current_speed_mph": 66.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9644,
-    "Moderate Traffic": 0.0335,
-    "Heavy Congestion": 0.0021
+    "Free Flow": 0.9968,
+    "Moderate Traffic": 0.0028,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6029,9 +6029,9 @@
    "current_speed_mph": 67.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9811,
-    "Moderate Traffic": 0.0163,
-    "Heavy Congestion": 0.0026
+    "Free Flow": 0.9988,
+    "Moderate Traffic": 0.001,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6076,9 +6076,9 @@
    "current_speed_mph": 60.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9308,
-    "Moderate Traffic": 0.0598,
-    "Heavy Congestion": 0.0094
+    "Free Flow": 0.9952,
+    "Moderate Traffic": 0.0038,
+    "Heavy Congestion": 0.001
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6123,9 +6123,9 @@
    "current_speed_mph": 64.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9589,
-    "Moderate Traffic": 0.0369,
-    "Heavy Congestion": 0.0042
+    "Free Flow": 0.9982,
+    "Moderate Traffic": 0.0014,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6170,9 +6170,9 @@
    "current_speed_mph": 64.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9874,
-    "Moderate Traffic": 0.0115,
-    "Heavy Congestion": 0.0012
+    "Free Flow": 0.9985,
+    "Moderate Traffic": 0.0012,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6217,9 +6217,9 @@
    "current_speed_mph": 65.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9823,
-    "Moderate Traffic": 0.0173,
-    "Heavy Congestion": 0.0004
+    "Free Flow": 0.9975,
+    "Moderate Traffic": 0.0023,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6264,9 +6264,9 @@
    "current_speed_mph": 62.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9514,
-    "Moderate Traffic": 0.0405,
-    "Heavy Congestion": 0.0081
+    "Free Flow": 0.9931,
+    "Moderate Traffic": 0.0048,
+    "Heavy Congestion": 0.0022
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6311,9 +6311,9 @@
    "current_speed_mph": 62.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9762,
-    "Moderate Traffic": 0.022,
-    "Heavy Congestion": 0.0019
+    "Free Flow": 0.9972,
+    "Moderate Traffic": 0.0023,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6358,9 +6358,9 @@
    "current_speed_mph": 63.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9752,
-    "Moderate Traffic": 0.022,
-    "Heavy Congestion": 0.0029
+    "Free Flow": 0.9978,
+    "Moderate Traffic": 0.0017,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6405,9 +6405,9 @@
    "current_speed_mph": 67.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9938,
-    "Moderate Traffic": 0.0058,
-    "Heavy Congestion": 0.0004
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6452,9 +6452,9 @@
    "current_speed_mph": 63.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9896,
-    "Moderate Traffic": 0.0091,
-    "Heavy Congestion": 0.0012
+    "Free Flow": 0.9985,
+    "Moderate Traffic": 0.0012,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6499,9 +6499,9 @@
    "current_speed_mph": null,
    "current_class": null,
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9117,
-    "Moderate Traffic": 0.0715,
-    "Heavy Congestion": 0.0168
+    "Free Flow": 0.9845,
+    "Moderate Traffic": 0.0086,
+    "Heavy Congestion": 0.0069
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6546,9 +6546,9 @@
    "current_speed_mph": 62.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9792,
-    "Moderate Traffic": 0.019,
-    "Heavy Congestion": 0.0018
+    "Free Flow": 0.9976,
+    "Moderate Traffic": 0.002,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6593,9 +6593,9 @@
    "current_speed_mph": 58.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.7851,
-    "Moderate Traffic": 0.164,
-    "Heavy Congestion": 0.0509
+    "Free Flow": 0.9638,
+    "Moderate Traffic": 0.0264,
+    "Heavy Congestion": 0.0099
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6640,9 +6640,9 @@
    "current_speed_mph": 66.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.978,
-    "Moderate Traffic": 0.019,
-    "Heavy Congestion": 0.0031
+    "Free Flow": 0.9983,
+    "Moderate Traffic": 0.0015,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6687,9 +6687,9 @@
    "current_speed_mph": 64.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.986,
-    "Moderate Traffic": 0.0134,
-    "Heavy Congestion": 0.0005
+    "Free Flow": 0.9985,
+    "Moderate Traffic": 0.0012,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6734,9 +6734,9 @@
    "current_speed_mph": 62.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9432,
-    "Moderate Traffic": 0.0483,
-    "Heavy Congestion": 0.0085
+    "Free Flow": 0.9924,
+    "Moderate Traffic": 0.0064,
+    "Heavy Congestion": 0.0013
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6781,9 +6781,9 @@
    "current_speed_mph": 59.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9909,
-    "Moderate Traffic": 0.0061,
-    "Heavy Congestion": 0.003
+    "Free Flow": 0.9978,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6828,9 +6828,9 @@
    "current_speed_mph": 66.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9929,
-    "Moderate Traffic": 0.0064,
-    "Heavy Congestion": 0.0007
+    "Free Flow": 0.9965,
+    "Moderate Traffic": 0.0026,
+    "Heavy Congestion": 0.001
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6875,9 +6875,9 @@
    "current_speed_mph": 66.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9805,
-    "Moderate Traffic": 0.017,
-    "Heavy Congestion": 0.0025
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6922,9 +6922,9 @@
    "current_speed_mph": 63.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9448,
-    "Moderate Traffic": 0.0455,
-    "Heavy Congestion": 0.0097
+    "Free Flow": 0.9961,
+    "Moderate Traffic": 0.003,
+    "Heavy Congestion": 0.0009
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -6969,9 +6969,9 @@
    "current_speed_mph": 65.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9704,
-    "Moderate Traffic": 0.0271,
-    "Heavy Congestion": 0.0024
+    "Free Flow": 0.998,
+    "Moderate Traffic": 0.0017,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7016,9 +7016,9 @@
    "current_speed_mph": 68.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9957,
-    "Moderate Traffic": 0.0036,
-    "Heavy Congestion": 0.0007
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7063,9 +7063,9 @@
    "current_speed_mph": 65.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9855,
-    "Moderate Traffic": 0.0128,
-    "Heavy Congestion": 0.0017
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7110,9 +7110,9 @@
    "current_speed_mph": 55.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.697,
-    "Moderate Traffic": 0.2881,
-    "Heavy Congestion": 0.0149
+    "Free Flow": 0.9791,
+    "Moderate Traffic": 0.0197,
+    "Heavy Congestion": 0.0012
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7157,9 +7157,9 @@
    "current_speed_mph": 61.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9454,
-    "Moderate Traffic": 0.0445,
-    "Heavy Congestion": 0.0101
+    "Free Flow": 0.9961,
+    "Moderate Traffic": 0.003,
+    "Heavy Congestion": 0.0009
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7204,9 +7204,9 @@
    "current_speed_mph": 65.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9881,
-    "Moderate Traffic": 0.0112,
-    "Heavy Congestion": 0.0007
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7251,9 +7251,9 @@
    "current_speed_mph": 63.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9895,
-    "Moderate Traffic": 0.0094,
-    "Heavy Congestion": 0.0011
+    "Free Flow": 0.9987,
+    "Moderate Traffic": 0.0011,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7298,9 +7298,9 @@
    "current_speed_mph": 63.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9575,
-    "Moderate Traffic": 0.0356,
-    "Heavy Congestion": 0.0068
+    "Free Flow": 0.9944,
+    "Moderate Traffic": 0.0018,
+    "Heavy Congestion": 0.0039
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7345,9 +7345,9 @@
    "current_speed_mph": 56.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8671,
-    "Moderate Traffic": 0.1196,
-    "Heavy Congestion": 0.0132
+    "Free Flow": 0.9903,
+    "Moderate Traffic": 0.0091,
+    "Heavy Congestion": 0.0006
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7392,9 +7392,9 @@
    "current_speed_mph": 66.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9891,
-    "Moderate Traffic": 0.0099,
-    "Heavy Congestion": 0.0011
+    "Free Flow": 0.9987,
+    "Moderate Traffic": 0.0011,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7439,9 +7439,9 @@
    "current_speed_mph": 67.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.7978,
-    "Moderate Traffic": 0.1273,
-    "Heavy Congestion": 0.0749
+    "Free Flow": 0.9881,
+    "Moderate Traffic": 0.0086,
+    "Heavy Congestion": 0.0034
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7486,9 +7486,9 @@
    "current_speed_mph": 65.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8863,
-    "Moderate Traffic": 0.0727,
-    "Heavy Congestion": 0.041
+    "Free Flow": 0.9885,
+    "Moderate Traffic": 0.0051,
+    "Heavy Congestion": 0.0065
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7533,9 +7533,9 @@
    "current_speed_mph": null,
    "current_class": null,
    "class_in_15min_probabilities": {
-    "Free Flow": 0.6287,
-    "Moderate Traffic": 0.288,
-    "Heavy Congestion": 0.0833
+    "Free Flow": 0.9663,
+    "Moderate Traffic": 0.0265,
+    "Heavy Congestion": 0.0071
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7580,9 +7580,9 @@
    "current_speed_mph": null,
    "current_class": null,
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8645,
-    "Moderate Traffic": 0.0692,
-    "Heavy Congestion": 0.0663
+    "Free Flow": 0.9835,
+    "Moderate Traffic": 0.0089,
+    "Heavy Congestion": 0.0077
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7627,9 +7627,9 @@
    "current_speed_mph": 68.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.997,
-    "Moderate Traffic": 0.0023,
-    "Heavy Congestion": 0.0007
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7674,9 +7674,9 @@
    "current_speed_mph": 69.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9377,
-    "Moderate Traffic": 0.0549,
-    "Heavy Congestion": 0.0073
+    "Free Flow": 0.99,
+    "Moderate Traffic": 0.0067,
+    "Heavy Congestion": 0.0033
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7721,9 +7721,9 @@
    "current_speed_mph": 65.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9862,
-    "Moderate Traffic": 0.0123,
-    "Heavy Congestion": 0.0014
+    "Free Flow": 0.9985,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7768,11 +7768,11 @@
    "current_speed_mph": 43.0,
    "current_class": "Moderate Traffic",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.1234,
-    "Moderate Traffic": 0.8442,
-    "Heavy Congestion": 0.0324
+    "Free Flow": 0.7468,
+    "Moderate Traffic": 0.2342,
+    "Heavy Congestion": 0.0189
    },
-   "class_in_15min": "Moderate Traffic",
+   "class_in_15min": "Free Flow",
    "forecasts": [
     {
      "horizon_min": 15,
@@ -7815,9 +7815,9 @@
    "current_speed_mph": null,
    "current_class": null,
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8222,
-    "Moderate Traffic": 0.0847,
-    "Heavy Congestion": 0.0931
+    "Free Flow": 0.9637,
+    "Moderate Traffic": 0.0158,
+    "Heavy Congestion": 0.0205
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7862,9 +7862,9 @@
    "current_speed_mph": 63.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9527,
-    "Moderate Traffic": 0.0445,
-    "Heavy Congestion": 0.0028
+    "Free Flow": 0.997,
+    "Moderate Traffic": 0.0023,
+    "Heavy Congestion": 0.0007
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7909,9 +7909,9 @@
    "current_speed_mph": 68.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.989,
-    "Moderate Traffic": 0.0098,
-    "Heavy Congestion": 0.0013
+    "Free Flow": 0.9989,
+    "Moderate Traffic": 0.0009,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -7956,9 +7956,9 @@
    "current_speed_mph": 68.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9768,
-    "Moderate Traffic": 0.019,
-    "Heavy Congestion": 0.0042
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0014,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8003,9 +8003,9 @@
    "current_speed_mph": 57.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.6871,
-    "Moderate Traffic": 0.2971,
-    "Heavy Congestion": 0.0158
+    "Free Flow": 0.9731,
+    "Moderate Traffic": 0.0252,
+    "Heavy Congestion": 0.0016
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8050,9 +8050,9 @@
    "current_speed_mph": 66.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9431,
-    "Moderate Traffic": 0.0422,
-    "Heavy Congestion": 0.0147
+    "Free Flow": 0.997,
+    "Moderate Traffic": 0.0022,
+    "Heavy Congestion": 0.0007
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8097,9 +8097,9 @@
    "current_speed_mph": 64.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9686,
-    "Moderate Traffic": 0.0306,
-    "Heavy Congestion": 0.0008
+    "Free Flow": 0.9927,
+    "Moderate Traffic": 0.0063,
+    "Heavy Congestion": 0.001
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8144,9 +8144,9 @@
    "current_speed_mph": 68.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9765,
-    "Moderate Traffic": 0.0199,
-    "Heavy Congestion": 0.0036
+    "Free Flow": 0.9981,
+    "Moderate Traffic": 0.0015,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8191,9 +8191,9 @@
    "current_speed_mph": 57.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.7643,
-    "Moderate Traffic": 0.2117,
-    "Heavy Congestion": 0.024
+    "Free Flow": 0.979,
+    "Moderate Traffic": 0.0187,
+    "Heavy Congestion": 0.0023
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8238,9 +8238,9 @@
    "current_speed_mph": 68.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.923,
-    "Moderate Traffic": 0.0513,
-    "Heavy Congestion": 0.0257
+    "Free Flow": 0.9964,
+    "Moderate Traffic": 0.0032,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8285,9 +8285,9 @@
    "current_speed_mph": 66.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.997,
-    "Moderate Traffic": 0.0025,
-    "Heavy Congestion": 0.0005
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8332,9 +8332,9 @@
    "current_speed_mph": 65.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9877,
-    "Moderate Traffic": 0.0105,
-    "Heavy Congestion": 0.0018
+    "Free Flow": 0.998,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8379,9 +8379,9 @@
    "current_speed_mph": 65.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9719,
-    "Moderate Traffic": 0.026,
-    "Heavy Congestion": 0.0022
+    "Free Flow": 0.9982,
+    "Moderate Traffic": 0.0015,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8426,9 +8426,9 @@
    "current_speed_mph": 55.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8743,
-    "Moderate Traffic": 0.1154,
-    "Heavy Congestion": 0.0103
+    "Free Flow": 0.9848,
+    "Moderate Traffic": 0.0142,
+    "Heavy Congestion": 0.001
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8473,9 +8473,9 @@
    "current_speed_mph": 63.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9628,
-    "Moderate Traffic": 0.0289,
-    "Heavy Congestion": 0.0083
+    "Free Flow": 0.9971,
+    "Moderate Traffic": 0.0019,
+    "Heavy Congestion": 0.0011
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8520,9 +8520,9 @@
    "current_speed_mph": 62.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9903,
-    "Moderate Traffic": 0.009,
-    "Heavy Congestion": 0.0007
+    "Free Flow": 0.9986,
+    "Moderate Traffic": 0.0012,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8567,9 +8567,9 @@
    "current_speed_mph": 67.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9948,
-    "Moderate Traffic": 0.0043,
-    "Heavy Congestion": 0.0009
+    "Free Flow": 0.9982,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8614,9 +8614,9 @@
    "current_speed_mph": 68.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9955,
-    "Moderate Traffic": 0.0037,
-    "Heavy Congestion": 0.0008
+    "Free Flow": 0.9992,
+    "Moderate Traffic": 0.0006,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8661,9 +8661,9 @@
    "current_speed_mph": 65.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9828,
-    "Moderate Traffic": 0.0104,
-    "Heavy Congestion": 0.0068
+    "Free Flow": 0.9987,
+    "Moderate Traffic": 0.0011,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8708,9 +8708,9 @@
    "current_speed_mph": 65.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9738,
-    "Moderate Traffic": 0.0235,
-    "Heavy Congestion": 0.0027
+    "Free Flow": 0.998,
+    "Moderate Traffic": 0.0016,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8755,9 +8755,9 @@
    "current_speed_mph": 66.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9835,
-    "Moderate Traffic": 0.0147,
-    "Heavy Congestion": 0.0017
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8802,9 +8802,9 @@
    "current_speed_mph": 62.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.7993,
-    "Moderate Traffic": 0.1459,
-    "Heavy Congestion": 0.0547
+    "Free Flow": 0.974,
+    "Moderate Traffic": 0.0159,
+    "Heavy Congestion": 0.0102
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8849,9 +8849,9 @@
    "current_speed_mph": 68.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9842,
-    "Moderate Traffic": 0.012,
-    "Heavy Congestion": 0.0038
+    "Free Flow": 0.9988,
+    "Moderate Traffic": 0.001,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8896,9 +8896,9 @@
    "current_speed_mph": 57.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.7057,
-    "Moderate Traffic": 0.2575,
-    "Heavy Congestion": 0.0368
+    "Free Flow": 0.9781,
+    "Moderate Traffic": 0.02,
+    "Heavy Congestion": 0.0019
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8943,9 +8943,9 @@
    "current_speed_mph": 67.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9959,
-    "Moderate Traffic": 0.0036,
-    "Heavy Congestion": 0.0005
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -8990,9 +8990,9 @@
    "current_speed_mph": 66.1111,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9908,
-    "Moderate Traffic": 0.0035,
-    "Heavy Congestion": 0.0057
+    "Free Flow": 0.9989,
+    "Moderate Traffic": 0.0008,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9037,9 +9037,9 @@
    "current_speed_mph": 67.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9917,
-    "Moderate Traffic": 0.0073,
-    "Heavy Congestion": 0.001
+    "Free Flow": 0.9988,
+    "Moderate Traffic": 0.001,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9084,9 +9084,9 @@
    "current_speed_mph": 64.3333,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9815,
-    "Moderate Traffic": 0.0174,
-    "Heavy Congestion": 0.0011
+    "Free Flow": 0.9984,
+    "Moderate Traffic": 0.0013,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9131,9 +9131,9 @@
    "current_speed_mph": 52.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.4983,
-    "Moderate Traffic": 0.4884,
-    "Heavy Congestion": 0.0133
+    "Free Flow": 0.9055,
+    "Moderate Traffic": 0.0908,
+    "Heavy Congestion": 0.0037
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9178,9 +9178,9 @@
    "current_speed_mph": 69.5,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9968,
-    "Moderate Traffic": 0.0024,
-    "Heavy Congestion": 0.0007
+    "Free Flow": 0.9992,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9225,11 +9225,11 @@
    "current_speed_mph": null,
    "current_class": null,
    "class_in_15min_probabilities": {
-    "Free Flow": 0.2853,
-    "Moderate Traffic": 0.4809,
-    "Heavy Congestion": 0.2337
+    "Free Flow": 0.6629,
+    "Moderate Traffic": 0.1943,
+    "Heavy Congestion": 0.1428
    },
-   "class_in_15min": "Moderate Traffic",
+   "class_in_15min": "Free Flow",
    "forecasts": [
     {
      "horizon_min": 15,
@@ -9272,9 +9272,9 @@
    "current_speed_mph": 56.0,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.8525,
-    "Moderate Traffic": 0.0889,
-    "Heavy Congestion": 0.0587
+    "Free Flow": 0.9813,
+    "Moderate Traffic": 0.0129,
+    "Heavy Congestion": 0.0058
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9319,9 +9319,9 @@
    "current_speed_mph": 67.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9965,
-    "Moderate Traffic": 0.0028,
-    "Heavy Congestion": 0.0007
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9366,9 +9366,9 @@
    "current_speed_mph": 64.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9748,
-    "Moderate Traffic": 0.0226,
-    "Heavy Congestion": 0.0027
+    "Free Flow": 0.9976,
+    "Moderate Traffic": 0.0018,
+    "Heavy Congestion": 0.0005
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9413,9 +9413,9 @@
    "current_speed_mph": 60.8889,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.7853,
-    "Moderate Traffic": 0.193,
-    "Heavy Congestion": 0.0217
+    "Free Flow": 0.9897,
+    "Moderate Traffic": 0.009,
+    "Heavy Congestion": 0.0014
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9460,9 +9460,9 @@
    "current_speed_mph": 64.2222,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9321,
-    "Moderate Traffic": 0.0608,
-    "Heavy Congestion": 0.0072
+    "Free Flow": 0.9962,
+    "Moderate Traffic": 0.003,
+    "Heavy Congestion": 0.0008
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9507,9 +9507,9 @@
    "current_speed_mph": 66.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9884,
-    "Moderate Traffic": 0.0097,
-    "Heavy Congestion": 0.0019
+    "Free Flow": 0.9981,
+    "Moderate Traffic": 0.0015,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9554,9 +9554,9 @@
    "current_speed_mph": 68.4444,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9686,
-    "Moderate Traffic": 0.0267,
-    "Heavy Congestion": 0.0047
+    "Free Flow": 0.9986,
+    "Moderate Traffic": 0.0011,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9601,9 +9601,9 @@
    "current_speed_mph": 63.5556,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.983,
-    "Moderate Traffic": 0.0157,
-    "Heavy Congestion": 0.0013
+    "Free Flow": 0.9983,
+    "Moderate Traffic": 0.0014,
+    "Heavy Congestion": 0.0003
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9648,9 +9648,9 @@
    "current_speed_mph": 68.6667,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9951,
-    "Moderate Traffic": 0.0037,
-    "Heavy Congestion": 0.0012
+    "Free Flow": 0.9991,
+    "Moderate Traffic": 0.0007,
+    "Heavy Congestion": 0.0002
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
@@ -9695,9 +9695,9 @@
    "current_speed_mph": 61.7778,
    "current_class": "Free Flow",
    "class_in_15min_probabilities": {
-    "Free Flow": 0.9446,
-    "Moderate Traffic": 0.0512,
-    "Heavy Congestion": 0.0041
+    "Free Flow": 0.996,
+    "Moderate Traffic": 0.0035,
+    "Heavy Congestion": 0.0004
    },
    "class_in_15min": "Free Flow",
    "forecasts": [
