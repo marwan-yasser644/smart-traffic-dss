@@ -14,21 +14,39 @@ operator — served by a FastAPI backend and a Next.js dashboard.
 
 ## Quick start (Windows)
 
-Prerequisites: Python 3.11, Node.js 20+, and `data/raw/metr-la.h5` (see
-[docs/dataset.md](docs/dataset.md)).
+Prerequisites: **Python 3.11** (exactly; 3.10 and 3.12 are rejected), Node.js 20+, internet
+access for the first install, and the dataset file placed at `data/raw/metr-la.h5`
+(download link in [docs/dataset.md](docs/dataset.md); it is not redistributed here).
 
 ```powershell
-# 1. Python environment
-python -m venv .venv; .\.venv\Scripts\Activate.ps1; pip install -e "backend[dev]"
-# 2. Verify the dataset, then train everything (about 2–5 min; deterministic, seed 42)
-python backend/scripts/verify_raw_data.py; python backend/scripts/train_all.py
-# 3. Start the API and the dashboard, open http://localhost:3000
+# 1. Python 3.11 environment (~6 min on first install)
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e "backend[dev]"
+# 2. Verify the dataset, then create the trained models in models/ (~2 min)
+.\.venv\Scripts\python.exe backend/scripts/verify_raw_data.py
+.\.venv\Scripts\python.exe backend/scripts/train_all.py
+# 3. Start the API and the dashboard; opens http://localhost:3000 (~1.5 min on first run)
 powershell -ExecutionPolicy Bypass -File scripts\start_demo.ps1
 ```
 
-On Linux/macOS/Git Bash use `scripts/start_demo.sh`. The start scripts install and build the
-dashboard on first run, refuse to start if port 8000 or 3000 is busy, write logs to `logs/`,
-and stop both servers on Ctrl+C. Use `-Rebuild` / `--rebuild` after frontend changes.
+- `py -3.11` is the Windows Python launcher; it picks Python 3.11 even if another version is
+  first on PATH. On Linux/macOS use `python3.11 -m venv .venv` and `.venv/bin/python`.
+- The trained models (`models/*.joblib`) are **not** in Git. A fresh clone has none until
+  step 2's `train_all.py` creates them (measured: 107 s on an 8-core laptop). It is
+  deterministic: it reproduces the committed `reports/models/` outputs exactly; only the
+  provenance fields (timestamp, commit, runtime) in `metrics.json` change.
+- Without trained models the dashboard still runs from the committed precomputed outputs,
+  but `/health` reports `models_available: false`.
+- Step 3 runs `npm ci` and builds the dashboard the first time. The start scripts refuse to
+  start if port 8000 or 3000 is busy, write logs to `logs/`, and stop both servers on Ctrl+C.
+  On Linux/macOS/Git Bash use `scripts/start_demo.sh`. Use `-Rebuild` / `--rebuild` after
+  frontend changes.
+
+## Documentation
+
+- [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md) — 6-minute live-demo walkthrough and Q&A
+- [docs/PROJECT_REPORT.md](docs/PROJECT_REPORT.md) — project report (problem, method, results)
+- [docs/dataset.md](docs/dataset.md), [docs/eda.md](docs/eda.md), [docs/models.md](docs/models.md)
 
 ## Architecture
 
@@ -131,8 +149,13 @@ docs/       dataset, EDA and model documentation; screenshots
 ## Development
 
 ```powershell
-cd backend; pytest; ruff check .; ruff format --check .
-cd frontend; npm run lint; npm run build
+cd backend
+..\.venv\Scripts\python.exe -m pytest
+..\.venv\Scripts\python.exe -m ruff check .
+..\.venv\Scripts\python.exe -m ruff format --check .
+cd ..\frontend
+npm run lint
+npm run build
 ```
 
 `NEXT_PUBLIC_API_URL` (default `http://localhost:8000`) is inlined at **build time**; rebuild
