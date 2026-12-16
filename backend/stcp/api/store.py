@@ -18,8 +18,10 @@ import numpy as np
 import pandas as pd
 
 from stcp.config import DecisionConfig
+from stcp.data.locations import LocationsError, load_sensor_locations
 from stcp.decision.engine import Forecast, Recommendation, SensorState, classify, evaluate
 from stcp.models.thresholds import CLASS_NAMES
+from stcp.provenance import sha256_file
 
 HORIZONS = (15, 30, 60)
 STEP_MINUTES = 5
@@ -48,6 +50,24 @@ def _read_json(path: Path) -> dict | list:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def _load_locations(
+    path: Path | None, expected_sha: str | None, ids: list[str]
+) -> tuple[dict[str, tuple[float, float]] | None, str]:
+    """Official coordinates, or None with a reason. Never guesses; never raises."""
+    if path is None:
+        return None, "not configured"
+    if not path.is_file():
+        return None, f"file not found: {path.name} (run backend/scripts/fetch_sensor_locations.py)"
+    if expected_sha and sha256_file(path) != expected_sha:
+        return None, "checksum does not match data/raw/manifest.json; coordinates not used"
+    try:
+        df = load_sensor_locations(path, ids)
+    except LocationsError as exc:
+        return None, f"validation failed: {exc}"
+    coords = {s: (float(r.latitude), float(r.longitude)) for s, r in df.iterrows()}
+    return coords, "ok (official DCRNN graph_sensor_locations.csv, SHA-256 verified)"
+
+
 @dataclass
 class DemoStore:
     sensors: list[dict]
@@ -62,10 +82,18 @@ class DemoStore:
     models_available: dict[str, bool]
     decision_cfg: DecisionConfig
     default_time: str
+    locations: dict[str, tuple[float, float]] | None = None
+    locations_status: str = "not configured"
 
     @classmethod
     def load(
-        cls, reports_dir: Path, models_dir: Path, decision_cfg: DecisionConfig, default_time: str
+        cls,
+        reports_dir: Path,
+        models_dir: Path,
+        decision_cfg: DecisionConfig,
+        default_time: str,
+        locations_path: Path | None = None,
+        locations_sha256: str | None = None,
     ) -> DemoStore:
         demo = reports_dir / "models" / "demo"
         sensors = _read_json(demo / "sensors.json")
@@ -108,6 +136,9 @@ class DemoStore:
             default_time=default_time,
         )
         store.resolve_time(default_time)  # fail fast on a bad configured default
+        store.locations, store.locations_status = _load_locations(
+            locations_path, locations_sha256, ids
+        )
         return store
 
     # --- time cursor -------------------------------------------------------------------
@@ -176,6 +207,8 @@ class DemoStore:
             "current_speed_mph": cur,
             "current_class": self.class_name(j, cur),
             "free_flow_speed_mph": _num(m["free_flow_speed_mph"]),
+            "latitude": self.locations[m["sensor_id"]][0] if self.locations else None,
+            "longitude": self.locations[m["sensor_id"]][1] if self.locations else None,
         }
 
     def forecasts(self, j: int, i: int) -> list[dict]:

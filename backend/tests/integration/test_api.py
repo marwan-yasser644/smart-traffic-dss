@@ -268,3 +268,70 @@ def test_figures_are_served_read_only(client):
     assert r.status_code in (200, 404)
     if r.status_code == 200:
         assert r.content[:4] == bytes([0x89]) + b"PNG"
+
+
+# --- sensor locations -------------------------------------------------------------------
+
+LOC_ROWS = "\n".join(
+    [
+        "index,sensor_id,latitude,longitude",
+        "0,100,34.10,-118.30",
+        "1,200,34.11,-118.31",
+        "2,300,34.12,-118.32",
+        "",
+    ]
+)
+
+
+def _client_with_locations(artifacts, content, sha=None):
+    import hashlib
+
+    reports, models = artifacts
+    path = reports.parent / "locs.csv"
+    if content is not None:
+        path.write_text(content, encoding="utf-8")
+    expected = (
+        sha
+        if sha is not None
+        else hashlib.sha256(path.read_bytes()).hexdigest()
+        if content
+        else None
+    )
+    store = DemoStore.load(
+        reports,
+        models,
+        DecisionConfig(),
+        "2012-06-11 00:10:00",
+        locations_path=path,
+        locations_sha256=expected,
+    )
+    return TestClient(create_app(store, RecommendationLog(reports.parent / "app.db")))
+
+
+def test_sensors_include_official_coordinates(artifacts):
+    c = _client_with_locations(artifacts, LOC_ROWS)
+    health = c.get("/health").json()
+    assert health["locations_available"] is True and health["locations_status"].startswith("ok")
+    by_id = {s["sensor_id"]: s for s in c.get("/sensors").json()["sensors"]}
+    assert (by_id["100"]["latitude"], by_id["100"]["longitude"]) == (34.10, -118.30)
+    assert c.get("/sensors/300").json()["latitude"] == 34.12
+
+
+def test_missing_locations_file_gives_null_coordinates(artifacts):
+    c = _client_with_locations(artifacts, None)
+    health = c.get("/health").json()
+    assert health["locations_available"] is False and "not found" in health["locations_status"]
+    assert all(s["latitude"] is None for s in c.get("/sensors").json()["sensors"])
+
+
+def test_checksum_mismatch_is_not_used(artifacts):
+    c = _client_with_locations(artifacts, LOC_ROWS, sha="0" * 64)
+    assert "checksum" in c.get("/health").json()["locations_status"]
+    assert c.get("/sensors").json()["sensors"][0]["longitude"] is None
+
+
+def test_invalid_locations_are_not_used(artifacts):
+    bad = LOC_ROWS.replace("2,300,34.12,-118.32", "2,300,40.71,-74.00")  # New York
+    c = _client_with_locations(artifacts, bad)
+    assert "validation failed" in c.get("/health").json()["locations_status"]
+    assert c.get("/sensors").json()["sensors"][2]["latitude"] is None

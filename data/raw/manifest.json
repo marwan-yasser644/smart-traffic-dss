@@ -31,5 +31,22 @@
     "status": "Not clearly established.",
     "note": "The DCRNN repository's MIT license covers its code; no explicit license or terms of use for the data were found. Do not assume the dataset is MIT licensed. Do not redistribute the raw file."
   },
-  "git": "The raw dataset is intentionally excluded from Git (.gitignore: data/raw/*). Only this manifest is tracked."
+  "git": "The raw dataset is intentionally excluded from Git (.gitignore: data/raw/*). Only this manifest is tracked.",
+  "sensor_locations": {
+    "file": "sensor_graph/graph_sensor_locations.csv",
+    "source_url": "https://raw.githubusercontent.com/liyaguang/DCRNN/602afd9d767d3aa1c9b3eac51710d6aeee12c227/data/sensor_graph/graph_sensor_locations.csv",
+    "source_repository": "https://github.com/liyaguang/DCRNN",
+    "source_commit": "602afd9d767d3aa1c9b3eac51710d6aeee12c227",
+    "size_bytes": 6341,
+    "sha256": "eb8ea96e07358b45d0e4ba3b89c2673fa20c54af50150249e627389e749ade6f",
+    "columns": [
+      "index",
+      "sensor_id",
+      "latitude",
+      "longitude"
+    ],
+    "license": "Distributed in the DCRNN repository under the MIT License (Copyright (c) 2017 Yaguang Li). The underlying sensor data originates from Los Angeles County highway loop detectors; no separate terms were found for the coordinates.",
+    "verified": "2026-12-16: 207 rows; sensor ids identical to metr-la.h5 columns (same set and order); no duplicate ids; latitude 34.04301-34.22164, longitude -118.5368 to -118.1829 (Los Angeles County).",
+    "git": "Not committed (data/raw/* is gitignored). Fetch with backend/scripts/fetch_sensor_locations.py, which verifies this SHA-256."
+  }
 }

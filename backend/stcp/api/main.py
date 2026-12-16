@@ -5,8 +5,10 @@ Run with ``python backend/scripts/serve.py``. Interactive docs at ``/docs``.
 
 from __future__ import annotations
 
+import json
 from collections import Counter
 from dataclasses import asdict
+from pathlib import Path
 
 from fastapi import Body, FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
@@ -26,6 +28,13 @@ REPLAY_NOTE = (
 )
 
 
+def _manifest_locations_sha(manifest: Path) -> str | None:
+    try:
+        return json.loads(manifest.read_text(encoding="utf-8"))["sensor_locations"]["sha256"]
+    except (OSError, KeyError, json.JSONDecodeError):
+        return None
+
+
 def create_app(store: DemoStore | None = None, log: RecommendationLog | None = None) -> FastAPI:
     """Build the app. Artifacts are loaded here, once, before serving any request."""
     settings = get_settings()
@@ -35,6 +44,8 @@ def create_app(store: DemoStore | None = None, log: RecommendationLog | None = N
             settings.paths.models,
             settings.decision,
             settings.api.demo_time,
+            locations_path=settings.paths.raw_data / settings.dataset.locations_filename,
+            locations_sha256=_manifest_locations_sha(settings.paths.raw_data / "manifest.json"),
         )
     app = FastAPI(
         title="STCP-DSS API",
@@ -93,6 +104,8 @@ def create_app(store: DemoStore | None = None, log: RecommendationLog | None = N
             models_available=s.models_available,
             artifacts_git_commit=git.get("commit"),
             artifacts_git_dirty=git.get("dirty"),
+            locations_available=s.locations is not None,
+            locations_status=s.locations_status,
         )
 
     @app.get("/sensors", response_model=schemas.SensorsResponse)

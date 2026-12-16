@@ -20,6 +20,8 @@ class Health(BaseModel):
     models_available: dict[str, bool]
     artifacts_git_commit: str | None
     artifacts_git_dirty: bool | None
+    locations_available: bool = False
+    locations_status: str = "not configured"
 
 
 class SensorSummary(BaseModel):
@@ -29,6 +31,8 @@ class SensorSummary(BaseModel):
     current_speed_mph: float | None
     current_class: str | None
     free_flow_speed_mph: float | None
+    latitude: float | None = None  # official locations file only; null if unavailable
+    longitude: float | None = None
 
 
 class SensorsResponse(BaseModel):
