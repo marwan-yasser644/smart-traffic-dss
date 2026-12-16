@@ -6,7 +6,7 @@ Every number in this document is copied from `reports/eda/summary.json`, generat
 | Provenance | Value |
 |---|---|
 | Dataset SHA-256 | `64784b76d6fb8ec9bff4b6decafb354da2bb37840468fdccee5044e511277c05` |
-| Source Git commit | `c954d361ec3c796aa77b08d19e192e1929f37df0` (with uncommitted Phase 2.4 EDA code; `source_git.dirty = true`) |
+| Source Git commit | `918f29330a45fb4f8d94231bc8d7f2905a1374fd` (clean working tree; `source_git.dirty = false`) |
 | Shape | 34,272 timestamps × 207 sensors, 2012-03-01 00:00 to 2012-06-27 23:55 |
 
 Labels: **Measured** = computed by the pipeline. **Interpretation** = our reading of a

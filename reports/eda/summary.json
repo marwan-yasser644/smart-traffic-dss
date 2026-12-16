@@ -1,0 +1,1534 @@
+{
+  "provenance": {
+    "generated_utc": "2026-12-16T07:27:15+00:00",
+    "source_git": {
+      "commit": "918f29330a45fb4f8d94231bc8d7f2905a1374fd",
+      "dirty": false
+    },
+    "dataset_file": "metr-la.h5",
+    "dataset_sha256": "64784b76d6fb8ec9bff4b6decafb354da2bb37840468fdccee5044e511277c05"
+  },
+  "parameters": {
+    "zero_sentinel": 0.0,
+    "zero_policy": "Masked view treats sentinel readings as missing (assumption).",
+    "histogram_bin_width_mph": 1.0,
+    "min_pair_overlap_steps": 2016,
+    "robust_z_threshold": 3.0,
+    "low_speed_percentile": 25.0,
+    "flat_run_min_steps": 12,
+    "exploratory_speed_threshold_mph": 30.0,
+    "exploratory_threshold_source": "config classification.moderate_min_speed (provisional; not derived from data)",
+    "split": {
+      "train": 0.7,
+      "validation": 0.1,
+      "test": 0.2
+    }
+  },
+  "consistency_checks": {
+    "raw_zero_pct": {
+      "measured": 8.1094,
+      "expected": 8.1094,
+      "match": true
+    },
+    "all_zero_timestamps": {
+      "measured": 2148,
+      "expected": 2148,
+      "match": true
+    },
+    "nonzero_max": {
+      "measured": 70.0,
+      "expected": 70.0,
+      "match": true
+    },
+    "outage_mask_rows": {
+      "measured": 2148,
+      "expected": 2148,
+      "match": true
+    }
+  },
+  "partitions": {
+    "train": {
+      "rows": 23990,
+      "start": "2012-03-01 00:00:00",
+      "end": "2012-05-23 07:05:00"
+    },
+    "validation": {
+      "rows": 3427,
+      "start": "2012-05-23 07:10:00",
+      "end": "2012-06-04 04:40:00"
+    },
+    "test": {
+      "rows": 6855,
+      "start": "2012-06-04 04:45:00",
+      "end": "2012-06-27 23:55:00"
+    }
+  },
+  "full_dataset_descriptive": {
+    "shape": [
+      34272,
+      207
+    ],
+    "start": "2012-03-01 00:00:00",
+    "end": "2012-06-27 23:55:00",
+    "distribution": {
+      "raw_all_readings": {
+        "count": 7094304,
+        "mean": 53.719,
+        "std": 20.2614,
+        "min": 0.0,
+        "max": 70.0,
+        "p1": 0.0,
+        "p5": 0.0,
+        "p25": 53.125,
+        "p50": 62.4444,
+        "p75": 66.25,
+        "p95": 68.875,
+        "p99": 69.6667,
+        "median": 62.4444
+      },
+      "masked_nonzero": {
+        "count": 6519002,
+        "mean": 58.4597,
+        "std": 13.0236,
+        "min": 0.3333,
+        "max": 70.0,
+        "p1": 13.125,
+        "p5": 25.625,
+        "p25": 57.125,
+        "p50": 63.2222,
+        "p75": 66.5,
+        "p95": 68.8889,
+        "p99": 69.75,
+        "median": 63.2222
+      },
+      "readings_at_cap": 33073,
+      "cap_value": 70.0,
+      "per_sensor_mean": {
+        "min": 30.8946,
+        "median": 59.7197,
+        "max": 67.7266,
+        "argmax": "767455"
+      },
+      "per_sensor_std": {
+        "min": 1.9947,
+        "median": 10.2258,
+        "max": 23.9399,
+        "argmax": "717462"
+      },
+      "per_sensor_pct_at_cap": {
+        "min": 0.0,
+        "median": 0.0571,
+        "max": 28.2367,
+        "argmax": "772669"
+      }
+    },
+    "temporal": {
+      "hourly_profile": [
+        {
+          "key": 0,
+          "mean": 62.8894,
+          "median": 62.7125,
+          "q25": 61.9882,
+          "q75": 63.8646,
+          "n_timestamps": 1299
+        },
+        {
+          "key": 1,
+          "mean": 62.066,
+          "median": 61.6016,
+          "q25": 60.8144,
+          "q75": 63.3502,
+          "n_timestamps": 1328
+        },
+        {
+          "key": 2,
+          "mean": 61.1134,
+          "median": 60.5399,
+          "q25": 59.6194,
+          "q75": 62.6597,
+          "n_timestamps": 1312
+        },
+        {
+          "key": 3,
+          "mean": 59.8334,
+          "median": 59.0847,
+          "q25": 58.1337,
+          "q75": 61.2962,
+          "n_timestamps": 1313
+        },
+        {
+          "key": 4,
+          "mean": 60.3213,
+          "median": 60.2039,
+          "q25": 59.0359,
+          "q75": 61.1613,
+          "n_timestamps": 1325
+        },
+        {
+          "key": 5,
+          "mean": 62.0331,
+          "median": 62.0903,
+          "q25": 61.2679,
+          "q75": 62.7973,
+          "n_timestamps": 1320
+        },
+        {
+          "key": 6,
+          "mean": 60.6886,
+          "median": 60.6459,
+          "q25": 58.7697,
+          "q75": 62.7552,
+          "n_timestamps": 1306
+        },
+        {
+          "key": 7,
+          "mean": 56.2032,
+          "median": 55.0897,
+          "q25": 51.3072,
+          "q75": 63.6533,
+          "n_timestamps": 1315
+        },
+        {
+          "key": 8,
+          "mean": 53.9837,
+          "median": 51.1331,
+          "q25": 48.0998,
+          "q75": 63.826,
+          "n_timestamps": 1313
+        },
+        {
+          "key": 9,
+          "mean": 56.1255,
+          "median": 54.4591,
+          "q25": 51.9634,
+          "q75": 62.4152,
+          "n_timestamps": 1307
+        },
+        {
+          "key": 10,
+          "mean": 58.0729,
+          "median": 57.5082,
+          "q25": 55.5342,
+          "q75": 60.4861,
+          "n_timestamps": 1309
+        },
+        {
+          "key": 11,
+          "mean": 58.6381,
+          "median": 58.5494,
+          "q25": 56.7614,
+          "q75": 60.3112,
+          "n_timestamps": 1344
+        },
+        {
+          "key": 12,
+          "mean": 58.2871,
+          "median": 58.5867,
+          "q25": 56.3477,
+          "q75": 60.2797,
+          "n_timestamps": 1340
+        },
+        {
+          "key": 13,
+          "mean": 57.7849,
+          "median": 58.353,
+          "q25": 55.8242,
+          "q75": 59.9956,
+          "n_timestamps": 1335
+        },
+        {
+          "key": 14,
+          "mean": 56.5977,
+          "median": 56.907,
+          "q25": 54.3977,
+          "q75": 59.2114,
+          "n_timestamps": 1343
+        },
+        {
+          "key": 15,
+          "mean": 53.9872,
+          "median": 54.2783,
+          "q25": 50.6253,
+          "q75": 57.1574,
+          "n_timestamps": 1366
+        },
+        {
+          "key": 16,
+          "mean": 51.4006,
+          "median": 50.7912,
+          "q25": 46.0808,
+          "q75": 55.9227,
+          "n_timestamps": 1383
+        },
+        {
+          "key": 17,
+          "mean": 49.8304,
+          "median": 47.4383,
+          "q25": 44.2027,
+          "q75": 55.4544,
+          "n_timestamps": 1370
+        },
+        {
+          "key": 18,
+          "mean": 52.7726,
+          "median": 51.8368,
+          "q25": 47.8202,
+          "q75": 57.4617,
+          "n_timestamps": 1356
+        },
+        {
+          "key": 19,
+          "mean": 59.1766,
+          "median": 59.5554,
+          "q25": 56.8952,
+          "q75": 62.1743,
+          "n_timestamps": 1378
+        },
+        {
+          "key": 20,
+          "mean": 62.301,
+          "median": 62.7545,
+          "q25": 61.3415,
+          "q75": 63.466,
+          "n_timestamps": 1393
+        },
+        {
+          "key": 21,
+          "mean": 62.8942,
+          "median": 63.2203,
+          "q25": 62.5857,
+          "q75": 63.6537,
+          "n_timestamps": 1361
+        },
+        {
+          "key": 22,
+          "mean": 62.955,
+          "median": 63.2708,
+          "q25": 62.5716,
+          "q75": 63.7247,
+          "n_timestamps": 1351
+        },
+        {
+          "key": 23,
+          "mean": 62.9249,
+          "median": 63.0018,
+          "q25": 62.4783,
+          "q75": 63.5573,
+          "n_timestamps": 1357
+        }
+      ],
+      "hourly_profile_weekdays_only": [
+        {
+          "key": 0,
+          "mean": 62.4805,
+          "median": 62.3818,
+          "q25": 61.846,
+          "q75": 62.9892,
+          "n_timestamps": 920
+        },
+        {
+          "key": 1,
+          "mean": 61.2156,
+          "median": 61.0929,
+          "q25": 60.5022,
+          "q75": 61.8412,
+          "n_timestamps": 943
+        },
+        {
+          "key": 2,
+          "mean": 60.0915,
+          "median": 60.0274,
+          "q25": 59.3752,
+          "q75": 60.7947,
+          "n_timestamps": 950
+        },
+        {
+          "key": 3,
+          "mean": 58.6285,
+          "median": 58.5046,
+          "q25": 57.8446,
+          "q75": 59.2992,
+          "n_timestamps": 941
+        },
+        {
+          "key": 4,
+          "mean": 59.5524,
+          "median": 59.7014,
+          "q25": 58.6102,
+          "q75": 60.4332,
+          "n_timestamps": 962
+        },
+        {
+          "key": 5,
+          "mean": 61.7398,
+          "median": 61.9039,
+          "q25": 61.1534,
+          "q75": 62.4635,
+          "n_timestamps": 960
+        },
+        {
+          "key": 6,
+          "mean": 59.5182,
+          "median": 59.6403,
+          "q25": 58.2116,
+          "q75": 61.0835,
+          "n_timestamps": 958
+        },
+        {
+          "key": 7,
+          "mean": 53.1321,
+          "median": 53.0915,
+          "q25": 50.0843,
+          "q75": 55.7666,
+          "n_timestamps": 959
+        },
+        {
+          "key": 8,
+          "mean": 49.8073,
+          "median": 49.3116,
+          "q25": 47.2548,
+          "q75": 51.7113,
+          "n_timestamps": 942
+        },
+        {
+          "key": 9,
+          "mean": 53.0458,
+          "median": 52.9356,
+          "q25": 51.2349,
+          "q75": 54.9225,
+          "n_timestamps": 935
+        },
+        {
+          "key": 10,
+          "mean": 56.3602,
+          "median": 56.5106,
+          "q25": 54.89,
+          "q75": 58.0948,
+          "n_timestamps": 939
+        },
+        {
+          "key": 11,
+          "mean": 57.9395,
+          "median": 57.9873,
+          "q25": 56.5265,
+          "q75": 59.5817,
+          "n_timestamps": 964
+        },
+        {
+          "key": 12,
+          "mean": 58.2278,
+          "median": 58.6806,
+          "q25": 56.9092,
+          "q75": 59.998,
+          "n_timestamps": 956
+        },
+        {
+          "key": 13,
+          "mean": 58.0144,
+          "median": 58.628,
+          "q25": 56.8243,
+          "q75": 60.0054,
+          "n_timestamps": 957
+        },
+        {
+          "key": 14,
+          "mean": 56.2152,
+          "median": 56.9252,
+          "q25": 54.178,
+          "q75": 58.9092,
+          "n_timestamps": 958
+        },
+        {
+          "key": 15,
+          "mean": 52.2626,
+          "median": 52.5737,
+          "q25": 49.1348,
+          "q75": 55.4824,
+          "n_timestamps": 969
+        },
+        {
+          "key": 16,
+          "mean": 48.5705,
+          "median": 48.0712,
+          "q25": 45.1033,
+          "q75": 51.6473,
+          "n_timestamps": 992
+        },
+        {
+          "key": 17,
+          "mean": 46.2992,
+          "median": 45.5349,
+          "q25": 43.2249,
+          "q75": 48.642,
+          "n_timestamps": 994
+        },
+        {
+          "key": 18,
+          "mean": 49.8701,
+          "median": 49.7117,
+          "q25": 46.8264,
+          "q75": 52.5127,
+          "n_timestamps": 984
+        },
+        {
+          "key": 19,
+          "mean": 58.192,
+          "median": 58.5755,
+          "q25": 55.7167,
+          "q75": 60.9804,
+          "n_timestamps": 988
+        },
+        {
+          "key": 20,
+          "mean": 62.3218,
+          "median": 62.8235,
+          "q25": 61.5926,
+          "q75": 63.4499,
+          "n_timestamps": 994
+        },
+        {
+          "key": 21,
+          "mean": 63.1339,
+          "median": 63.3157,
+          "q25": 62.8584,
+          "q75": 63.667,
+          "n_timestamps": 989
+        },
+        {
+          "key": 22,
+          "mean": 63.1165,
+          "median": 63.3159,
+          "q25": 62.7944,
+          "q75": 63.681,
+          "n_timestamps": 991
+        },
+        {
+          "key": 23,
+          "mean": 62.8312,
+          "median": 62.9453,
+          "q25": 62.5289,
+          "q75": 63.3666,
+          "n_timestamps": 995
+        }
+      ],
+      "low_speed_hours_all_days": [
+        8,
+        9,
+        15,
+        16,
+        17,
+        18
+      ],
+      "low_speed_hours_weekdays": [
+        8,
+        9,
+        15,
+        16,
+        17,
+        18
+      ],
+      "min_mean_hour_weekdays": 17,
+      "max_mean_hour_weekdays": 21,
+      "weekday_profile": [
+        {
+          "weekday": "Mon",
+          "mean": 59.2112,
+          "median": 60.4589,
+          "n_days": 17,
+          "n_timestamps": 4400
+        },
+        {
+          "weekday": "Tue",
+          "mean": 57.2804,
+          "median": 58.7539,
+          "n_days": 17,
+          "n_timestamps": 4627
+        },
+        {
+          "weekday": "Wed",
+          "mean": 56.8911,
+          "median": 58.537,
+          "n_days": 17,
+          "n_timestamps": 4715
+        },
+        {
+          "weekday": "Thu",
+          "mean": 56.3489,
+          "median": 58.2135,
+          "n_days": 17,
+          "n_timestamps": 4732
+        },
+        {
+          "weekday": "Fri",
+          "mean": 56.31,
+          "median": 58.2483,
+          "n_days": 17,
+          "n_timestamps": 4666
+        },
+        {
+          "weekday": "Sat",
+          "mean": 60.2411,
+          "median": 61.2588,
+          "n_days": 17,
+          "n_timestamps": 4659
+        },
+        {
+          "weekday": "Sun",
+          "mean": 63.1982,
+          "median": 63.9665,
+          "n_days": 17,
+          "n_timestamps": 4325
+        }
+      ],
+      "weekday_hour_mean_min": {
+        "value": 43.5767,
+        "weekday": "Thu",
+        "hour": 17
+      },
+      "below_threshold_share_max": {
+        "value_pct": 33.4427,
+        "weekday": "Thu",
+        "hour": 17
+      },
+      "holidays": {
+        "2012-05-28": {
+          "name": "Memorial Day (US)",
+          "daily_mean": 64.3134,
+          "median_of_other_mondays": 58.8446
+        }
+      }
+    },
+    "missingness_raw_view": {
+      "raw_zero_count": 575302,
+      "raw_zero_pct": 8.1094,
+      "all_zero_timestamps": 2148,
+      "outage_blocks": {
+        "count": 97,
+        "longest_steps": 381,
+        "top5": [
+          {
+            "start": "2012-03-26 08:25:00",
+            "end": "2012-03-27 16:05:00",
+            "n_steps": 381
+          },
+          {
+            "start": "2012-06-16 21:30:00",
+            "end": "2012-06-17 11:15:00",
+            "n_steps": 166
+          },
+          {
+            "start": "2012-06-17 21:15:00",
+            "end": "2012-06-18 11:00:00",
+            "n_steps": 166
+          },
+          {
+            "start": "2012-04-25 00:15:00",
+            "end": "2012-04-25 13:10:00",
+            "n_steps": 156
+          },
+          {
+            "start": "2012-04-08 04:10:00",
+            "end": "2012-04-08 14:40:00",
+            "n_steps": 127
+          }
+        ]
+      },
+      "zero_pct_per_sensor_all": {
+        "min": 6.2675,
+        "median": 6.9736,
+        "max": 20.1039,
+        "argmax": "718076"
+      },
+      "zero_pct_per_sensor_excl_outages": {
+        "min": 0.0,
+        "median": 0.7533,
+        "max": 14.7615,
+        "argmax": "718076"
+      },
+      "sensors_zero_pct_excl_outages_over_10": 4,
+      "zero_pct_by_month": {
+        "2012-03": 9.0375,
+        "2012-04": 8.3787,
+        "2012-05": 2.6276,
+        "2012-06": 13.0382
+      },
+      "zero_pct_by_hour": {
+        "0": 10.446,
+        "1": 8.6723,
+        "2": 9.8831,
+        "3": 9.8509,
+        "4": 8.8026,
+        "5": 8.876,
+        "6": 9.8083,
+        "7": 9.5035,
+        "8": 10.0648,
+        "9": 10.0644,
+        "10": 9.8411,
+        "11": 7.6253,
+        "12": 8.2342,
+        "13": 8.9115,
+        "14": 8.5055,
+        "15": 7.1601,
+        "16": 6.0596,
+        "17": 6.6581,
+        "18": 7.2021,
+        "19": 5.3583,
+        "20": 3.9645,
+        "21": 5.9696,
+        "22": 6.722,
+        "23": 6.4405
+      },
+      "zero_runs": {
+        "count": 25963,
+        "median_steps": 2.0,
+        "share_le_1_hour_pct": 75.908,
+        "share_ge_1_day_pct": 1.0823,
+        "max_steps": 1683
+      },
+      "flat_nonzero_runs": {
+        "count": 135,
+        "sensors_affected": 7,
+        "runs_at_cap": 125,
+        "runs_below_cap": 10,
+        "sensors_with_runs_below_cap": [
+          "717804",
+          "718076",
+          "718496",
+          "772669"
+        ],
+        "total_steps": 3429,
+        "longest_steps": 82,
+        "top5": [
+          {
+            "sensor_id": "718076",
+            "start": "2012-03-07 09:25:00",
+            "end": "2012-03-07 16:10:00",
+            "n_steps": 82,
+            "value": 64.0
+          },
+          {
+            "sensor_id": "772669",
+            "start": "2012-04-30 23:40:00",
+            "end": "2012-05-01 04:45:00",
+            "n_steps": 62,
+            "value": 70.0
+          },
+          {
+            "sensor_id": "772669",
+            "start": "2012-05-14 00:30:00",
+            "end": "2012-05-14 05:05:00",
+            "n_steps": 56,
+            "value": 70.0
+          },
+          {
+            "sensor_id": "772669",
+            "start": "2012-06-03 23:50:00",
+            "end": "2012-06-04 04:25:00",
+            "n_steps": 56,
+            "value": 70.0
+          },
+          {
+            "sensor_id": "772669",
+            "start": "2012-05-29 00:40:00",
+            "end": "2012-05-29 05:05:00",
+            "n_steps": 54,
+            "value": 70.0
+          }
+        ]
+      },
+      "per_partition": {
+        "train": {
+          "raw_zero_pct": 7.1322,
+          "all_zero_timestamps": 1301
+        },
+        "validation": {
+          "raw_zero_pct": 6.9622,
+          "all_zero_timestamps": 181
+        },
+        "test": {
+          "raw_zero_pct": 12.1025,
+          "all_zero_timestamps": 666
+        }
+      }
+    },
+    "sensors": {
+      "representative": {
+        "median_mean": "769847",
+        "highest_std": "717462",
+        "lowest_mean": "771667",
+        "highest_zero_pct": "718076"
+      },
+      "unusual_flags": [
+        {
+          "sensor_id": "716339",
+          "metric": "mean",
+          "value": 40.3807,
+          "robust_z": -3.4425
+        },
+        {
+          "sensor_id": "771667",
+          "metric": "mean",
+          "value": 30.8946,
+          "robust_z": -5.1312
+        },
+        {
+          "sensor_id": "716955",
+          "metric": "mean",
+          "value": 38.8265,
+          "robust_z": -3.7192
+        },
+        {
+          "sensor_id": "773023",
+          "metric": "mean",
+          "value": 38.4716,
+          "robust_z": -3.7824
+        },
+        {
+          "sensor_id": "764853",
+          "metric": "mean",
+          "value": 40.7552,
+          "robust_z": -3.3759
+        },
+        {
+          "sensor_id": "771673",
+          "metric": "mean",
+          "value": 32.763,
+          "robust_z": -4.7986
+        },
+        {
+          "sensor_id": "772167",
+          "metric": "mean",
+          "value": 40.5102,
+          "robust_z": -3.4195
+        },
+        {
+          "sensor_id": "773869",
+          "metric": "zero_pct_excl_outages",
+          "value": 5.2764,
+          "robust_z": 4.1527
+        },
+        {
+          "sensor_id": "767471",
+          "metric": "zero_pct_excl_outages",
+          "value": 5.9986,
+          "robust_z": 4.8157
+        },
+        {
+          "sensor_id": "769405",
+          "metric": "zero_pct_excl_outages",
+          "value": 9.9552,
+          "robust_z": 8.4483
+        },
+        {
+          "sensor_id": "717804",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.9122,
+          "robust_z": 3.8183
+        },
+        {
+          "sensor_id": "760987",
+          "metric": "zero_pct_excl_outages",
+          "value": 10.5342,
+          "robust_z": 8.9799
+        },
+        {
+          "sensor_id": "718204",
+          "metric": "zero_pct_excl_outages",
+          "value": 7.717,
+          "robust_z": 6.3934
+        },
+        {
+          "sensor_id": "769418",
+          "metric": "zero_pct_excl_outages",
+          "value": 9.9645,
+          "robust_z": 8.4569
+        },
+        {
+          "sensor_id": "767609",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.8126,
+          "robust_z": 3.7268
+        },
+        {
+          "sensor_id": "767470",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.1869,
+          "robust_z": 3.1524
+        },
+        {
+          "sensor_id": "716955",
+          "metric": "zero_pct_excl_outages",
+          "value": 10.0423,
+          "robust_z": 8.5283
+        },
+        {
+          "sensor_id": "769444",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.7379,
+          "robust_z": 3.6583
+        },
+        {
+          "sensor_id": "769443",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.7628,
+          "robust_z": 3.6811
+        },
+        {
+          "sensor_id": "767610",
+          "metric": "zero_pct_excl_outages",
+          "value": 5.4103,
+          "robust_z": 4.2756
+        },
+        {
+          "sensor_id": "717490",
+          "metric": "zero_pct_excl_outages",
+          "value": 5.8803,
+          "robust_z": 4.7071
+        },
+        {
+          "sensor_id": "717491",
+          "metric": "zero_pct_excl_outages",
+          "value": 5.8461,
+          "robust_z": 4.6757
+        },
+        {
+          "sensor_id": "769431",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.7472,
+          "robust_z": 3.6668
+        },
+        {
+          "sensor_id": "769430",
+          "metric": "zero_pct_excl_outages",
+          "value": 6.0391,
+          "robust_z": 4.8529
+        },
+        {
+          "sensor_id": "767585",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.5293,
+          "robust_z": 3.4668
+        },
+        {
+          "sensor_id": "717481",
+          "metric": "zero_pct_excl_outages",
+          "value": 9.3855,
+          "robust_z": 7.9253
+        },
+        {
+          "sensor_id": "718076",
+          "metric": "zero_pct_excl_outages",
+          "value": 14.7615,
+          "robust_z": 12.8611
+        },
+        {
+          "sensor_id": "718072",
+          "metric": "zero_pct_excl_outages",
+          "value": 6.1698,
+          "robust_z": 4.9729
+        },
+        {
+          "sensor_id": "767455",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.4235,
+          "robust_z": 3.3696
+        },
+        {
+          "sensor_id": "767454",
+          "metric": "zero_pct_excl_outages",
+          "value": 6.5621,
+          "robust_z": 5.333
+        },
+        {
+          "sensor_id": "717576",
+          "metric": "zero_pct_excl_outages",
+          "value": 7.8664,
+          "robust_z": 6.5306
+        },
+        {
+          "sensor_id": "717472",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.7784,
+          "robust_z": 3.6954
+        },
+        {
+          "sensor_id": "759591",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.1215,
+          "robust_z": 3.0924
+        },
+        {
+          "sensor_id": "718496",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.7286,
+          "robust_z": 3.6497
+        },
+        {
+          "sensor_id": "717508",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.4671,
+          "robust_z": 3.4096
+        },
+        {
+          "sensor_id": "772669",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.6165,
+          "robust_z": 3.5468
+        },
+        {
+          "sensor_id": "716939",
+          "metric": "zero_pct_excl_outages",
+          "value": 13.4354,
+          "robust_z": 11.6435
+        },
+        {
+          "sensor_id": "717510",
+          "metric": "zero_pct_excl_outages",
+          "value": 9.3637,
+          "robust_z": 7.9053
+        },
+        {
+          "sensor_id": "717513",
+          "metric": "zero_pct_excl_outages",
+          "value": 8.3147,
+          "robust_z": 6.9421
+        },
+        {
+          "sensor_id": "759772",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.9932,
+          "robust_z": 3.8926
+        },
+        {
+          "sensor_id": "774204",
+          "metric": "zero_pct_excl_outages",
+          "value": 4.6601,
+          "robust_z": 3.5868
+        }
+      ]
+    },
+    "correlation": {
+      "method": "Pearson, pairwise-complete on masked view",
+      "pairs_total": 21321,
+      "ordinary": {
+        "pairs_insufficient_overlap": 0,
+        "count": 21321,
+        "mean": 0.2117,
+        "std": 0.2293,
+        "min": -0.4826,
+        "max": 0.9812,
+        "p1": -0.2345,
+        "p5": -0.1207,
+        "p25": 0.0452,
+        "p50": 0.1839,
+        "p75": 0.3719,
+        "p95": 0.6083,
+        "p99": 0.8022,
+        "median": 0.1839
+      },
+      "deseasonalized": {
+        "pairs_insufficient_overlap": 0,
+        "count": 21321,
+        "mean": 0.0791,
+        "std": 0.0983,
+        "min": -0.0916,
+        "max": 0.927,
+        "p1": -0.0171,
+        "p5": 0.0001,
+        "p25": 0.0261,
+        "p50": 0.0549,
+        "p75": 0.0988,
+        "p95": 0.2241,
+        "p99": 0.5709,
+        "median": 0.0549
+      }
+    }
+  },
+  "training_partition_only": {
+    "note": "Use only these values for modelling decisions in later phases.",
+    "masked_nonzero_distribution": {
+      "count": 4611750,
+      "mean": 58.5843,
+      "std": 12.8229,
+      "min": 0.3333,
+      "max": 70.0,
+      "p1": 13.5,
+      "p5": 26.25,
+      "p25": 57.2222,
+      "p50": 63.2222,
+      "p75": 66.5,
+      "p95": 68.8889,
+      "p99": 69.75,
+      "median": 63.2222
+    },
+    "zero_pct_per_sensor_excl_outages": {
+      "min": 0.0,
+      "median": 0.379,
+      "max": 18.5729,
+      "argmax": "718076"
+    },
+    "unusual_flags": [
+      {
+        "sensor_id": "716339",
+        "metric": "mean",
+        "value": 40.9554,
+        "robust_z": -3.3974
+      },
+      {
+        "sensor_id": "771667",
+        "metric": "mean",
+        "value": 30.8741,
+        "robust_z": -5.2178
+      },
+      {
+        "sensor_id": "716955",
+        "metric": "mean",
+        "value": 38.9748,
+        "robust_z": -3.7551
+      },
+      {
+        "sensor_id": "773023",
+        "metric": "mean",
+        "value": 38.8132,
+        "robust_z": -3.7843
+      },
+      {
+        "sensor_id": "764853",
+        "metric": "mean",
+        "value": 41.1546,
+        "robust_z": -3.3615
+      },
+      {
+        "sensor_id": "771673",
+        "metric": "mean",
+        "value": 32.7463,
+        "robust_z": -4.8798
+      },
+      {
+        "sensor_id": "772167",
+        "metric": "mean",
+        "value": 40.675,
+        "robust_z": -3.4481
+      },
+      {
+        "sensor_id": "773869",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.5519,
+        "robust_z": 4.1052
+      },
+      {
+        "sensor_id": "767620",
+        "metric": "zero_pct_excl_outages",
+        "value": 4.8746,
+        "robust_z": 8.4936
+      },
+      {
+        "sensor_id": "767471",
+        "metric": "zero_pct_excl_outages",
+        "value": 7.4574,
+        "robust_z": 13.3732
+      },
+      {
+        "sensor_id": "769405",
+        "metric": "zero_pct_excl_outages",
+        "value": 11.4681,
+        "robust_z": 20.9508
+      },
+      {
+        "sensor_id": "716941",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.3139,
+        "robust_z": 3.6556
+      },
+      {
+        "sensor_id": "716960",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.7017,
+        "robust_z": 4.3884
+      },
+      {
+        "sensor_id": "717804",
+        "metric": "zero_pct_excl_outages",
+        "value": 6.7257,
+        "robust_z": 11.9909
+      },
+      {
+        "sensor_id": "773013",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.3271,
+        "robust_z": 3.6806
+      },
+      {
+        "sensor_id": "764424",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.3447,
+        "robust_z": 3.7139
+      },
+      {
+        "sensor_id": "769388",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.1425,
+        "robust_z": 5.2211
+      },
+      {
+        "sensor_id": "760987",
+        "metric": "zero_pct_excl_outages",
+        "value": 14.4519,
+        "robust_z": 26.5883
+      },
+      {
+        "sensor_id": "718204",
+        "metric": "zero_pct_excl_outages",
+        "value": 6.0029,
+        "robust_z": 10.6253
+      },
+      {
+        "sensor_id": "718045",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.8036,
+        "robust_z": 6.4701
+      },
+      {
+        "sensor_id": "769418",
+        "metric": "zero_pct_excl_outages",
+        "value": 11.4769,
+        "robust_z": 20.9675
+      },
+      {
+        "sensor_id": "772140",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.4598,
+        "robust_z": 5.8206
+      },
+      {
+        "sensor_id": "773927",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.5083,
+        "robust_z": 5.9122
+      },
+      {
+        "sensor_id": "767609",
+        "metric": "zero_pct_excl_outages",
+        "value": 5.6591,
+        "robust_z": 9.9758
+      },
+      {
+        "sensor_id": "760650",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.7551,
+        "robust_z": 6.3785
+      },
+      {
+        "sensor_id": "761604",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.3447,
+        "robust_z": 3.7139
+      },
+      {
+        "sensor_id": "716554",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.7683,
+        "robust_z": 6.4035
+      },
+      {
+        "sensor_id": "767470",
+        "metric": "zero_pct_excl_outages",
+        "value": 5.2977,
+        "robust_z": 9.293
+      },
+      {
+        "sensor_id": "716955",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.7199,
+        "robust_z": 6.3119
+      },
+      {
+        "sensor_id": "774067",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.5392,
+        "robust_z": 5.9705
+      },
+      {
+        "sensor_id": "767610",
+        "metric": "zero_pct_excl_outages",
+        "value": 6.3114,
+        "robust_z": 11.2082
+      },
+      {
+        "sensor_id": "717610",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.3447,
+        "robust_z": 3.7139
+      },
+      {
+        "sensor_id": "767621",
+        "metric": "zero_pct_excl_outages",
+        "value": 4.9099,
+        "robust_z": 8.5602
+      },
+      {
+        "sensor_id": "767585",
+        "metric": "zero_pct_excl_outages",
+        "value": 5.7164,
+        "robust_z": 10.0841
+      },
+      {
+        "sensor_id": "717481",
+        "metric": "zero_pct_excl_outages",
+        "value": 8.5019,
+        "robust_z": 15.3467
+      },
+      {
+        "sensor_id": "718371",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.5563,
+        "robust_z": 4.1136
+      },
+      {
+        "sensor_id": "718076",
+        "metric": "zero_pct_excl_outages",
+        "value": 18.5729,
+        "robust_z": 34.374
+      },
+      {
+        "sensor_id": "718072",
+        "metric": "zero_pct_excl_outages",
+        "value": 5.8619,
+        "robust_z": 10.3588
+      },
+      {
+        "sensor_id": "767455",
+        "metric": "zero_pct_excl_outages",
+        "value": 6.188,
+        "robust_z": 10.975
+      },
+      {
+        "sensor_id": "767454",
+        "metric": "zero_pct_excl_outages",
+        "value": 8.5195,
+        "robust_z": 15.3801
+      },
+      {
+        "sensor_id": "761599",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.2434,
+        "robust_z": 3.5223
+      },
+      {
+        "sensor_id": "717099",
+        "metric": "zero_pct_excl_outages",
+        "value": 4.0725,
+        "robust_z": 6.9781
+      },
+      {
+        "sensor_id": "716968",
+        "metric": "zero_pct_excl_outages",
+        "value": 5.3682,
+        "robust_z": 9.4262
+      },
+      {
+        "sensor_id": "717576",
+        "metric": "zero_pct_excl_outages",
+        "value": 6.1219,
+        "robust_z": 10.8501
+      },
+      {
+        "sensor_id": "717573",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.477,
+        "robust_z": 3.9637
+      },
+      {
+        "sensor_id": "718089",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.7635,
+        "robust_z": 4.5049
+      },
+      {
+        "sensor_id": "716942",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.3139,
+        "robust_z": 3.6556
+      },
+      {
+        "sensor_id": "718090",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.3227,
+        "robust_z": 3.6722
+      },
+      {
+        "sensor_id": "717472",
+        "metric": "zero_pct_excl_outages",
+        "value": 5.2228,
+        "robust_z": 9.1514
+      },
+      {
+        "sensor_id": "759591",
+        "metric": "zero_pct_excl_outages",
+        "value": 4.5617,
+        "robust_z": 7.9024
+      },
+      {
+        "sensor_id": "716953",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.7066,
+        "robust_z": 6.2869
+      },
+      {
+        "sensor_id": "716958",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.4461,
+        "robust_z": 3.9054
+      },
+      {
+        "sensor_id": "718496",
+        "metric": "zero_pct_excl_outages",
+        "value": 6.6728,
+        "robust_z": 11.891
+      },
+      {
+        "sensor_id": "718499",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.2306,
+        "robust_z": 5.3876
+      },
+      {
+        "sensor_id": "717502",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.5171,
+        "robust_z": 5.9289
+      },
+      {
+        "sensor_id": "759602",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.8119,
+        "robust_z": 4.5965
+      },
+      {
+        "sensor_id": "717504",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.5392,
+        "robust_z": 5.9705
+      },
+      {
+        "sensor_id": "763995",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.9799,
+        "robust_z": 6.8032
+      },
+      {
+        "sensor_id": "717508",
+        "metric": "zero_pct_excl_outages",
+        "value": 4.0945,
+        "robust_z": 7.0197
+      },
+      {
+        "sensor_id": "716943",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.3315,
+        "robust_z": 3.6889
+      },
+      {
+        "sensor_id": "772669",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.9133,
+        "robust_z": 4.7881
+      },
+      {
+        "sensor_id": "717583",
+        "metric": "zero_pct_excl_outages",
+        "value": 4.1826,
+        "robust_z": 7.1862
+      },
+      {
+        "sensor_id": "717580",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.7639,
+        "robust_z": 6.3952
+      },
+      {
+        "sensor_id": "716949",
+        "metric": "zero_pct_excl_outages",
+        "value": 2.2786,
+        "robust_z": 3.589
+      },
+      {
+        "sensor_id": "717587",
+        "metric": "zero_pct_excl_outages",
+        "value": 4.5132,
+        "robust_z": 7.8108
+      },
+      {
+        "sensor_id": "717585",
+        "metric": "zero_pct_excl_outages",
+        "value": 5.5666,
+        "robust_z": 9.8009
+      },
+      {
+        "sensor_id": "716939",
+        "metric": "zero_pct_excl_outages",
+        "value": 7.3648,
+        "robust_z": 13.1984
+      },
+      {
+        "sensor_id": "717510",
+        "metric": "zero_pct_excl_outages",
+        "value": 5.8883,
+        "robust_z": 10.4088
+      },
+      {
+        "sensor_id": "717513",
+        "metric": "zero_pct_excl_outages",
+        "value": 4.403,
+        "robust_z": 7.6026
+      },
+      {
+        "sensor_id": "767495",
+        "metric": "zero_pct_excl_outages",
+        "value": 3.808,
+        "robust_z": 6.4784
+      },
+      {
+        "sensor_id": "759772",
+        "metric": "zero_pct_excl_outages",
+        "value": 6.7389,
+        "robust_z": 12.0159
+      },
+      {
+        "sensor_id": "774204",
+        "metric": "zero_pct_excl_outages",
+        "value": 6.5715,
+        "robust_z": 11.6995
+      },
+      {
+        "sensor_id": "717590",
+        "metric": "zero_pct_excl_outages",
+        "value": 4.2003,
+        "robust_z": 7.2195
+      },
+      {
+        "sensor_id": "717592",
+        "metric": "zero_pct_excl_outages",
+        "value": 4.1782,
+        "robust_z": 7.1779
+      }
+    ]
+  },
+  "figures": [
+    "reports/figures/eda/01_speed_distribution.png",
+    "reports/figures/eda/02_sensor_boxplots.png",
+    "reports/figures/eda/03_hourly_profile.png",
+    "reports/figures/eda/04_weekday_profile.png",
+    "reports/figures/eda/05_hourly_by_weekday.png",
+    "reports/figures/eda/06_heatmap_mean_speed.png",
+    "reports/figures/eda/07_heatmap_below_threshold.png",
+    "reports/figures/eda/08_sensor_mean_vs_std.png",
+    "reports/figures/eda/09_representative_sensors.png",
+    "reports/figures/eda/10_zero_pct_per_sensor.png",
+    "reports/figures/eda/11_zero_share_calendar.png",
+    "reports/figures/eda/12_zero_by_month_hour.png",
+    "reports/figures/eda/13_zero_run_lengths.png",
+    "reports/figures/eda/14_correlation_heatmaps.png",
+    "reports/figures/eda/15_correlation_histogram.png"
+  ]
+}
