@@ -3,10 +3,17 @@
 import { useRouter } from "next/navigation";
 
 import { useDemoTime } from "@/components/DemoTime";
+import { SensorMap } from "@/components/SensorMap";
 import { Async, Card, ClassBadge, Kpi, Note, PageHeader } from "@/components/ui";
 import { withQuery } from "@/lib/api";
 import { int, num } from "@/lib/format";
-import type { JsonDocument, ModelMetrics, OverviewResponse } from "@/lib/types";
+import type {
+  JsonDocument,
+  ModelMetrics,
+  OverviewResponse,
+  RecommendationsResponse,
+  SensorsResponse,
+} from "@/lib/types";
 import { useApi } from "@/lib/useApi";
 
 export default function OverviewPage() {
@@ -14,6 +21,12 @@ export default function OverviewPage() {
   const router = useRouter();
   const overview = useApi<OverviewResponse>(withQuery("/overview", { at }));
   const metrics = useApi<JsonDocument<ModelMetrics>>("/models/metrics");
+  const sensors = useApi<SensorsResponse>(withQuery("/sensors", { at }));
+  const recs = useApi<RecommendationsResponse>(withQuery("/recommendations", { at }));
+  const openSensor = (id: string) => {
+    setSensor(id);
+    router.push("/predictions");
+  };
 
   return (
     <>
@@ -39,6 +52,12 @@ export default function OverviewPage() {
                 />
                 <Kpi label="Network mean speed" value={`${num(o.network_mean_speed_mph)} mph`} hint={`${o.sensors_with_reading} of ${o.n_sensors} reporting`} />
               </div>
+
+              <Card title="Sensor map" className="mt-6">
+                <Async state={sensors} label="Loading sensor map…">
+                  {(sd) => <SensorMap sensors={sd} recommendations={recs.data} onOpenSensor={openSensor} />}
+                </Async>
+              </Card>
 
               <div className="mt-6 grid gap-6 xl:grid-cols-3">
                 <Card title="Top 10 worst sensors" className="xl:col-span-2">
@@ -70,10 +89,7 @@ export default function OverviewPage() {
                               <td className="py-2 text-right">
                                 <button
                                   type="button"
-                                  onClick={() => {
-                                    setSensor(s.sensor_id);
-                                    router.push("/predictions");
-                                  }}
+                                  onClick={() => openSensor(s.sensor_id)}
                                   className="text-xs font-medium text-blue-700 hover:underline"
                                 >
                                   Forecast →

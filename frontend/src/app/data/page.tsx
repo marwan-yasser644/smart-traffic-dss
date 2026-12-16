@@ -54,6 +54,15 @@ export default function DataPage() {
                   <Row label="Models generated from"><Commit git={metrics.data.data.provenance.source_git} /></Row>
                 )}
                 {health.data && (
+                  <Row label="Sensor locations">
+                    {health.data.locations_available ? "Loaded" : "Not loaded"} — {health.data.locations_status}
+                    <div className="text-xs text-slate-500">
+                      Official DCRNN graph_sensor_locations.csv; SHA-256 and source URL in data/raw/manifest.json.
+                      Used only to place sensors on the map.
+                    </div>
+                  </Row>
+                )}
+                {health.data && (
                   <Row label="Model files loaded">
                     {Object.values(health.data.models_available).filter(Boolean).length} of{" "}
                     {Object.keys(health.data.models_available).length}

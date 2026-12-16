@@ -14,6 +14,8 @@ export interface Health {
   models_available: Record<string, boolean>;
   artifacts_git_commit: string | null;
   artifacts_git_dirty: boolean | null;
+  locations_available: boolean;
+  locations_status: string;
 }
 
 export interface SensorSummary {
@@ -23,6 +25,8 @@ export interface SensorSummary {
   current_speed_mph: number | null;
   current_class: string | null;
   free_flow_speed_mph: number | null;
+  latitude?: number | null;
+  longitude?: number | null;
 }
 
 export interface SensorsResponse {
