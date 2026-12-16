@@ -10,7 +10,7 @@ paths:
   raw_data: data/raw
   processed_data: data/processed
   models: models
-  database: database/stcp.sqlite
+  database: data/app.db          # operator actions (created on API startup; gitignored)
   reports: reports
 
 dataset:

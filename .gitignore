@@ -83,6 +83,8 @@ data/processed/*
 !data/raw/.gitkeep
 !data/raw/manifest.json
 !data/processed/.gitkeep
+data/*.db
+data/*.db-journal
 
 # ==============================
 # Temporary Files

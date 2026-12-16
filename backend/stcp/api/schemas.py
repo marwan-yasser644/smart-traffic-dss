@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Any, Literal
 
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 Severity = Literal["info", "low", "medium", "high", "critical"]
 
@@ -56,6 +56,9 @@ class RecommendationOut(BaseModel):
     rules: list[str]
     current_class: str | None
     speed_ratio: float | None = None  # current speed / free-flow speed
+    log_id: int | None = None
+    status: str | None = None
+    operator_note: str | None = None
 
 
 class Thresholds(BaseModel):
@@ -149,3 +152,28 @@ class RecommendationsResponse(BaseModel):
 class JsonDocument(BaseModel):
     source: str
     data: dict[str, Any]
+
+
+LogStatus = Literal["new", "acknowledged", "dismissed"]
+
+
+class ActionBody(BaseModel):
+    note: str | None = Field(default=None, max_length=500)
+
+
+class LogEntry(BaseModel):
+    id: int
+    demo_time: str
+    sensor_id: str
+    severity: Severity
+    recommendation: str
+    why: dict[str, Any]
+    status: LogStatus
+    operator_note: str | None
+    created_at: str
+    updated_at: str
+
+
+class LogResponse(BaseModel):
+    count: int
+    items: list[LogEntry]

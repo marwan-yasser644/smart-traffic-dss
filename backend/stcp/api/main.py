@@ -8,12 +8,14 @@ from __future__ import annotations
 from collections import Counter
 from dataclasses import asdict
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import Body, FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 
 from stcp.api import schemas
 from stcp.api.store import HORIZONS, DemoStore, DemoTimeError, UnknownSensorError
 from stcp.config import get_settings
+from stcp.db.repository import LogEntryNotFoundError, RecommendationLog
 from stcp.decision.engine import SEVERITIES
 from stcp.models.thresholds import CLASS_NAMES
 
@@ -24,7 +26,7 @@ REPLAY_NOTE = (
 )
 
 
-def create_app(store: DemoStore | None = None) -> FastAPI:
+def create_app(store: DemoStore | None = None, log: RecommendationLog | None = None) -> FastAPI:
     """Build the app. Artifacts are loaded here, once, before serving any request."""
     settings = get_settings()
     if store is None:
@@ -42,10 +44,16 @@ def create_app(store: DemoStore | None = None) -> FastAPI:
     app.add_middleware(
         CORSMiddleware,
         allow_origins=settings.api.cors_origins,
-        allow_methods=["GET"],
+        allow_methods=["GET", "POST"],
         allow_headers=["*"],
     )
+    if log is None:
+        log = RecommendationLog(settings.paths.database)  # created automatically if missing
     app.state.store = store
+    app.state.log = log
+    figures_dir = settings.paths.reports / "figures"
+    if figures_dir.is_dir():
+        app.mount("/figures", StaticFiles(directory=figures_dir), name="figures")
     s = store
     rule = s.metrics["classification"]["rule"]
 
@@ -218,9 +226,41 @@ def create_app(store: DemoStore | None = None) -> FastAPI:
                 r["sensor_id"],
             )
         )
+        logged = log.record(str(s.times[i]), recs)
+        for r in recs:
+            entry = logged[r["sensor_id"]]
+            r.update(
+                log_id=entry["id"], status=entry["status"], operator_note=entry["operator_note"]
+            )
         return schemas.RecommendationsResponse(
             timestamp=str(s.times[i]), count=len(recs), items=recs
         )
+
+    @app.get("/recommendations/log", response_model=schemas.LogResponse)
+    def recommendation_log(
+        status: schemas.LogStatus | None = Query(None, description="Filter by status."),
+        limit: int = Query(200, ge=1, le=1000),
+    ) -> schemas.LogResponse:
+        items = log.list(status=status, limit=limit)
+        return schemas.LogResponse(count=len(items), items=items)
+
+    def _set_status(entry_id: int, status: str, note: str | None) -> schemas.LogEntry:
+        try:
+            return schemas.LogEntry(**log.set_status(entry_id, status, note))
+        except LogEntryNotFoundError as exc:
+            raise HTTPException(
+                status_code=404, detail=f"Unknown recommendation log id {entry_id}"
+            ) from exc
+
+    @app.post("/recommendations/{entry_id}/ack", response_model=schemas.LogEntry)
+    def acknowledge(
+        entry_id: int, body: schemas.ActionBody | None = Body(None)
+    ) -> schemas.LogEntry:
+        return _set_status(entry_id, "acknowledged", body.note if body else None)
+
+    @app.post("/recommendations/{entry_id}/dismiss", response_model=schemas.LogEntry)
+    def dismiss(entry_id: int, body: schemas.ActionBody | None = Body(None)) -> schemas.LogEntry:
+        return _set_status(entry_id, "dismissed", body.note if body else None)
 
     @app.get("/eda/summary", response_model=schemas.JsonDocument)
     def eda_summary() -> schemas.JsonDocument:

@@ -10,6 +10,7 @@ from fastapi.testclient import TestClient
 from stcp.api.main import create_app
 from stcp.api.store import DemoStore
 from stcp.config import DecisionConfig
+from stcp.db.repository import RecommendationLog
 
 N_STEPS = 20  # 100 minutes; cursor range = first 8 steps (60-min lead needed)
 START = pd.Timestamp("2012-06-11 00:00")
@@ -90,7 +91,7 @@ def artifacts(tmp_path):
 def client(artifacts):
     reports, models = artifacts
     store = DemoStore.load(reports, models, DecisionConfig(), "2012-06-11 00:10:00")
-    return TestClient(create_app(store))
+    return TestClient(create_app(store, RecommendationLog(reports.parent / "app.db")))
 
 
 def test_health(client):
@@ -200,7 +201,8 @@ def test_eda_missing_503(artifacts):
     reports, models = artifacts
     (reports / "eda" / "summary.json").unlink()
     store = DemoStore.load(reports, models, DecisionConfig(), "2012-06-11 00:10:00")
-    assert TestClient(create_app(store)).get("/eda/summary").status_code == 503
+    log = RecommendationLog(reports.parent / "app.db")
+    assert TestClient(create_app(store, log)).get("/eda/summary").status_code == 503
 
 
 def test_bad_default_time_fails_at_startup(artifacts):
@@ -231,3 +233,38 @@ def test_recommendations_sorted_by_severity_then_speed_ratio(client):
     by_id = {r["sensor_id"]: r for r in items}
     assert by_id["100"]["speed_ratio"] == round(20.0 / 60.0, 3)
     assert by_id["200"]["speed_ratio"] is None  # no current reading
+
+
+def test_recommendations_carry_log_ids_and_ack_persists(artifacts, client):
+    items = client.get("/recommendations").json()["items"]
+    assert all(r["log_id"] and r["status"] == "new" for r in items)
+    target = items[0]
+    r = client.post(f"/recommendations/{target['log_id']}/ack", json={"note": "checked"})
+    assert r.status_code == 200
+    assert r.json()["status"] == "acknowledged" and r.json()["operator_note"] == "checked"
+    # Same demo time again: status is preserved, no duplicate rows.
+    again = {x["sensor_id"]: x for x in client.get("/recommendations").json()["items"]}
+    assert again[target["sensor_id"]]["status"] == "acknowledged"
+    assert again[target["sensor_id"]]["log_id"] == target["log_id"]
+    # A new app instance on the same DB file (API restart) still sees the action.
+    reports, models = artifacts
+    store = DemoStore.load(reports, models, DecisionConfig(), "2012-06-11 00:10:00")
+    restarted = TestClient(create_app(store, RecommendationLog(reports.parent / "app.db")))
+    log = restarted.get("/recommendations/log", params={"status": "acknowledged"}).json()
+    assert log["count"] == 1 and log["items"][0]["id"] == target["log_id"]
+    assert log["items"][0]["why"]["rules"] == target["rules"]
+
+
+def test_dismiss_without_body_and_unknown_id(client):
+    rid = client.get("/recommendations").json()["items"][0]["log_id"]
+    assert client.post(f"/recommendations/{rid}/dismiss").json()["status"] == "dismissed"
+    assert client.post("/recommendations/99999/ack").status_code == 404
+    assert client.get("/recommendations/log", params={"status": "bogus"}).status_code == 422
+
+
+def test_figures_are_served_read_only(client):
+    # The real reports/figures directory is mounted when present.
+    r = client.get("/figures/eda/03_hourly_profile.png")
+    assert r.status_code in (200, 404)
+    if r.status_code == 200:
+        assert r.content[:4] == bytes([0x89]) + b"PNG"

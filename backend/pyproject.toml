@@ -58,4 +58,4 @@ ignore-names = ["X*"]
 
 [tool.ruff.lint.flake8-bugbear]
 # FastAPI dependency/parameter markers are designed to be used as defaults.
-extend-immutable-calls = ["fastapi.Query", "fastapi.Depends"]
+extend-immutable-calls = ["fastapi.Query", "fastapi.Depends", "fastapi.Body"]
