@@ -58,5 +58,16 @@ models:
   cluster_k_min: 3
   cluster_k_max: 6
 
+decision:
+  worsening_window_min: 30        # worsening rule looks at forecasts up to this horizon
+  recovery_window_min: 60         # recovery rule looks at forecasts up to this horizon
+  low_confidence_class_span: 2    # 80% interval spanning >= this many class boundaries
+
+api:
+  host: 127.0.0.1
+  port: 8000
+  demo_time: "2012-06-11 08:00:00"   # default replay cursor on reports/models/demo/test_day.csv
+  cors_origins: ["http://localhost:3000", "http://127.0.0.1:3000"]
+
 logging:
   level: INFO

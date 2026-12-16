@@ -124,6 +124,20 @@ class ModelsConfig(_Strict):
         return self
 
 
+class DecisionConfig(_Strict):
+    worsening_window_min: int = Field(default=30, gt=0)
+    recovery_window_min: int = Field(default=60, gt=0)
+    # Low confidence if a forecast's 80% interval spans at least this many class boundaries.
+    low_confidence_class_span: int = Field(default=2, ge=1, le=2)
+
+
+class ApiConfig(_Strict):
+    host: str = "127.0.0.1"
+    port: int = Field(default=8000, gt=0, lt=65536)
+    demo_time: str = "2012-06-11 08:00:00"
+    cors_origins: list[str] = ["http://localhost:3000", "http://127.0.0.1:3000"]
+
+
 LogLevel = Literal["CRITICAL", "ERROR", "WARNING", "INFO", "DEBUG", "NOTSET"]
 
 
@@ -145,6 +159,8 @@ class Settings(_Strict):
     classification: ClassificationConfig
     preprocessing: PreprocessingConfig = PreprocessingConfig()
     models: ModelsConfig = ModelsConfig()
+    decision: DecisionConfig = DecisionConfig()
+    api: ApiConfig = ApiConfig()
     logging: LoggingConfig
 
 

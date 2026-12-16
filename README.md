@@ -1,71 +1,107 @@
 # STCP-DSS — Smart Traffic Congestion Pattern Recognition & Decision Support System
 
-STCP-DSS is a project **under active development**. Its goal is a traffic analytics and
-decision-support platform built on **historical** traffic sensor data (METR-LA).
+STCP-DSS is a project **under active development**: a traffic analytics and decision-support
+platform built on **historical** traffic sensor data (METR-LA, 207 Los Angeles highway
+sensors, March–June 2012).
+
+> **Scope:** historical data only. The demo is a replay of a past test day, not live data.
+> No signal control; recommendations are advisory text for human operators. Timestamps carry
+> no timezone, so no time-of-day is presented as local "rush hour".
 
 ## Status
 
-### Implemented (Phase 1 — project foundation)
+### Implemented
 
-- Backend package structure (`backend/stcp`, `backend/api`).
-- Validated YAML configuration (`backend/config/settings.yaml`) with fail-fast checks.
-- Central logging setup.
-- Dependency management: `pyproject.toml` as source of truth, generated exact pins.
-- Unit tests, Ruff linting and formatting.
+- Data: verified METR-LA loader (h5py), validation, provenance manifest — `docs/dataset.md`
+- EDA: descriptive analysis with 15 figures — `docs/eda.md`
+- Preprocessing, leakage-free features, traffic-state classification, K-Means clustering,
+  15/30/60-min speed forecasting with baselines — `docs/models.md`
+- Rule-based, explainable decision support (`backend/stcp/decision/`)
+- Read-only FastAPI backend (`backend/stcp/api/`)
 
-### Planned (not yet implemented)
+### Planned
 
-- METR-LA dataset acquisition, validation, and exploratory analysis.
-- Traffic state classification (Free Flow / Moderate / Heavy Congestion).
-- Congestion pattern recognition (K-Means clustering).
-- Speed forecasting at 15, 30, and 60-minute horizons.
-- Explainable decision-support recommendations for human operators.
-- FastAPI REST API and a Next.js web application.
+- Next.js web application (`frontend/`)
 
 ### Current limitations
 
-- No dataset has been downloaded and no models have been trained; there are no results yet.
-- No API endpoints or frontend exist yet.
-- Speed thresholds in the configuration are provisional placeholders.
-- Scope is historical data only: no live sensor access, no automatic signal control, and no
-  claims of real-world traffic improvement.
+See the limitations sections of `docs/eda.md` and `docs/models.md`.
 
 ## Repository layout
 
 ```
-backend/    Python 3.11 — stcp (AI engine), api (FastAPI), scripts, tests
-frontend/   Next.js + React + TypeScript + Tailwind (later phase)
-data/       raw/ and processed/ datasets (not committed)
-models/     trained model artifacts (not committed)
-database/   SQLite metadata (not committed)
-reports/    generated figures and reports
+backend/    Python 3.11 — stcp (data, eda, preprocessing, features, models, decision, api),
+            scripts, tests
+data/       raw/ and processed/ datasets (not committed; see docs/dataset.md)
+models/     trained model artifacts (not committed; created by train_all.py)
+reports/    generated metrics, figures and demo outputs (committed)
+docs/       dataset, EDA and model documentation
 ```
 
-## Backend setup (Windows / PowerShell)
+## Setup (Windows / PowerShell)
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -e "backend[dev]"
-cd backend
-pytest
-ruff check .
 ```
 
-Python dependencies are declared in `backend/pyproject.toml` (source of truth).
-`backend/requirements.txt` holds exact pins generated with:
+## Reproduce the pipeline
+
+```powershell
+# 1. Place metr-la.h5 in data/raw/ (download instructions: docs/dataset.md), then verify it
+python backend/scripts/verify_raw_data.py
+# 2. Exploratory analysis -> reports/eda/, reports/figures/eda/
+python backend/scripts/run_eda.py
+# 3. Train and evaluate all models (about 2-5 min) -> models/, reports/models/
+python backend/scripts/train_all.py
+```
+
+All scripts are deterministic (seed 42) and record the dataset SHA-256 and the Git commit.
+
+## Run the API (demo)
+
+```powershell
+python backend/scripts/serve.py          # http://127.0.0.1:8000, docs at /docs
+```
+
+The API only reads precomputed files (`reports/models/demo/`, `reports/models/metrics.json`,
+`reports/eda/summary.json`) and checks that `models/*.joblib` load; it never trains.
+Requests accept `?at=2012-06-11 08:00:00` (5-minute grid, 00:00–22:55) to move the replay
+cursor; the default comes from `api.demo_time` in the config.
+
+| Endpoint | Purpose |
+|---|---|
+| `GET /health` | Status, demo day and time range, model availability, artifact commit |
+| `GET /sensors` | All sensors: current speed and class at the demo time |
+| `GET /sensors/{id}` | One sensor: thresholds, 15/30/60-min forecasts, recommendation |
+| `GET /overview` | Network summary: class and severity counts, worst sensors |
+| `GET /forecast/{id}` | Forecasts with 80% intervals and the day series up to the cursor |
+| `GET /classification/{id}` | Current class, forecast classes, classifier test metrics |
+| `GET /clusters` | K-Means clusters, silhouette scores, sensor membership |
+| `GET /recommendations` | Decision-support output; `?severity=critical\|high\|medium\|low\|info` |
+| `GET /eda/summary` | EDA summary JSON |
+| `GET /models/metrics` | Model metrics JSON |
+
+## Tests and quality
 
 ```powershell
 cd backend
-python scripts/export_requirements.py
-python scripts/export_requirements.py --dev
+pytest
+ruff check .
+ruff format --check .
 ```
+
+Python dependencies are declared in `backend/pyproject.toml` (source of truth);
+`backend/requirements*.txt` hold exact pins generated by `scripts/export_requirements.py`.
 
 ## Configuration
 
 `backend/config/settings.yaml`, overridable via the `STCP_CONFIG` environment variable
 (see `.env.example`). A relative `STCP_CONFIG` path is resolved from the repository root.
 
-## License
+## Dataset and license
 
-MIT (code). Dataset licensing will be documented in `docs/dataset.md`.
+Code: MIT. Dataset: METR-LA, introduced by Li et al., *Diffusion Convolutional Recurrent
+Neural Network: Data-Driven Traffic Forecasting*, ICLR 2018. Its data license is not clearly
+established, so the raw data is not redistributed here (see `docs/dataset.md`).
